@@ -240,6 +240,18 @@ function search() {
   }
 }
 
+async function loadSearchIndex(url, options) {
+  const response = await fetch(url, options);
+  if (!response.ok) throw new Error('Search index unavailable');
+  const entries = await response.json();
+  if (!Array.isArray(entries) || entries.some(entry => !entry ||
+      typeof entry.path !== 'string' || typeof entry.title !== 'string' ||
+      typeof entry.content !== 'string')) {
+    throw new Error('Invalid search index');
+  }
+  return entries;
+}
+
 async function openSearch(element) {
   if (dialog.open) return;
   opener = element;
@@ -254,15 +266,10 @@ async function openSearch(element) {
   try {
     const stableIndex = `${base}/assets/search-index.json`;
     const versionedIndex = dialog.dataset.index;
-    request ??= (versionedIndex
-      ? fetch(versionedIndex).then(response => response.status === 404
-        ? fetch(stableIndex, { cache: 'no-cache' })
-        : response)
-      : fetch(stableIndex, { cache: 'no-cache' })
-    ).then(response => {
-      if (!response.ok) throw new Error('Search index unavailable');
-      return response.json();
-    });
+    const loadStable = () => loadSearchIndex(stableIndex, { cache: 'no-cache' });
+    request ??= versionedIndex && versionedIndex !== stableIndex
+      ? loadSearchIndex(versionedIndex).catch(loadStable)
+      : loadStable();
     index = await request;
     search();
   } catch {
