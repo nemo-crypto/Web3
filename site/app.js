@@ -212,10 +212,7 @@ function search() {
   }
 
   const words = query.split(/\s+/);
-  const matches = index.map(entry => {
-    const title = normalize(entry.title);
-    const body = normalize([entry.summary, entry.stage, entry.terms, entry.path].join(' '));
-    const content = normalize(entry.content);
+  const matches = index.map(({ entry, title, body, content }) => {
     const valid = words.every(word => title.includes(word) || body.includes(word) || content.includes(word));
     const score = valid
       ? 1 + (title.includes(query) ? 10 : 0) + (body.includes(query) ? 3 : 0) + words.filter(word => title.includes(word)).length
@@ -249,7 +246,12 @@ async function loadSearchIndex(url, options) {
       typeof entry.content !== 'string')) {
     throw new Error('Invalid search index');
   }
-  return entries;
+  return entries.map(entry => ({
+    entry,
+    title: normalize(entry.title),
+    body: normalize([entry.summary, entry.stage, entry.terms, entry.path].join(' ')),
+    content: normalize(entry.content),
+  }));
 }
 
 async function openSearch(element) {
