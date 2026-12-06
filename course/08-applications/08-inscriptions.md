@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：区分交易数据、Ordinal 编号、UTXO 与索引规则，理解铭文与 BRC-20 的关系。
+> **学完能做到**　以 UTXO 和索引规则追踪 Bitcoin 铭文，理解 Ordinals 编号与 BRC-20 记账。
 >
 > **建议先读**：[公链](../01-blockchain/01-public-blockchains.md)、[BTC、ETH、SOL 生态对比](../01-blockchain/06-btc-eth-sol.md)。
 

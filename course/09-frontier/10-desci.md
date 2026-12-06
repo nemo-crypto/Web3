@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解科研资助、BioDAO、知识产权凭证与 AI 科研助手，区分资金热度和科学证据。
+> **学完能做到**　从 BioDAO 资助、研究证据和知识产权权利评估 DeSci 项目。
 >
 > **建议先读**：[RWA](../05-payments/06-real-world-assets.md)、[AI + Web3](01-ai-web3.md)、[ERC-8004](03-agent-identity.md)。
 >

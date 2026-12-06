@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分排序、执行、证明与最终性，理解 Based Rollup 的设计取向，以及预确认为什么不是最终结算。
+> **学完能做到**　理解 Based Rollup 如何选择交易排序，核对预确认承诺与最终结算条件。
 >
 > **前置知识**：[Layer 2](01-layer-2.md)、[模块化区块链与 DA](03-data-availability.md)。
 >

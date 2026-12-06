@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分交易架构、保证金、清算与代币叙事，理解链上撮合为什么不等于没有运营风险。
+> **学完能做到**　以 Hyperliquid 为例追踪链上永续的撮合、保证金、清算与账户状态。
 >
 > **建议先读**：[CEX 合约](02-cex-derivatives.md)、[现货—合约套利](12-basis-and-funding.md)、[风险控制与监控](06-risk-controls.md)。
 >

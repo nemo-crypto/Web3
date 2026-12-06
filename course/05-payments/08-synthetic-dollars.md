@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分法币储备稳定币、合成美元与收益凭证，理解对冲如何降低方向敞口，并识别收益的来源和变化原因。
+> **学完能做到**　比较法币储备与对冲型合成美元，追踪收益来源、对冲成本和赎回条件。
 >
 > **前置知识**：[稳定币支付与 PayFi](04-stablecoin-payments.md)、[现货—合约套利](../07-markets/12-basis-and-funding.md)。
 >

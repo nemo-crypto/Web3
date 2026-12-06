@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：区分指标、策略回测和实盘执行，理解 Pine Script 与 Webhook 的边界。
+> **学完能做到**　从图表指标到回测和 Webhook 告警，明确 TradingView 与实际订单执行的接口。
 >
 > **建议先读**：[CEX 现货](01-cex-spot.md)。代码示例使用 Pine Script v6。
 

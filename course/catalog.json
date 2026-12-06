@@ -3,161 +3,171 @@
     "id": "00-start",
     "title": "起步与学习方法",
     "audience": "全体读者",
-    "summary": "搞清区块链解决什么问题，用五个问题拆解第一个项目。",
+    "summary": "从购票、转让和验票入门，用状态、权限、确认、成本和失败处理分析一个 Web3 项目。",
     "result": "交付一张 Web3 产品分析卡，标出状态、权限、确认、成本和失败处理。",
     "lessons": [
       {
         "path": "course/00-start/01-web3-in-practice.md",
         "title": "Web3 从哪开始",
-        "summary": "识别 Web3 产品里链、钱包与服务端各自承担的职责"
+        "summary": "从购票、转票到现场验票，标出哪些状态在链上，哪些由钱包和票务服务处理。"
       },
       {
         "path": "course/00-start/02-reading-path.md",
         "title": "怎样用这门课",
-        "summary": "选择学习路线、检查前置知识并安排第一份练习"
+        "summary": "按基础、支付或开发目标选一条阅读路线，确定第一份练习和验收结果。"
       },
       {
         "path": "course/00-start/03-safe-learning-environment.md",
         "title": "准备模拟环境与阅读资料",
-        "summary": "准备可复现的离线数据、测试钱包和资料版本"
+        "summary": "准备模拟数据和测试账户，记录依赖版本与环境，确保练习能重新执行。"
       }
+    ],
+    "firstRead": [
+      "course/00-start/01-web3-in-practice.md",
+      "course/00-start/02-reading-path.md",
+      "course/00-start/03-safe-learning-environment.md"
     ]
   },
   {
     "id": "01-blockchain",
     "title": "区块链与交易基础",
     "audience": "初学者",
-    "summary": "理解数据、账户与交易如何组成账本，再比较不同链。",
+    "summary": "从区块浏览器开始追踪一笔交易，再比较 Bitcoin、Ethereum 和 Solana 的账本、费用与确认规则。",
     "result": "能追踪一笔示例转账，解释地址、Gas、回执和最终性。",
     "lessons": [
       {
         "path": "course/01-blockchain/01-public-blockchains.md",
         "title": "公链与区块浏览器",
-        "summary": "解释公链由谁维护、交易如何确认，以及选择一条链时应该比较什么"
+        "summary": "用区块浏览器跟踪一笔公开交易，说明节点做了什么以及交易何时可以确认。"
       },
       {
         "path": "course/01-blockchain/02-hash-signatures-merkle.md",
         "title": "哈希、签名与 Merkle 证明",
-        "summary": "区分哈希、数字签名与路径证明能证明的内容"
+        "summary": "用文件摘要、钱包消息和交易的包含证明，辨认哈希、签名与 Merkle 证明各自提供的证据。"
       },
       {
         "path": "course/01-blockchain/03-accounts-utxo.md",
         "title": "账户模型、UTXO 与状态",
-        "summary": "看懂 Bitcoin 找零与 EVM 账户式转账"
+        "summary": "对照 Bitcoin 找零和 EVM 余额变化，画出两种账本模型如何记录同一笔付款。"
       },
       {
         "path": "course/01-blockchain/04-layer-1.md",
         "title": "Layer 1 与结算",
-        "summary": "理解执行、共识、结算、数据可用性四种职责，以及扩容为什么存在取舍"
+        "summary": "用一笔链上交易串起执行、共识、结算和数据可用性，再看扩容把工作移到了哪里。"
       },
       {
         "path": "course/01-blockchain/05-consensus-finality.md",
         "title": "共识、分叉与最终性",
-        "summary": "用不同确认层级设计账务入账规则"
+        "summary": "根据区块确认与重组风险，给账单定义检测到付款、确认到账和业务交付的门槛。"
       },
       {
         "path": "course/01-blockchain/06-btc-eth-sol.md",
         "title": "Bitcoin、Ethereum 与 Solana",
-        "summary": "用同一套维度比较三种生态，避免把币价、TPS 和技术能力混成一张排行榜"
+        "summary": "用账户模型、费用、最终性与工具生态比较 Bitcoin、Ethereum 和 Solana。"
       },
       {
         "path": "course/01-blockchain/07-transaction-lifecycle.md",
         "title": "交易回执、Gas 与失败",
-        "summary": "从提交到到账读懂交易状态、费用与常见失败"
+        "summary": "从提交记录、成功或失败的回执和实际 Gas 支出，判断一笔转账走到了哪一步。"
       },
       {
         "path": "course/01-blockchain/08-bitcoin-lightning.md",
         "title": "Bitcoin 支付通道与 Lightning",
-        "summary": "把链上结算、通道流动性与路由结果分开理解"
+        "summary": "用付款通道的容量和方向余额分析 Lightning 路由，并定位链上结算发生在哪一步。"
       },
       {
         "path": "course/01-blockchain/09-read-an-explorer.md",
         "title": "区块浏览器 · 用五步读懂一条交易",
-        "summary": "从哈希、网络、回执、日志与确认状态中提取业务证据"
+        "summary": "拿到交易哈希后，核对网络、回执、日志与确认深度，整理可交给客服的证据。"
       },
       {
         "path": "course/01-blockchain/10-bitcoin-psbt.md",
         "title": "Bitcoin PSBT · 多人交易如何从草稿走到广播",
-        "summary": "识别输入、输出、找零、手续费和签名完成度"
+        "summary": "读一份 Bitcoin PSBT 草稿，检查输入、收款、找零、手续费和仍缺少的签名。"
       },
       {
         "path": "course/01-blockchain/11-fee-estimates-and-limits.md",
         "title": "Gas 报价与费用上限 · 给交易页一个可解释的数字",
-        "summary": "区分 gas limit、预估费用、费用上限和回执实际花费"
+        "summary": "拆开 Gas 限额、预估支出和实际扣费，给交易确认页设计可核对的费用展示。"
       }
+    ],
+    "firstRead": [
+      "course/01-blockchain/01-public-blockchains.md",
+      "course/01-blockchain/07-transaction-lifecycle.md",
+      "course/01-blockchain/09-read-an-explorer.md"
     ]
   },
   {
     "id": "02-wallets",
     "title": "钱包、身份与签名",
     "audience": "用户与产品开发者",
-    "summary": "从自托管和恢复开始，理解连接、登录、签名、授权及账户升级。",
+    "summary": "从密钥备份与恢复读到钱包连接、登录和代币授权，练习核对每一步的账户、网络和权限。",
     "result": "能画出钱包登录和代币授权的两条独立流程。",
     "lessons": [
       {
         "path": "course/02-wallets/01-wallet-types.md",
         "title": "钱包类型与资产控制权",
-        "summary": "区分钱包的分类维度，理解密钥、地址、签名、广播与恢复之间的关系"
+        "summary": "用密钥控制、签名、广播与恢复四个环节判断钱包由谁操作，以及服务商退出后会发生什么。"
       },
       {
         "path": "course/02-wallets/02-keys-backup-and-recovery.md",
         "title": "私钥、助记词与账户恢复",
-        "summary": "识别钱包恢复材料、验证者与设备遗失时的流程"
+        "summary": "区分助记词、私钥和解锁凭证，演练设备遗失后如何验证并恢复自己的账户。"
       },
       {
         "path": "course/02-wallets/03-signatures-approvals.md",
         "title": "签名、授权额度与撤销",
-        "summary": "判断钱包弹窗将授予怎样的链上或链下权限"
+        "summary": "查看钱包弹窗里的链、权限对象、额度和时效，并核对撤销之后的链上状态。"
       },
       {
         "path": "course/02-wallets/04-connect-wallet.md",
         "title": "连接钱包与账户切换",
-        "summary": "分清连接、登录、代币授权和交易签名，建立完整的钱包状态管理"
+        "summary": "设计钱包连接、登录、账户和网络切换后的状态，让界面随钱包身份及时更新。"
       },
       {
         "path": "course/02-wallets/05-sign-in-with-ethereum.md",
         "title": "SIWE 与后端登录会话",
-        "summary": "设计钱包登录、会话过期与地址切换后的处理"
+        "summary": "用 SIWE 的域、nonce 与时间字段验证登录，再处理会话过期和切换地址。"
       },
       {
         "path": "course/02-wallets/06-mpc-wallets.md",
         "title": "MPC 钱包与阈值签名",
-        "summary": "理解阈值签名、分片与恢复，并分清 MPC、多签和托管关系"
+        "summary": "从签名门槛、分片备份和恢复流程评估 MPC 钱包，并与链上多签对照。"
       },
       {
         "path": "course/02-wallets/07-account-abstraction.md",
         "title": "账户抽象、ERC-4337 与 EIP-7702",
-        "summary": "分清 ERC-4337、EIP-7702、Paymaster 和 Session Key，理解“少弹窗”的权限代价"
+        "summary": "从一笔 UserOperation 看 Bundler、Paymaster、EIP-7702 和会话密钥各自承担的工作。"
       },
       {
         "path": "course/02-wallets/08-passkeys.md",
         "title": "Passkey 与嵌入式钱包",
-        "summary": "区分登录认证、链上签名与账户恢复，理解 Passkey 的工作方式，并能评估嵌入式钱包的控制权"
+        "summary": "沿登录、签名和账户恢复三步核对 Passkey 钱包的控制权和设备更换路径。"
       },
       {
         "path": "course/02-wallets/09-multisig-and-session-keys.md",
         "title": "多签、会话密钥与团队授权",
-        "summary": "为多人金库区分签名门槛与受限自动化权限"
+        "summary": "给多人金库设计签名门槛与自动付款权限，列出日常操作及撤销流程。"
       },
       {
         "path": "course/02-wallets/10-qr-wallet-connect.md",
         "title": "移动钱包连接 · 二维码、唤起与恢复",
-        "summary": "为手机浏览器和桌面扫码设计会话状态与恢复动作"
+        "summary": "用桌面扫码和手机唤起场景，设计会话建立、切回应用与连接超时后的恢复流程。"
       },
       {
         "path": "course/02-wallets/11-approval-review.md",
         "title": "钱包权限检查 · 从连接到撤回",
-        "summary": "按账户、网络、代币和授权主体审查用户操作"
+        "summary": "以账户、链、代币和授权对象为线索核对剩余额度，并确认撤回结果。"
       },
       {
         "path": "course/02-wallets/12-ens-address-resolution.md",
         "title": "ENS 与名称解析 · 收款别名怎样变成地址",
-        "summary": "理解解析过程、缓存时效和收款前的二次核对"
+        "summary": "把 ENS 名称解析成具体地址，付款前复核目标网络、解析结果与缓存时效。"
       },
       {
         "path": "course/02-wallets/13-wallet-batched-calls.md",
         "title": "钱包批量调用 · 多步授权和执行如何组合",
-        "summary": "按钱包能力设计组合调用、状态追踪和回退路径"
+        "summary": "检查钱包是否支持批量调用及原子执行，并为拒签、部分执行或能力不足设计处理方式。"
       }
     ],
     "firstRead": [
@@ -170,78 +180,78 @@
     "id": "03-development",
     "title": "智能合约、DApp 与数据",
     "audience": "开发者",
-    "summary": "从合约接口与本地测试到前端、事件索引和上线维护。",
+    "summary": "从 ABI 和本地测试入手，沿交易回执、事件索引和业务状态追踪一次合约写入。",
     "result": "能说明一笔合约写入的状态机，并设计重试和对账测试。",
     "lessons": [
       {
         "path": "course/03-development/01-evm-and-contracts.md",
         "title": "EVM、合约、ABI 与状态",
-        "summary": "理解可读调用、写入交易和事件日志"
+        "summary": "用 ABI 读懂函数入口和返回值，追踪一次状态写入产生的回执与事件。"
       },
       {
         "path": "course/03-development/02-solidity-testing.md",
         "title": "Solidity 与本地合约测试",
-        "summary": "为简单合约设计角色、输入、状态和测试"
+        "summary": "为一个简单 Solidity 合约写出角色和状态约束，并在本地覆盖合法调用与失败条件。"
       },
       {
         "path": "course/03-development/03-ethers-sdk.md",
         "title": "ethers v6 与合约调用",
-        "summary": "理解 Provider、Signer、Contract 与单位转换，读懂旧版示例并避免混用 API"
+        "summary": "用 ethers v6 读取合约状态、发起写入并转换金额单位，辨认旧版示例的 API 差异。"
       },
       {
         "path": "course/03-development/04-rpc-events-and-reorgs.md",
         "title": "JSON-RPC、回执、事件与重组",
-        "summary": "设计可恢复的链上事件同步和查询"
+        "summary": "通过 JSON-RPC 查询回执和日志，设计可回扫区块并处理重组的同步任务。"
       },
       {
         "path": "course/03-development/05-graphql-indexing.md",
         "title": "链上索引与 GraphQL",
-        "summary": "理解 RPC、索引器和 GraphQL 的分工，避免把“最新返回”当成“链上最终状态”"
+        "summary": "追踪数据从 RPC 到索引器和 GraphQL 的路径，为业务查询标注数据延迟和确认状态。"
       },
       {
         "path": "course/03-development/06-oracles.md",
         "title": "预言机、价格来源与时效",
-        "summary": "检查链上价格的单位、时间、来源和备用逻辑"
+        "summary": "核对预言机价格的单位、更新时间、来源和备用逻辑，识别一条报价是否可用。"
       },
       {
         "path": "course/03-development/07-contract-security-upgrades.md",
         "title": "合约权限、升级与安全验收",
-        "summary": "从防御角度审阅角色、升级、外部调用与应急流程"
+        "summary": "从合约角色、升级入口、外部调用到应急流程，写出可复核的发布安全检查。"
       },
       {
         "path": "course/03-development/08-dapp-release.md",
         "title": "DApp 发布、监控与重试",
-        "summary": "设计前端交易状态、索引一致性及应急演练"
+        "summary": "为 DApp 发布设计交易确认、索引延迟和重试监控，并演练一次失败恢复。"
       },
       {
         "path": "course/03-development/09-transaction-ui-state-machine.md",
         "title": "交易前端状态机 · 从点击到业务完成",
-        "summary": "统一签名、提交、替换、失败与确认时的页面文案和恢复条件"
+        "summary": "把钱包拒签、广播、替换、回执失败与最终确认映射为交易页状态和恢复动作。"
       },
       {
         "path": "course/03-development/10-release-deployment-review.md",
         "title": "合约发版验收 · 部署证据与角色交接",
-        "summary": "整理合约地址、编译产物、角色差异与回退条件"
+        "summary": "整理部署地址、编译产物和角色变更，用证据确认上线结果与回退条件。"
       },
       {
         "path": "course/03-development/11-onchain-analytics.md",
         "title": "链上数据分析 · 事件、口径与数据延迟",
-        "summary": "定义能复跑的活跃、交易额、收入与留存统计"
+        "summary": "为活跃地址、交易额、收入和留存定义数据范围、确认口径与可复跑的计算方法。"
       },
       {
         "path": "course/03-development/12-solidity-event-workshop.md",
         "title": "Solidity 事件实训 · 业务状态与索引字段",
-        "summary": "将本地的订单核销状态、日志与读取结果对应起来"
+        "summary": "用票券核销例子对照合约读取、事件日志与索引结果，验证重复操作和失联后的回扫。"
       },
       {
         "path": "course/03-development/13-webhook-delivery.md",
         "title": "Webhook 回调 · 签名核验、重复和乱序",
-        "summary": "为支付或索引通知设计可靠的接收与重放"
+        "summary": "设计回调的签名校验、去重和乱序处理，验证服务重启后如何安全重放通知。"
       },
       {
         "path": "course/03-development/14-indexed-data-schema.md",
         "title": "事件索引表 · 原始记录、业务读模型与重建",
-        "summary": "为链上查询建最小可追溯的数据表和游标"
+        "summary": "将原始日志和业务读模型分开存储，用游标与重组记录支持追溯和重建。"
       }
     ],
     "firstRead": [
@@ -254,73 +264,73 @@
     "id": "04-scaling",
     "title": "扩容、跨链与可验证计算",
     "audience": "进阶读者",
-    "summary": "追踪 L2、跨链消息与证明系统中的执行、验证和最终性。",
+    "summary": "按源链、消息和目标链追踪跨链操作，再用 Rollup、数据可用性和证明机制解释确认与退出条件。",
     "result": "能为跨链转账画出源链、消息、目标链与故障处理流程。",
     "lessons": [
       {
         "path": "course/04-scaling/01-layer-2.md",
         "title": "Layer 2、Rollup 与退出",
-        "summary": "分清 Rollup、侧链和 Validium，理解排序器确认与最终结算的差别"
+        "summary": "从用户交易到 L1 结算追踪 Rollup，比较侧链和 Validium 的数据与退出条件。"
       },
       {
         "path": "course/04-scaling/02-layer-3.md",
         "title": "Layer 3 与应用专用层",
-        "summary": "理解 L3 的常见技术含义，并区分架构层级、同名产品和预测市场"
+        "summary": "从业务专用链的交易路径分析 Layer 3，说明上层服务依赖哪些下层结算能力。"
       },
       {
         "path": "course/04-scaling/03-data-availability.md",
         "title": "模块化区块链与数据可用性",
-        "summary": "区分执行、结算、数据可用性和长期存储，理解 DAS 的作用与边界"
+        "summary": "用一个 Rollup 批次说明执行、结算、可用性抽样与长期归档的职责分工。"
       },
       {
         "path": "course/04-scaling/04-bridges.md",
         "title": "跨链桥与资产迁移",
-        "summary": "理解锁定铸造、销毁铸造和流动性桥，学会追踪跨链交易状态"
+        "summary": "对照锁定铸造、销毁铸造和流动性桥，按交易证据追踪源链到目标链的资金。"
       },
       {
         "path": "course/04-scaling/05-cross-chain-messaging.md",
         "title": "跨链消息、IBC 与中继",
-        "summary": "区分资产桥与通用消息的来源验证、顺序和超时"
+        "summary": "追踪跨链消息从源端到目标端的证明和中继，检查顺序、超时与接收结果。"
       },
       {
         "path": "course/04-scaling/06-zero-knowledge.md",
         "title": "零知识证明基础",
-        "summary": "分清公开陈述、私密见证、证明与验证，理解 ZK 如何用于隐私和扩容"
+        "summary": "用公开陈述、私密见证和验证器解释一次零知识证明，并判断哪些信息会对外暴露。"
       },
       {
         "path": "course/04-scaling/07-zkvm.md",
         "title": "zkVM 与可验证计算",
-        "summary": "区分通用 zkVM、zkEVM 与零知识属性，理解程序、输入和输出怎样绑定到同一份证明"
+        "summary": "沿程序、输入、输出与证明验证组件检查 zkVM，比较它与 zkEVM 的验证目标。"
       },
       {
         "path": "course/04-scaling/08-based-rollups.md",
         "title": "Based Rollup 与预确认",
-        "summary": "区分排序、执行、证明与最终性，理解 Based Rollup 的设计取向，以及预确认为什么不是最终结算"
+        "summary": "理解 Based Rollup 如何选择交易排序，核对预确认承诺与最终结算条件。"
       },
       {
         "path": "course/04-scaling/09-intents.md",
         "title": "意图交易、Solver 与链抽象",
-        "summary": "理解 Intent、Solver 与结算规则，分清“隐藏跨链步骤”和“消除跨链风险”"
+        "summary": "从用户表达交易目标开始，观察 Solver 如何报价、履约并提交结算证据。"
       },
       {
         "path": "course/04-scaling/10-rollup-withdrawal-operation.md",
         "title": "Rollup 提现 · 证明、等待与领取",
-        "summary": "追踪从 L2 退出到 L1 到账的不同状态"
+        "summary": "跟踪 L2 提现的证明、等待与 L1 领取记录，判断用户下一步可以做什么。"
       },
       {
         "path": "course/04-scaling/11-cross-chain-support.md",
         "title": "跨链支持工单 · 查路径、重试与人工处理",
-        "summary": "把源链、消息、目标链和做市支付对齐成可追踪工单"
+        "summary": "把源链、跨链消息、目标链和做市付款写进同一张工单，明确重试前的核对条件。"
       },
       {
         "path": "course/04-scaling/12-blobs-and-data-retention.md",
         "title": "Blob 与历史保留 · 发布数据之后还要保存什么",
-        "summary": "区分数据可用性期限、证明引用和可持续的历史数据访问"
+        "summary": "分清 Blob 发布后的可用期、证明引用和归档职责，规划历史回放需要的数据。"
       },
       {
         "path": "course/04-scaling/13-canonical-and-wrapped-assets.md",
         "title": "跨链资产身份 · 原生、桥接与可兑付凭证",
-        "summary": "用发行、托管、退出条件判断同名资产是否能互换"
+        "summary": "对比同名资产的发行方、托管关系和赎回入口，判断收款和退出时应使用哪个合约。"
       }
     ],
     "firstRead": [
@@ -333,83 +343,83 @@
     "id": "05-payments",
     "title": "代币、稳定币与资产上链",
     "audience": "产品与支付团队",
-    "summary": "识别不同资产的权利与发行机制，将链上支付落到订单和账务。",
+    "summary": "从稳定币收款到退款、结算与账本对账，逐步为商户设计能处理异常的支付流程。",
     "result": "能设计一张稳定币支付账单和完整的退款、对账流程。",
     "lessons": [
       {
         "path": "course/05-payments/01-token-standards.md",
         "title": "原生币、ERC-20、ERC-721 与 ERC-1155",
-        "summary": "根据用途选择标识、金额单位与授权模型"
+        "summary": "用货币、门票和批量资产三个场景比较原生币与 ERC 代币的单位、标识和授权。"
       },
       {
         "path": "course/05-payments/02-stablecoin-models.md",
         "title": "稳定币的发行、锚定与赎回",
-        "summary": "判断稳定币的支持资产、赎回条件和脱锚机制"
+        "summary": "沿储备、发行、交易和赎回追踪稳定币价格，分析脱锚时可用的退出路径。"
       },
       {
         "path": "course/05-payments/03-payment-reconciliation.md",
         "title": "稳定币收款、退款与对账",
-        "summary": "为商户订单设计付款确认、异常处理和退款记录"
+        "summary": "给商户订单定义链上确认和实际到账标准，处理分笔付款、异常收款和退款流水。"
       },
       {
         "path": "course/05-payments/04-stablecoin-payments.md",
         "title": "稳定币支付与 PayFi",
-        "summary": "区分稳定币、支付基础设施与支付融资，算清到账时间、汇兑和资金占用"
+        "summary": "沿一笔跨境稳定币付款拆出汇率、到账用时与在途资金，区分支付基础设施和融资服务。"
       },
       {
         "path": "course/05-payments/05-payment-networks.md",
         "title": "支付链案例：Tempo 与 Arc",
-        "summary": "理解为什么支付应用需要专门优化的链，区分稳定币转账、Gas 计费和法币结算，并能评估一条支付链的接入成本"
+        "summary": "以 Tempo 与 Arc 为案例，比较稳定币转账、Gas 计费、结算与业务接入条件。"
       },
       {
         "path": "course/05-payments/06-real-world-assets.md",
         "title": "RWA 与现实资产代币化",
-        "summary": "读懂资产、法律权利、托管、发行和赎回之间的关系"
+        "summary": "从资产持有人追到托管、发行和赎回安排，判断 RWA 代币承载的具体权利。"
       },
       {
         "path": "course/05-payments/07-tokenized-securities.md",
         "title": "代币化股票与链上证券",
-        "summary": "区分股票权利、经济敞口和合成衍生品，理解托管、赎回、分红与交易时段"
+        "summary": "检查代币化股票的托管、分红和赎回条款，辨认持股凭证与价格敞口。"
       },
       {
         "path": "course/05-payments/08-synthetic-dollars.md",
         "title": "合成美元与收益型稳定币",
-        "summary": "区分法币储备稳定币、合成美元与收益凭证，理解对冲如何降低方向敞口，并识别收益的来源和变化原因"
+        "summary": "比较法币储备与对冲型合成美元，追踪收益来源、对冲成本和赎回条件。"
       },
       {
         "path": "course/05-payments/09-custody-and-ramps.md",
         "title": "托管、出入金与余额迁移",
-        "summary": "理解银行、交易平台、钱包之间的资金路径"
+        "summary": "画出银行、交易平台和钱包之间的出入金路径，区分在途资金和可用余额。"
       },
       {
         "path": "course/05-payments/10-batch-payouts.md",
         "title": "批量付款 · 工资、退款与补发",
-        "summary": "为多笔付款设计审批、批次、部分失败和逐笔对账"
+        "summary": "把工资或退款列表拆成可审批的批次，跟踪每笔成功、失败和补发结果。"
       },
       {
         "path": "course/05-payments/11-subscriptions-and-invoices.md",
         "title": "订阅与发票 · 周期、额度与取消",
-        "summary": "把周期结算、授权撤销、续费提醒和服务权益分开设计"
+        "summary": "为稳定币订阅设置付款周期、额度与取消规则，并核对续费和服务权益的生效时机。"
       },
       {
         "path": "course/05-payments/12-checkout-and-fulfillment.md",
         "title": "商户收银台 · 从支付链接到发货",
-        "summary": "用订单与付款状态设计结账页面和服务端回调"
+        "summary": "从生成支付链接开始，串起订单、付款回调、链上核对和最终发货。"
       },
       {
         "path": "course/05-payments/13-double-entry-ledger.md",
         "title": "支付账本 · 实收、商户应付与独立退款",
-        "summary": "按资产和账务账户追踪付款、结算和冲销"
+        "summary": "用借贷记账区分实收、商户应付、结算和退款，验证每笔分录如何回到原订单。"
       },
       {
         "path": "course/05-payments/14-payment-routing-capacity.md",
         "title": "支付路由 · 目标资产、限额与失败切换",
-        "summary": "为多链收款和商户结算选择可执行路径"
+        "summary": "按目标币种、金额和链上容量选择收款路径，并设计备用路线与失败恢复。"
       },
       {
         "path": "course/05-payments/15-fx-and-settlement.md",
         "title": "汇率、结算批次与商户净收",
-        "summary": "解释报价币种、收款币种、账务币种与实际银行到账"
+        "summary": "把报价、收款、账本与银行到账金额对齐，复算汇差和商户净收。"
       }
     ],
     "firstRead": [
@@ -422,118 +432,118 @@
     "id": "06-defi",
     "title": "DeFi、流动性与收益",
     "audience": "进阶读者",
-    "summary": "沿着兑换、借贷、收益到清算理解资金流、费用和组合风险。",
+    "summary": "用模拟数据核算兑换、借贷、清算和金库份额，拆出每种收益的来源、成本与退出条件。",
     "result": "能离线算出兑换、健康因子和收益，并标明假设。",
     "lessons": [
       {
         "path": "course/06-defi/01-defi-overview.md",
         "title": "DeFi 全景与资金路径",
-        "summary": "理解兑换、借贷、稳定币和收益来源，并能解释一次组合操作依赖哪些协议"
+        "summary": "沿兑换、借贷、稳定币和收益分配追踪资金，标出组合操作依赖的各个协议。"
       },
       {
         "path": "course/06-defi/02-liquidity-pools.md",
         "title": "AMM 流动性池",
-        "summary": "手算恒定乘积兑换，区分池深度、LP 收益和无常损失"
+        "summary": "用恒定乘积模型手算兑换，观察池深度、价格变化和 LP 持仓损益。"
       },
       {
         "path": "course/06-defi/03-slippage.md",
         "title": "价格影响、滑点与最低输出",
-        "summary": "区分滑点、价格影响、点差和手续费，正确设置最低输出"
+        "summary": "比较报价、成交价与最低输出，区分滑点、价格影响、点差和手续费。"
       },
       {
         "path": "course/06-defi/04-mev-protection.md",
         "title": "MEV 与交易保护",
-        "summary": "理解链上 sandwich attack 的顺序，知道哪些措施能限制损失、哪些只改善体验"
+        "summary": "从交易排序理解 MEV 对成交的影响，并评估最低输出等保护措施的适用范围。"
       },
       {
         "path": "course/06-defi/05-uniswap-v2.md",
         "title": "Uniswap V2 公式与合约",
-        "summary": "推导 V2 报价，理解 Pair、Router 和预言机边界，避免把示例计算器当成完整防夹合约"
+        "summary": "用一组储备手算 V2 报价，并跟踪 Pair、Router 和价格引用如何衔接。"
       },
       {
         "path": "course/06-defi/06-uniswap-v4.md",
         "title": "Uniswap v4 与 Hooks",
-        "summary": "理解 Hook 的调用位置、PoolManager 与闪电记账的作用，并能判断自定义池增加了哪些能力和风险"
+        "summary": "定位 Uniswap v4 Hook 的调用环节，并评估统一池管理和闪电记账中的结算约束。"
       },
       {
         "path": "course/06-defi/07-concentrated-liquidity.md",
         "title": "集中流动性与交易聚合",
-        "summary": "解释价格区间、流动性利用率和路由成本"
+        "summary": "比较不同价格区间的流动性效率，再加入路由费用看交易实际成本。"
       },
       {
         "path": "course/06-defi/08-lending-liquidation.md",
         "title": "借贷、健康因子与清算",
-        "summary": "在给定价格、抵押率和债务参数下演算风险"
+        "summary": "随抵押品价格变化计算健康因子，找到仓位进入清算条件的边界。"
       },
       {
         "path": "course/06-defi/09-staking-basics.md",
         "title": "质押、LST 与机会成本",
-        "summary": "区分协议质押奖励、可转让凭证和退出风险"
+        "summary": "比较质押奖励与流动性质押凭证，估算退出时间、费用和机会成本。"
       },
       {
         "path": "course/06-defi/10-restaking.md",
         "title": "再质押与 LRT",
-        "summary": "分清 Staking、LST、Restaking 和 LRT，理解惩罚、收益与退出路径如何叠加"
+        "summary": "沿质押、再质押和 LRT 追踪收益、罚没与退出责任如何叠加。"
       },
       {
         "path": "course/06-defi/11-vaults.md",
         "title": "ERC-4626 金库与策略份额",
-        "summary": "分清资产与份额、接口标准与投资策略，理解策展人和分配者的权限，并计算金库净值"
+        "summary": "用资产与份额算金库净值，并核对策展人与资金分配者有权做什么。"
       },
       {
         "path": "course/06-defi/12-yield-tokenization.md",
         "title": "Pendle 与本金、收益拆分",
-        "summary": "理解 SY、PT、YT 的关系，计算 PT 的隐含收益，并解释为什么 YT 可能随着时间流逝而贬值"
+        "summary": "沿 SY、PT 和 YT 拆分现金流，用到期价值复算 PT 隐含收益并观察 YT 时间风险。"
       },
       {
         "path": "course/06-defi/13-btcfi.md",
         "title": "BTCFi 与比特币质押",
-        "summary": "区分包装 BTC、借贷、Bitcoin 扩展网络和 BTC 质押，追踪资产实际由谁控制"
+        "summary": "对照包装 BTC、借贷、扩展网络和质押，确认资金路径与资产控制方。"
       },
       {
         "path": "course/06-defi/14-yield-accounting.md",
         "title": "APR、APY 与收益归因",
-        "summary": "区分标称收益、复利、费用与持仓变动"
+        "summary": "用同一份持仓记录拆分标称利率、复利、费用和价格变化对净收益的影响。"
       },
       {
         "path": "course/06-defi/15-risk-parameter-review.md",
         "title": "借贷风控评审 · 抵押上限、清算与流动性",
-        "summary": "用同一份输入比较抵押仓位、上限与预言机情景"
+        "summary": "在不同价格和流动性情景下复算借贷风险，验证抵押上限与清算参数。"
       },
       {
         "path": "course/06-defi/16-swap-quote-review.md",
         "title": "聚合报价评审 · 报价方向、Gas 与落地",
-        "summary": "对同一报价输入比较不同路由的费用和执行约束"
+        "summary": "并排比较多条兑换路由的报价方向、Gas 和最低输出，确定可落地的执行条件。"
       },
       {
         "path": "course/06-defi/17-token-transfer-behavior.md",
         "title": "代币转账行为 · 手续费、重定基与余额差",
-        "summary": "处理实际到账与请求数量不一致的资产"
+        "summary": "用交易前后余额解释扣费转账与重定基代币的到账差异。"
       },
       {
         "path": "course/06-defi/18-atomic-liquidity.md",
         "title": "闪电流动性 · 原子借还与风控边界",
-        "summary": "用原子交易解释闪电借贷的用途、费用与风险检查"
+        "summary": "沿一次原子借还核对本金、费用及失败回滚，说明风控应验证哪些条件。"
       },
       {
         "path": "course/06-defi/19-curated-lending.md",
         "title": "策展借贷金库与隔离市场",
-        "summary": "核算金库净值、市场敞口和可赎回额度"
+        "summary": "读金库净值、市场分配和可用流动性，判断隔离市场仓位与当前可赎回额度。"
       },
       {
         "path": "course/06-defi/20-leverage-looping.md",
         "title": "循环借贷与杠杆收益",
-        "summary": "计算杠杆收益、借款成本、健康因子与退出路径"
+        "summary": "用债务和抵押品数据核算循环借贷的杠杆收益、健康因子及退出步骤。"
       },
       {
         "path": "course/06-defi/21-tokenized-treasury-yield.md",
         "title": "代币化国债与链上现金管理",
-        "summary": "比较份额净值、一级申赎和二级成交的资金路径"
+        "summary": "从一级申赎与二级交易读代币化国债，比较净值、成交价格和可用现金。"
       },
       {
         "path": "course/06-defi/22-liquidity-incentives.md",
         "title": "流动性激励、积分与 veToken",
-        "summary": "复算手续费、代币排放、积分和票权分配"
+        "summary": "用协议手续费、排放、积分与票权分配复算一轮流动性激励。"
       }
     ],
     "firstRead": [
@@ -546,113 +556,113 @@
     "id": "07-markets",
     "title": "交易市场、风控与量化",
     "audience": "交易系统开发者",
-    "summary": "从订单簿和仓位开始，理解执行差异、研究方法和系统风控。",
+    "summary": "跟踪订单、成交、仓位和资金流水，用模拟行情检查保证金、风控规则和恢复流程。",
     "result": "能写出含手续费、成交状态、拒单和对账的离线交易方案。",
     "lessons": [
       {
         "path": "course/07-markets/01-cex-spot.md",
         "title": "CEX 现货与订单簿",
-        "summary": "读懂交易对、订单类型和成交状态，区分平台账本成交与链上转账"
+        "summary": "用一笔部分成交的现货限价单，算清成交金额、手续费和剩余冻结资金。"
       },
       {
         "path": "course/07-markets/02-cex-derivatives.md",
         "title": "CEX 合约业务全流程",
-        "summary": "用 140 个场景算懂全仓、逐仓、最大可开量、强平价和组合保证金，走完下单到清算对账"
+        "summary": "用 140 个教学场景贯通下单、仓位、全仓与逐仓、风险限额、组合保证金、强平和对账。"
       },
       {
         "path": "course/07-markets/03-perp-dex.md",
         "title": "Perp DEX 与 Hyperliquid",
-        "summary": "区分交易架构、保证金、清算与代币叙事，理解链上撮合为什么不等于没有运营风险"
+        "summary": "以 Hyperliquid 为例追踪链上永续的撮合、保证金、清算与账户状态。"
       },
       {
         "path": "course/07-markets/04-open-derivatives.md",
         "title": "HIP-3、HIP-4 与开放市场",
-        "summary": "区分开放建市、永续合约和结果合约，理解市场部署者承担的职责，并计算两类产品的损益"
+        "summary": "比较 HIP-3 开放建市与 HIP-4 结果合约，用示例算损益并核对部署方职责。"
       },
       {
         "path": "course/07-markets/05-options-and-market-design.md",
         "title": "期权、到期与产品损益",
-        "summary": "对比现货、永续与期权在到期和价格波动下的现金流"
+        "summary": "用同一组价格和到期时间对比现货、永续和期权的现金流。"
       },
       {
         "path": "course/07-markets/06-risk-controls.md",
         "title": "交易系统风控与监控",
-        "summary": "建立交易前、交易中、交易后的控制机制，正确计算权益、回撤和敞口"
+        "summary": "用权益、回撤和敞口定义下单前、成交中和对账后的风控检查。"
       },
       {
         "path": "course/07-markets/07-copy-trading.md",
         "title": "跟单交易与执行偏差",
-        "summary": "理解跟单比例、成交偏差、系统同步和业绩评估"
+        "summary": "用两份成交记录比较领单与跟单的数量和价格，解释复制收益的差异。"
       },
       {
         "path": "course/07-markets/08-tradingview.md",
         "title": "TradingView、回测与告警",
-        "summary": "区分指标、策略回测和实盘执行，理解 Pine Script 与 Webhook 的边界"
+        "summary": "从图表指标到回测和 Webhook 告警，明确 TradingView 与实际订单执行的接口。"
       },
       {
         "path": "course/07-markets/09-grid-trading.md",
         "title": "网格交易与库存风险",
-        "summary": "计算网格价位与单格净收益，理解已实现收益和库存浮亏的差别"
+        "summary": "手算网格间距和单格净收益，并用库存变化解释单边行情的风险。"
       },
       {
         "path": "course/07-markets/10-cross-exchange-arbitrage.md",
         "title": "跨交易所价差与再平衡",
-        "summary": "使用买卖盘口与库存计算净收益，理解双腿失败和资金再平衡"
+        "summary": "用两个交易所的买卖盘和库存复算净价差，检查双腿失败与再平衡成本。"
       },
       {
         "path": "course/07-markets/11-triangular-arbitrage.md",
         "title": "三角套利与交易方向",
-        "summary": "用量纲检查乘除方向，计入三次手续费，并理解连续成交风险"
+        "summary": "沿三笔兑换核对价格单位、方向和手续费，计算三角路径的最终余额。"
       },
       {
         "path": "course/07-markets/12-basis-and-funding.md",
         "title": "基差、资金费率与对冲",
-        "summary": "区分交割基差交易与永续资金费策略，计算对冲后的收益与保证金风险"
+        "summary": "用交割合约和永续费率两组现金流复算对冲收益，并检查保证金是否够用。"
       },
       {
         "path": "course/07-markets/13-statistical-arbitrage.md",
         "title": "统计套利与样本外验证",
-        "summary": "区分相关性、协整和价差回归，理解样本外验证与前视偏差"
+        "summary": "比较相关性和协整，用样本外结果检验价差策略并查前视偏差。"
       },
       {
         "path": "course/07-markets/14-trading-engineering.md",
         "title": "交易脚本与订单工程",
-        "summary": "建立数据、信号、风控、订单和对账的完整链路，避免循环重复下单"
+        "summary": "梳理行情、信号、风控、执行和对账的接口，让脚本能查明发单与重试结果。"
       },
       {
         "path": "course/07-markets/15-research-and-backtesting.md",
         "title": "数据质量、回测与模拟成交",
-        "summary": "识别回测偏差并设计可复现实验"
+        "summary": "识别缺失行情、手续费和模拟滑点等变量，设计可以复跑的回测。"
       },
       {
         "path": "course/07-markets/16-market-making-inventory.md",
         "title": "做市与库存 · 从报价表到压力复盘",
-        "summary": "在模拟订单簿中追踪成交价差、库存和未实现损益"
+        "summary": "跟踪模拟做市的买卖报价、成交、库存与浮动损益，再做一次压力复盘。"
       },
       {
         "path": "course/07-markets/17-order-book-sequence-recovery.md",
         "title": "订单簿同步 · 快照、增量与序号缺口",
-        "summary": "从撮合快照和连续增量重建可用市场视图"
+        "summary": "用快照和连续增量还原盘口，演练发现序号缺口后的重建流程。"
       },
       {
         "path": "course/07-markets/18-derivative-settlement-prices.md",
         "title": "合约指标价格 · 成交价、标记价与结算价",
-        "summary": "区分保证金系统、资金费和持仓到期所用的不同价格"
+        "summary": "对照成交价、指数价、标记价和结算价，找出保证金、资金费和到期结算使用的价格。"
       },
       {
         "path": "course/07-markets/19-paper-trading.md",
         "title": "Paper Trading 模拟交易与成交账本",
-        "summary": "设计现货与永续的模拟成交、冻结余额、资金费和对账"
+        "summary": "定义模拟现货与永续成交规则，复核冻结余额、资金费和账本结果。"
       },
       {
         "path": "course/07-markets/20-prediction-market-operations.md",
         "title": "预测市场 · 开盘、争议和兑付",
-        "summary": "冻结事件规则，记录份额交易、裁定证据和兑付状态"
+        "summary": "沿开盘规则、结果争议和兑付记录追踪预测市场的份额状态。"
       },
       {
         "path": "course/07-markets/21-papertrade-protocol.md",
         "title": "Papertrade · 从交易亏损到 PAPER 质押与 USDC 分润",
-        "summary": "核算 HyperEVM 合成永续的已实现亏损、PAPER 发行、USDC 分润与利润兑付队列"
+        "summary": "用 HyperEVM 上的 Papertrade 案例复算已实现亏损、PAPER 发行、USDC 分润和盈利兑付队列。"
       }
     ],
     "firstRead": [
@@ -665,207 +675,331 @@
     "id": "08-applications",
     "title": "应用、治理与商业模式",
     "audience": "产品与研究人员",
-    "summary": "用资产、数据、权利和真实需求比较 NFT、DAO、游戏、社交和基础设施。",
+    "summary": "从 NFT、治理、票务和 DePIN 案例出发，核对用户权利、收入来源和业务执行的证据。",
     "result": "能画出应用的用户、收入、治理和退出关系。",
     "lessons": [
       {
         "path": "course/08-applications/01-nft-metadata-and-ipfs.md",
         "title": "NFT、元数据与 IPFS",
-        "summary": "区分代币所有权、内容访问与许可权利"
+        "summary": "核对 NFT 的代币所有权、元数据与 IPFS 内容，分清可访问内容与授权条款。"
       },
       {
         "path": "course/08-applications/02-dao-governance.md",
         "title": "DAO、提案、投票与金库",
-        "summary": "识别治理状态、票权分布与执行权限"
+        "summary": "追踪 DAO 提案从票权检查到金库执行，标明每个环节的角色和待办。"
       },
       {
         "path": "course/08-applications/03-gamefi.md",
         "title": "链游与资产经济",
-        "summary": "理解链上资产在游戏中的作用，并能检查奖励经济是否依赖持续新增资金"
+        "summary": "沿游戏资产的产出、消耗和兑换查验奖励来源，判断经济循环靠什么维持。"
       },
       {
         "path": "course/08-applications/04-socialfi.md",
         "title": "去中心化社交与 SocialFi",
-        "summary": "区分去中心化社交与社交金融，分析身份、内容存储和代币激励各自的作用"
+        "summary": "用用户身份、内容存储和激励三项比较去中心化社交与 SocialFi 产品。"
       },
       {
         "path": "course/08-applications/05-depin.md",
         "title": "DePIN 与服务交付",
-        "summary": "理解硬件供给、需求收入和代币激励的闭环，区分节点数量与有效服务能力"
+        "summary": "以设备、可用容量、订单和奖励为线索，评估 DePIN 项目的实际服务交付。"
       },
       {
         "path": "course/08-applications/06-prediction-markets.md",
         "title": "预测市场与结果结算",
-        "summary": "理解结果份额、市场隐含概率、预言机和争议结算，避免把价格当成事实"
+        "summary": "用结果份额和裁定证据解释预测市场，区分成交价格与最终结算依据。"
       },
       {
         "path": "course/08-applications/07-token-launches.md",
         "title": "代币发行平台与曲线",
-        "summary": "分清发行平台、平台上的代币和 Meme 文化，读懂曲线发行与迁移流程"
+        "summary": "跟踪曲线发行、定价和迁移节点，分清平台机制与单个市场的表现。"
       },
       {
         "path": "course/08-applications/08-inscriptions.md",
         "title": "Bitcoin Ordinals 与铭文",
-        "summary": "区分交易数据、Ordinal 编号、UTXO 与索引规则，理解铭文与 BRC-20 的关系"
+        "summary": "以 UTXO 和索引规则追踪 Bitcoin 铭文，理解 Ordinals 编号与 BRC-20 记账。"
       },
       {
         "path": "course/08-applications/09-runes.md",
         "title": "Bitcoin Runes 与 UTXO 代币",
-        "summary": "理解 Runes 的发行、铸造和转移，区分 Runes、铭文、BRC-20 与 THORChain 的 RUNE"
+        "summary": "从 etching、mint 和转移看 Runes 的 UTXO 记账，并与铭文和同名资产区分。"
       },
       {
         "path": "course/08-applications/10-tokenomics.md",
         "title": "代币供给、解锁与激励",
-        "summary": "拆解供给、流通、分配和收入的不同口径"
+        "summary": "从供给、流通、分配与激励读代币资料，拆出需要核对的解锁来源。"
       },
       {
         "path": "course/08-applications/11-enterprise-and-credentials.md",
         "title": "存证、供应链与可验证凭证",
-        "summary": "设计只上链必要摘要的企业流程"
+        "summary": "给一条供应链记录设计摘要存证，并说明原始资料应在哪里保管。"
       },
       {
         "path": "course/08-applications/12-membership-loyalty.md",
         "title": "会员与积分 · 发行、使用与权益边界",
-        "summary": "为会员凭证设计加入、兑换、过期和迁移流程"
+        "summary": "为会员与积分画出加入、获取、兑换、过期和迁移的业务流程。"
       },
       {
         "path": "course/08-applications/13-ticketing-and-redemption.md",
         "title": "链上票务 · 转让、核销与退款",
-        "summary": "定义票券持有权与活动实际入场记录的关系"
+        "summary": "用一张可转让票券区分购买、持有、核销与退款，并验证重复验票。"
       },
       {
         "path": "course/08-applications/14-nft-royalties-and-secondary.md",
         "title": "NFT 二级交易 · 版税、平台费与转让",
-        "summary": "区分链上版税接口、市场收取逻辑和卖家净收"
+        "summary": "按成交额、版税和平台费核算 NFT 卖家净收，检查市场实际执行的规则。"
       },
       {
         "path": "course/08-applications/15-governance-vote-delegation.md",
         "title": "治理委托 · 快照票权、委托人与执行结果",
-        "summary": "读懂余额、已委托票权和提案执行的独立记录"
+        "summary": "对照代币余额、委托票权和提案快照，追踪治理结果最后有没有执行。"
       },
       {
         "path": "course/08-applications/16-token-supply-model.md",
         "title": "代币经济学 · 流通量、解锁与稀释模型",
-        "summary": "用分配表、归属计划和领取事件核算每月流通量"
+        "summary": "用分配表、解锁计划与领取事件计算流通增量，并核对分母和日期。"
       },
       {
         "path": "course/08-applications/17-protocol-revenue.md",
         "title": "代币经济学 · 协议收入、补贴与金库",
-        "summary": "拆解手续费分成、补贴、回购和金库可支撑时间"
+        "summary": "从手续费收入、补贴、回购与金库流出，评估协议的实际现金流和可持续时间。"
       }
+    ],
+    "firstRead": [
+      "course/08-applications/01-nft-metadata-and-ipfs.md",
+      "course/08-applications/02-dao-governance.md",
+      "course/08-applications/13-ticketing-and-redemption.md"
     ]
   },
   {
     "id": "09-frontier",
     "title": "智能体、隐私与前沿专题",
     "audience": "进阶读者",
-    "summary": "辨认前沿提案的信任依赖、授权范围和验证条件。",
+    "summary": "按智能体授权、密码与隐私、智能账户、跨链结算四条线补课，结合规范和案例核对权限、状态与证据。",
     "result": "能写出一个智能体付款或隐私证明案例的接口与信任边界。",
     "lessons": [
       {
         "path": "course/09-frontier/01-ai-web3.md",
         "title": "AI 与 Web3 的应用分工",
-        "summary": "识别真正的技术结合点，区分链上记录、计算验证和模型质量"
+        "summary": "用 AI 助手案例区分链上记录、计算验证和模型结果，由此确定需要谁来验收。"
       },
       {
         "path": "course/09-frontier/02-x402.md",
         "title": "x402 与 API 付款",
-        "summary": "理解 HTTP 402、付款授权、验证与结算的区别，并设计不会重复扣款的智能体消费流程"
+        "summary": "顺着 HTTP 402 请求跟踪付款授权、验证与结算，并为 API 重试设计去重。"
       },
       {
         "path": "course/09-frontier/03-agent-identity.md",
         "title": "ERC-8004 与智能体身份",
-        "summary": "区分 Agent 身份、声誉、验证与真实能力，理解为什么链上评分不能消除欺诈"
+        "summary": "查看智能体的链上注册和声誉记录，判断哪些能力仍需通过外部证据验证。"
       },
       {
         "path": "course/09-frontier/04-agent-commerce.md",
         "title": "AP2 与智能体商务授权",
-        "summary": "区分购物意图、订单授权和付款授权，理解 AP2、x402 与 Agent 身份机制的分工"
+        "summary": "把购物意图、订单批准和付款授权放进同一个案例，辨认 AP2 与 x402 的分工。"
       },
       {
         "path": "course/09-frontier/05-identity-and-pop.md",
         "title": "数字身份与真人证明",
-        "summary": "区分身份、账户控制、真人性、唯一性与实名，理解匿名证明如何限制重复参与"
+        "summary": "从账户控制、真人性、唯一性和实名四项判断数字身份方案的保证范围。"
       },
       {
         "path": "course/09-frontier/06-zktls.md",
         "title": "zkTLS 与可验证链下数据",
-        "summary": "理解 TLS 会话、来源证明、选择性披露与业务真实性的区别，判断链下数据如何进入链上决策"
+        "summary": "用 TLS 来源证明与选择性披露解释 zkTLS，检查待验证业务声明的来源与时效。"
       },
       {
         "path": "course/09-frontier/07-fhe-and-privacy.md",
         "title": "FHE、MPC、TEE 与隐私计算",
-        "summary": "区分 FHE、ZK、MPC 与 TEE，理解密文计算、结果正确性和解密权限是不同问题"
+        "summary": "从密文计算、结果证明、密钥控制和硬件信任比较 FHE、ZK、MPC 与 TEE。"
       },
       {
         "path": "course/09-frontier/08-post-quantum.md",
         "title": "后量子签名与账户迁移",
-        "summary": "区分签名、密钥协商和哈希的风险，理解后量子算法与链上迁移为什么不是同一件事"
+        "summary": "为旧钱包和协议列出签名、密钥建立与验证规则的后量子迁移清单。"
       },
       {
         "path": "course/09-frontier/09-infofi.md",
         "title": "InfoFi 与注意力激励",
-        "summary": "区分广义信息金融与注意力奖励，读懂 Mindshare、评分和激励设计的局限"
+        "summary": "用 Mindshare、评分与奖励记录分析注意力激励，判断结果依赖哪些数据和规则。"
       },
       {
         "path": "course/09-frontier/10-desci.md",
         "title": "DeSci、科研资助与知识产权",
-        "summary": "理解科研资助、BioDAO、知识产权凭证与 AI 科研助手，区分资金热度和科学证据"
+        "summary": "从 BioDAO 资助、研究证据和知识产权权利评估 DeSci 项目。"
       },
       {
         "path": "course/09-frontier/11-tee-attestations.md",
         "title": "可信执行环境与远程证明",
-        "summary": "看懂证据、验证者和业务策略，解释硬件证明的边界"
+        "summary": "沿硬件证据、验证者和业务策略核对远程证明，了解它能支持的信任判断。"
       },
       {
         "path": "course/09-frontier/12-credential-status-revocation.md",
         "title": "可验证凭证 · 签发、出示与撤销",
-        "summary": "区分签名有效、声明真实、持有人绑定和业务可用"
+        "summary": "核对凭证签发、出示、持有人绑定、状态和撤销，判断业务何时可以接受它。"
+      },
+      {
+        "path": "course/09-frontier/13-ai-crypto-security.md",
+        "title": "AI 能破解加密算法吗？",
+        "summary": "从一笔拟付款区分凭证泄露、提示注入与密码分析，用钱包策略检查金额和收款方。"
+      },
+      {
+        "path": "course/09-frontier/14-quantum-cryptography-risk.md",
+        "title": "量子计算能破解哪些加密算法？",
+        "summary": "用实际密码参数与容错资源评估量子演示，分别判断 RSA、椭圆曲线签名和哈希风险。"
+      },
+      {
+        "path": "course/09-frontier/15-agent-tool-authorization.md",
+        "title": "AI 工具授权 · OAuth、MCP 与钱包权限",
+        "summary": "以退款为例划分 OAuth 工具访问、审批与钱包签名，验证重复提交只对应一条退款记录。"
+      },
+      {
+        "path": "course/09-frontier/16-wallet-delegation-review.md",
+        "title": "EIP-7702 委托评审 · 看懂钱包的权限变化",
+        "summary": "遇到业务交易回滚时分别核对委托状态和交易回执，并复核清除委托后的权限。"
+      },
+      {
+        "path": "course/09-frontier/17-peer-das.md",
+        "title": "PeerDAS 与 Blob 扩容",
+        "summary": "顺着纠删编码、数据列、抽样和重建读 PeerDAS，规划 Rollup 的历史归档。"
+      },
+      {
+        "path": "course/09-frontier/18-passkey-p256-verification.md",
+        "title": "P-256 与 Passkey 的链上验证",
+        "summary": "跟踪 WebAuthn 挑战与 P-256 验证，确认 Passkey 签名怎样绑定链上付款。"
+      },
+      {
+        "path": "course/09-frontier/19-modular-smart-accounts.md",
+        "title": "ERC-7579 模块化智能账户",
+        "summary": "评审验证器、执行器、Fallback 与 Hook 的职责，测试模块卸载后仍需复核的权限。"
+      },
+      {
+        "path": "course/09-frontier/20-content-provenance.md",
+        "title": "C2PA 内容凭证与 AI 内容溯源",
+        "summary": "通过内容绑定、签发者与编辑记录核对 C2PA 凭证，并解释凭证缺失时如何展示。"
+      },
+      {
+        "path": "course/09-frontier/21-clear-signing.md",
+        "title": "ERC-7730 清晰签名 · 钱包如何解释待签内容",
+        "summary": "检查清晰签名描述是否匹配目标链、合约与调用，核对用户看到的授权对象与金额。"
+      },
+      {
+        "path": "course/09-frontier/22-transaction-gas-cap.md",
+        "title": "EIP-7825 单笔交易 Gas 上限",
+        "summary": "给超过单笔 Gas 限额的业务设计拆批、独立确认和部分成功的恢复流程。"
+      },
+      {
+        "path": "course/09-frontier/23-transfer-with-authorization.md",
+        "title": "ERC-3009 签名转账授权与支付对账",
+        "summary": "从离线签名和 nonce 追到代提交与链上到账，为 ERC-3009 执行记录和订单对账。"
+      },
+      {
+        "path": "course/09-frontier/24-validator-withdrawal-requests.md",
+        "title": "EIP-7002 验证者退出与提款请求",
+        "summary": "沿执行层请求、共识处理和验证者状态确认退出进度，按提款地址对账。"
+      },
+      {
+        "path": "course/09-frontier/25-smart-wallet-signatures.md",
+        "title": "ERC-1271 与 ERC-6492 · 智能钱包如何验证签名",
+        "summary": "检查普通账户、已部署智能钱包和预部署钱包签名，并核对登录 nonce 与会话边界。"
+      },
+      {
+        "path": "course/09-frontier/26-async-tokenized-vaults.md",
+        "title": "ERC-7540 异步金库 · 从提交请求到领取份额",
+        "summary": "按待处理、可领取和已领取展示异步金库，区分估算份额与实际到账。"
+      },
+      {
+        "path": "course/09-frontier/27-beacon-roots-in-evm.md",
+        "title": "EIP-4788 · 在 EVM 中验证共识层数据",
+        "summary": "用信标区块根验证 SSZ 证明路径，再检查验证者、时间戳与证明时效。"
+      },
+      {
+        "path": "course/09-frontier/28-blob-fee-reserve.md",
+        "title": "EIP-7918 · Rollup 怎样估算 Blob 发布费用",
+        "summary": "分别核算执行费用与 Blob 费用，比较两种批次大小和发布等待时间的成本。"
+      },
+      {
+        "path": "course/09-frontier/29-cctp-settlement.md",
+        "title": "Circle CCTP · 跨链 USDC 怎样完成结算",
+        "summary": "从源链销毁、Circle 签名证明到目标链铸造定位 CCTP 付款进度。"
+      },
+      {
+        "path": "course/09-frontier/30-cross-chain-messaging-gateways.md",
+        "title": "ERC-7786 · 跨链消息网关与业务确认",
+        "summary": "核对跨链网关、源端发送者与执行记录，验证相同业务消息重复到达时的处理。"
+      },
+      {
+        "path": "course/09-frontier/31-permit-and-payment.md",
+        "title": "ERC-2612 Permit · 签名额度怎样用于付款",
+        "summary": "跟踪 Permit 签名提交、额度更新与实际转账，复算支付完成时的剩余额度。"
+      },
+      {
+        "path": "course/09-frontier/32-social-recovery.md",
+        "title": "ERC-7093 社交恢复 · 设备丢失后怎样换签名人",
+        "summary": "用设备遗失案例验证守护人门槛、签名人更换和旧会话授权清理。"
+      },
+      {
+        "path": "course/09-frontier/33-wallet-execution-permissions.md",
+        "title": "ERC-7715 钱包执行权限 · 给 AI 助手设置付款边界",
+        "summary": "为自动付款写出目标、单笔与累计额度、到期和撤销条件，并验收并发请求。"
+      },
+      {
+        "path": "course/09-frontier/34-rollup-payment-finality.md",
+        "title": "Rollup 支付终局性 · 从看到交易到商户发货",
+        "summary": "将 OP Stack 确认阶段映射到发货门槛，演练交易重组后的订单恢复。"
       }
+    ],
+    "firstRead": [
+      "course/09-frontier/01-ai-web3.md",
+      "course/09-frontier/02-x402.md",
+      "course/09-frontier/15-agent-tool-authorization.md"
     ]
   },
   {
     "id": "10-projects",
     "title": "练习、验收与术语",
     "audience": "全体读者",
-    "summary": "用模拟数据把钱包、兑换和支付串成可检查的交付物。",
+    "summary": "选钱包、兑换、支付或协议评审项目，用模拟数据交付流程图、测试用例与验收证据。",
     "result": "独立完成一项课程项目，提交状态图、测试用例和验收记录。",
     "lessons": [
       {
         "path": "course/10-projects/01-project-wallet-reader.md",
         "title": "项目一 · 钱包资产与交易状态",
-        "summary": "交付只读钱包页状态图和一组测试数据"
+        "summary": "用一组模拟资产与交易记录，交付只读钱包页的状态图和验收用例。"
       },
       {
         "path": "course/10-projects/02-project-swap.md",
         "title": "项目二 · 兑换报价与状态机",
-        "summary": "用模拟储备交付报价、保护参数和交易回执状态"
+        "summary": "用两组储备与报价参数，交付兑换计算、保护条件和交易状态图。"
       },
       {
         "path": "course/10-projects/03-project-payments.md",
         "title": "项目三 · 稳定币收款与对账",
-        "summary": "交付订单模型、事件对账和失败恢复测试"
+        "summary": "建一张模拟稳定币账单，用到账、重复通知和失败恢复的样本验证对账流程。"
       },
       {
         "path": "course/10-projects/04-project-protocol-review.md",
         "title": "项目四 · 协议评审与产品设计",
-        "summary": "写出能让产品、开发和风控共同复核的架构评审"
+        "summary": "为一项协议整理接口、信任边界和验收证据，供产品、开发和风控共同复核。"
       },
       {
         "path": "course/10-projects/05-glossary.md",
         "title": "中文术语速查",
-        "summary": "能用简短、准确的词义定位应读章节"
+        "summary": "从状态、权限、结算、价格、索引和治理术语定位对应课程。"
       },
       {
         "path": "course/10-projects/06-project-incident-drill.md",
         "title": "项目五 · 链上支付上线与故障演练",
-        "summary": "交付跨团队发布清单、对账证据和异常工单手册"
+        "summary": "演练一次链上支付发布与故障恢复，交付发布清单、日志证据与工单处理记录。"
       },
       {
         "path": "course/10-projects/07-project-build-checkout.md",
         "title": "项目六 · 搭一个可验收的链上收银台",
-        "summary": "结合界面、模拟回调、订单状态与故障验收，交付完整支付流程"
+        "summary": "搭建模拟链上收银台，用订单状态、付款回调和发货验收跑通全流程。"
       }
+    ],
+    "firstRead": [
+      "course/10-projects/05-glossary.md",
+      "course/10-projects/01-project-wallet-reader.md"
     ]
   }
 ]

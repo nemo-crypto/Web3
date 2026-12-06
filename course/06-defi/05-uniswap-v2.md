@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：推导 V2 报价，理解 Pair、Router 和预言机边界，避免把示例计算器当成完整防夹合约。
+> **学完能做到**　用一组储备手算 V2 报价，并跟踪 Pair、Router 和价格引用如何衔接。
 >
 > **建议先读**：[流动性池](02-liquidity-pools.md)、[滑点](03-slippage.md)、[防夹](04-mev-protection.md)。
 

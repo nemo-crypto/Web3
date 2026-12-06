@@ -134,7 +134,7 @@ export function homePage(ctx) {
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> 面向新手的中文课程</p>
         <h1>从一笔交易，<br>读懂 <em>Web3</em></h1>
-        <p class="hero-description">从钱包授权、合约执行，到商户入账。用案例拆解业务、用实验验证结果，再把原理写进自己的项目。</p>
+        <p class="hero-description">从追踪一笔交易开始，读懂钱包授权、合约回执和商户账单。按学习路线打基础，或按业务问题直接查课。</p>
         <div class="hero-actions">
           <a class="button button-primary" href="${href(ctx, first.path)}" data-resume>开始第一课 <span aria-hidden="true">→</span></a>
           <a class="button button-secondary" href="${href(ctx, practice)}">打开实验室 <span aria-hidden="true">↗</span></a>
@@ -234,6 +234,7 @@ export function stagePage(ctx, stage) {
           <h2 id="stage-first-read-title">第一次读这个阶段</h2>
           <ol>${firstRead.map(lesson => `<li><a href="${href(ctx, lesson.path)}">${text(lesson.title)}</a></li>`).join('')}</ol>
         </nav>` : ''}
+        ${ctx.doc.readingGuide ? `<nav class="stage-first-read" aria-labelledby="按问题选读">${ctx.doc.readingGuide}</nav>` : ''}
         <section aria-labelledby="stage-list-title" class="stage-lessons" data-stage-progress>
           <div class="stage-list-header"><h2 id="stage-list-title">本阶段课程</h2><span data-stage-label></span></div>
           <progress class="stage-progress" max="${stage.lessons.length}" value="0" aria-label="本阶段完成进度"></progress>
@@ -255,7 +256,7 @@ export function catalogPage(ctx) {
   return `<div class="container catalog-page">
     ${breadcrumb(ctx)}
     <div class="catalog-intro"><div><p class="eyebrow">课程目录</p><h1>找到下一课</h1>
-      <p>按方向浏览 ${ctx.lessonEntries.length} 课，或输入标题与关键词快速定位。</p></div>
+      <p>从 ${ctx.catalog.length} 个阶段、${ctx.lessonEntries.length} 门课中选读。按阶段筛选，或搜索关键词，再看每课的学习目标。</p></div>
       <a class="button button-secondary" href="${href(ctx, practice)}">打开实验室 ↗</a>
     </div>
     <div class="catalog-layout">
@@ -285,7 +286,7 @@ export function labPage(ctx) {
   return `<div class="container lab-page">
     <nav class="breadcrumb" aria-label="当前位置"><a href="${href(ctx, 'README.md')}">课程首页</a><span aria-hidden="true">/</span><span>交互实验室</span></nav>
     <div class="lab-intro"><div><p class="eyebrow">模拟环境</p><h1>Web3 交互实验室</h1>
-      <p>改变交易参数、模拟价格下跌，或重放一条付款事件。结果随操作实时更新。</p></div>
+      <p>调整交易规模看兑换报价，降低抵押物价格看健康因子，重放付款事件核对入账金额。每次只改一项输入，比较前后结果。</p></div>
       <div class="lab-intro-figure" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     </div>
     <nav class="lab-nav" aria-label="实验导航">${labPages.map(lab => `<a href="#${lab.id}">${text(lab.title)}</a>`).join('')}</nav>
@@ -328,7 +329,7 @@ export function businessPage(ctx) {
     <nav class="breadcrumb" aria-label="当前位置"><a href="${href(ctx, 'README.md')}">课程首页</a><span aria-hidden="true">/</span><span>业务案例库</span></nav>
     <header class="business-intro">
       <div><p class="eyebrow">案例与验收</p><h1>Web3 业务案例库</h1>
-        <p>从一张订单、一个钱包请求或一笔交易出发，判断现在知道什么、还要查什么，再决定下一步。</p></div>
+        <p>用一张订单、一次钱包授权或一笔交易练习排查问题。先定位状态，再核对证据，最后决定下一步。展开案例可以核对所需证据和处理顺序。</p></div>
       <ol class="business-method" aria-label="案例分析方法">
         <li><span>01</span><strong>定位业务状态</strong></li>
         <li><span>02</span><strong>核对关键证据</strong></li>

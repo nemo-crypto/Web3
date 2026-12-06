@@ -6,7 +6,7 @@
 
 **[在线体验 · 打开 Web3 实战课程](https://nemo-crypto.github.io/Web3/)**
 
-从一笔交易开始，学会解释钱包、合约和链上业务。11 个阶段，共 148 课，覆盖区块链原理、资产与支付、DApp 开发、DeFi、交易系统、治理和前沿协议。
+这套中文实战课程有 11 个阶段、170 课。你可以从追踪一笔交易开始，学会读懂钱包授权、合约回执和商户账单，也可以按项目需要查阅 DApp 开发、DeFi、交易风控、治理和前沿协议。每课开头写明学完能完成的操作或判断。
 
 第一次接触 Web3，可以先读[一张票的购票、转让和验票流程](course/00-start/01-web3-in-practice.md)，再按[零基础六站路线](course/00-start/02-reading-path.md#第一次阅读按这六站走)练习看到账、钱包弹窗和支付记录。全程使用模拟数据。已有经验也可以沿业务路线直接跳读。
 
@@ -35,10 +35,12 @@
 | 06 | [DeFi、流动性与收益](course/06-defi/README.md) | 22 | 能离线算出兑换、健康因子和收益，并标明假设。 |
 | 07 | [交易市场、风控与量化](course/07-markets/README.md) | 21 | 能写出含手续费、成交状态、拒单和对账的离线交易方案。 |
 | 08 | [应用、治理与商业模式](course/08-applications/README.md) | 17 | 能画出应用的用户、收入、治理和退出关系。 |
-| 09 | [智能体、隐私与前沿专题](course/09-frontier/README.md) | 12 | 能写出一个智能体付款或隐私证明案例的接口与信任边界。 |
+| 09 | [智能体、隐私与前沿专题](course/09-frontier/README.md) | 34 | 能写出一个智能体付款或隐私证明案例的接口与信任边界。 |
 | 10 | [练习、验收与术语](course/10-projects/README.md) | 7 | 独立完成一项课程项目，提交状态图、测试用例和验收记录。 |
 
 [逐课目录](course/README.md) · [业务案例库](reference/business-cases.md) · [交互实验室](reference/practice-lab.md) · [中文术语速查](course/10-projects/05-glossary.md) · [前沿资料核验记录](reference/frontier-reading-notes.md) · [旧文件名对照](reference/file-map.md)
+
+想了解 AI 和量子计算对密码系统的影响，可以从 [AI 与密码安全](course/09-frontier/13-ai-crypto-security.md)、[量子计算与密码风险](course/09-frontier/14-quantum-cryptography-risk.md) 和 [后量子签名与账户迁移](course/09-frontier/08-post-quantum.md) 开始，再到 [前沿专题目录](course/09-frontier/README.md) 查找智能体授权、隐私计算和协议标准。
 
 ## 按业务场景查阅
 
@@ -52,6 +54,15 @@
 | 研究模拟交易、链上永续和预测市场 | [Paper Trading 模拟交易](course/07-markets/19-paper-trading.md) · [Papertrade 亏损发行与质押](course/07-markets/21-papertrade-protocol.md) · [预测市场裁定与兑付](course/07-markets/20-prediction-market-operations.md) |
 | 复核代币经济模型 | [供给、解锁和稀释](course/08-applications/16-token-supply-model.md) · [协议收入、补贴和金库](course/08-applications/17-protocol-revenue.md) |
 | 设计会员、积分或票券 | [会员与积分](course/08-applications/12-membership-loyalty.md) · [票务转让与核销](course/08-applications/13-ticketing-and-redemption.md) |
+
+## 用参考资料练习
+
+| 你想做什么 | 去哪里 |
+| --- | --- |
+| 先独立答题，再核对步骤与答案 | [新手跟做练习](reference/beginner-workbook.md) |
+| 从业务状态和证据判断下一步 | [业务案例库](reference/business-cases.md) |
+| 调整参数或重放事件，观察结果怎么变 | [交互实验室](reference/practice-lab.md) |
+| 核对术语、官方规范或既有笔记中的旧路径 | [术语速查](course/10-projects/05-glossary.md) · [前沿资料](reference/frontier-reading-notes.md) · [旧文件名对照](reference/file-map.md) |
 
 ## 用同一套方法读项目
 

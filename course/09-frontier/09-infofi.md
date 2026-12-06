@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分广义信息金融与注意力奖励，读懂 Mindshare、评分和激励设计的局限。
+> **学完能做到**　用 Mindshare、评分与奖励记录分析注意力激励，判断结果依赖哪些数据和规则。
 >
 > **建议先读**：[SocialFi](../08-applications/04-socialfi.md)、[预测市场](../08-applications/06-prediction-markets.md)、[AI + Web3](01-ai-web3.md)。
 >

@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：识别真正的技术结合点，区分链上记录、计算验证和模型质量。
+> **学完能做到**　用 AI 助手案例区分链上记录、计算验证和模型结果，由此确定需要谁来验收。
 >
 > **建议先读**：[公链](../01-blockchain/01-public-blockchains.md)、[零知识证明](../04-scaling/06-zero-knowledge.md)。
 
@@ -114,6 +114,7 @@ flowchart LR
 
 ## 8. 延伸阅读
 
+- [AI 能破解加密算法吗？](13-ai-crypto-security.md)与 [AI 工具授权](15-agent-tool-authorization.md)。
 - [MPC 钱包](../02-wallets/06-mpc-wallets.md)、[风险控制与监控](../07-markets/06-risk-controls.md)。
 - [Ethereum AI 相关开发入口](https://ethereum.org/en/developers/)、[NIST AI 风险管理框架](https://www.nist.gov/itl/ai-risk-management-framework)。
 

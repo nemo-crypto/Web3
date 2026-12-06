@@ -2,7 +2,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学完能做到**：判断钱包弹窗将授予怎样的链上或链下权限。
+> **学完能做到**　查看钱包弹窗里的链、权限对象、额度和时效，并核对撤销之后的链上状态。
 
 ## 先看一个场景
 
@@ -47,6 +47,7 @@ DApp 请求为某合约授予额度，然后用户取消兑换。已经写入链
 ## 延伸阅读
 
 - [EIP-712](https://eips.ethereum.org/EIPS/eip-712)
+- [Permit 用于付款时怎样对账](../09-frontier/31-permit-and-payment.md)
 - [ERC-2612](https://eips.ethereum.org/EIPS/eip-2612)
 
 ---

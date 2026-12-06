@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：分清 Rollup、侧链和 Validium，理解排序器确认与最终结算的差别。
+> **学完能做到**　从用户交易到 L1 结算追踪 Rollup，比较侧链和 Validium 的数据与退出条件。
 >
 > **建议先读**：[Layer1](../01-blockchain/04-layer-1.md)。
 

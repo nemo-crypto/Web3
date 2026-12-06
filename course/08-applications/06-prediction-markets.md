@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解结果份额、市场隐含概率、预言机和争议结算，避免把价格当成事实。
+> **学完能做到**　用结果份额和裁定证据解释预测市场，区分成交价格与最终结算依据。
 >
 > **建议先读**：[CEX 现货](../07-markets/01-cex-spot.md)、[DeFi](../06-defi/01-defi-overview.md)、[Layer3](../04-scaling/02-layer-3.md)。
 >

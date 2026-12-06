@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分购物意图、订单授权和付款授权，理解 AP2、x402 与 Agent 身份机制的分工。
+> **学完能做到**　把购物意图、订单批准和付款授权放进同一个案例，辨认 AP2 与 x402 的分工。
 >
 > **建议先读**：[x402](02-x402.md)、[ERC-8004 与 KYA](03-agent-identity.md)、[账户抽象](../02-wallets/07-account-abstraction.md)。
 >

@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分签名、密钥协商和哈希的风险，理解后量子算法与链上迁移为什么不是同一件事。
+> **学完能做到**　为旧钱包和协议列出签名、密钥建立与验证规则的后量子迁移清单。
 >
 > **建议先读**：[公链](../01-blockchain/01-public-blockchains.md)、[钱包开发分类](../02-wallets/01-wallet-types.md)、[零知识证明](../04-scaling/06-zero-knowledge.md)。
 >
@@ -114,6 +114,7 @@ ZK 或 MPC 系统也不是自动免疫：要看使用的曲线、承诺、签名
 
 ## 8. 官方资料与继续搜索
 
+- [量子计算能破解哪些加密算法？](14-quantum-cryptography-risk.md)
 - [NIST FIPS 204：ML-DSA](https://csrc.nist.gov/pubs/fips/204/final)：已读取的正式签名标准与维护说明。
 - [State of Crypto 2025](https://a16zfrontier.com/posts/article/state-of-crypto-report-2025/)：包含后量子路线的行业讨论；不将其中展望当作攻击能力证明。
 - **检索词**：`post-quantum cryptography blockchain`、`ML-DSA`、`FIPS 204`、`quantum resistant wallets`、`后量子签名`。

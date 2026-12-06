@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分 FHE、ZK、MPC 与 TEE，理解密文计算、结果正确性和解密权限是不同问题。
+> **学完能做到**　从密文计算、结果证明、密钥控制和硬件信任比较 FHE、ZK、MPC 与 TEE。
 >
 > **建议先读**：[零知识证明](../04-scaling/06-zero-knowledge.md)、[MPC 钱包](../02-wallets/06-mpc-wallets.md)、[AI + Web3](01-ai-web3.md)。
 >

@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：理解 Runes 的发行、铸造和转移，区分 Runes、铭文、BRC-20 与 THORChain 的 RUNE。
+> **学完能做到**　从 etching、mint 和转移看 Runes 的 UTXO 记账，并与铭文和同名资产区分。
 >
 > **建议先读**：[铭文](08-inscriptions.md)。
 

@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分身份、账户控制、真人性、唯一性与实名，理解匿名证明如何限制重复参与。
+> **学完能做到**　从账户控制、真人性、唯一性和实名四项判断数字身份方案的保证范围。
 >
 > **建议先读**：[零知识证明](../04-scaling/06-zero-knowledge.md)、[SocialFi](../08-applications/04-socialfi.md)、[ERC-8004 与 KYA](03-agent-identity.md)。
 >

@@ -86,7 +86,17 @@ function loadPage(source, text) {
     }
   }
 
+  const guideHeading = tokens.findIndex((token, index) => (
+    token.type === 'heading_open' && token.tag === 'h2' && tokens[index + 1].content === '按问题选读'
+  ));
+  const guideEnd = tokens.findIndex((token, index) => (
+    index > guideHeading && token.type === 'heading_open' && Number(token.tag[1]) <= 2
+  ));
+
   return {
+    readingGuide: guideHeading === -1 ? '' : markdown.renderer.render(
+      tokens.slice(guideHeading, guideEnd === -1 ? tokens.length : guideEnd), markdown.options, env,
+    ),
     title: tokens.find(t => t.type === 'heading_open') ? tokens[tokens.findIndex(t => t.type === 'heading_open') + 1].content : source,
     toc,
     html: markdown.renderer.render(tokens, markdown.options, env),

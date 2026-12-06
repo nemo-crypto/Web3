@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分股票权利、经济敞口和合成衍生品，理解托管、赎回、分红与交易时段。
+> **学完能做到**　检查代币化股票的托管、分红和赎回条款，辨认持股凭证与价格敞口。
 >
 > **建议先读**：[RWA](06-real-world-assets.md)、[Perp DEX](../07-markets/03-perp-dex.md)、[稳定币支付](04-stablecoin-payments.md)。
 >

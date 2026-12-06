@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分通用 zkVM、zkEVM 与零知识属性，理解程序、输入和输出怎样绑定到同一份证明。
+> **学完能做到**　沿程序、输入、输出与证明验证组件检查 zkVM，比较它与 zkEVM 的验证目标。
 >
 > **建议先读**：[零知识证明](06-zero-knowledge.md)、[Layer2](01-layer-2.md)、[AI + Web3](../09-frontier/01-ai-web3.md)。
 >

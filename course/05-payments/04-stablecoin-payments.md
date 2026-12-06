@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分稳定币、支付基础设施与支付融资，算清到账时间、汇兑和资金占用。
+> **学完能做到**　沿一笔跨境稳定币付款拆出汇率、到账用时与在途资金，区分支付基础设施和融资服务。
 >
 > **建议先读**：[DeFi](../06-defi/01-defi-overview.md)、[RWA](06-real-world-assets.md)、[跨链桥](../04-scaling/04-bridges.md)。
 >
@@ -125,6 +125,7 @@ Circle CCTP 的官方资料描述以销毁和铸造等机制实现原生资产�
 
 ## 8. 官方资料与继续搜索
 
+- [CCTP 的跨链结算与对账](../09-frontier/29-cctp-settlement.md)
 - [Circle CCTP 文档](https://developers.circle.com/cctp)：实际跨链机制，具体支持范围按当前文档核对。
 - [State of Crypto 2025](https://a16zfrontier.com/posts/article/state-of-crypto-report-2025/)：支付与采用背景，报告数据不代表当前实时值。
 - [2026 趋势展望](https://a16zfrontier.com/posts/article/big-ideas-things-excited-about-crypto-2026/)：稳定币支付的展望，不作为已实现结果。

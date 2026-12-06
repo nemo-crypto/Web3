@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分开放建市、永续合约和结果合约，理解市场部署者承担的职责，并计算两类产品的损益。
+> **学完能做到**　比较 HIP-3 开放建市与 HIP-4 结果合约，用示例算损益并核对部署方职责。
 >
 > **前置知识**：[Perp DEX 与 Hyperliquid](03-perp-dex.md)、[预测市场](../08-applications/06-prediction-markets.md)。
 >

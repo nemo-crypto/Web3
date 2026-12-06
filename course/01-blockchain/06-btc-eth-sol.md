@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：用同一套维度比较三种生态，避免把币价、TPS 和技术能力混成一张排行榜。
+> **学完能做到**　用账户模型、费用、最终性与工具生态比较 Bitcoin、Ethereum 和 Solana。
 >
 > **建议先读**：[公链](01-public-blockchains.md)、[Layer1](04-layer-1.md)。
 

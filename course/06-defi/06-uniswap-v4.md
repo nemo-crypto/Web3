@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解 Hook 的调用位置、PoolManager 与闪电记账的作用，并能判断自定义池增加了哪些能力和风险。
+> **学完能做到**　定位 Uniswap v4 Hook 的调用环节，并评估统一池管理和闪电记账中的结算约束。
 >
 > **前置知识**：[流动性池](02-liquidity-pools.md)、[滑点](03-slippage.md)、[防夹](04-mev-protection.md)。
 >

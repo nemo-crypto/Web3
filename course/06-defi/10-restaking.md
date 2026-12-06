@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：分清 Staking、LST、Restaking 和 LRT，理解惩罚、收益与退出路径如何叠加。
+> **学完能做到**　沿质押、再质押和 LRT 追踪收益、罚没与退出责任如何叠加。
 >
 > **建议先读**：[Layer1](../01-blockchain/04-layer-1.md)、[DeFi](01-defi-overview.md)、[风险控制与监控](../07-markets/06-risk-controls.md)。
 >

@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解硬件供给、需求收入和代币激励的闭环，区分节点数量与有效服务能力。
+> **学完能做到**　以设备、可用容量、订单和奖励为线索，评估 DePIN 项目的实际服务交付。
 >
 > **建议先读**：[AI + Web3](../09-frontier/01-ai-web3.md)、[公链](../01-blockchain/01-public-blockchains.md)。
 >

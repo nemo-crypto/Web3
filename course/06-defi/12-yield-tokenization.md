@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解 SY、PT、YT 的关系，计算 PT 的隐含收益，并解释为什么 YT 可能随着时间流逝而贬值。
+> **学完能做到**　沿 SY、PT 和 YT 拆分现金流，用到期价值复算 PT 隐含收益并观察 YT 时间风险。
 >
 > **前置知识**：[DeFi](01-defi-overview.md)、[再质押与 LRT](10-restaking.md)。
 >

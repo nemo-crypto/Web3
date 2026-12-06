@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分执行、结算、数据可用性和长期存储，理解 DAS 的作用与边界。
+> **学完能做到**　用一个 Rollup 批次说明执行、结算、可用性抽样与长期归档的职责分工。
 >
 > **建议先读**：[Layer1](../01-blockchain/04-layer-1.md)、[Layer2](01-layer-2.md)、[零知识证明](06-zero-knowledge.md)。
 >

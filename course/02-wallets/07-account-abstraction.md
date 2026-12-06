@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：分清 ERC-4337、EIP-7702、Paymaster 和 Session Key，理解“少弹窗”的权限代价。
+> **学完能做到**　从一笔 UserOperation 看 Bundler、Paymaster、EIP-7702 和会话密钥各自承担的工作。
 >
 > **建议先读**：[钱包开发分类](01-wallet-types.md)、[连接钱包](04-connect-wallet.md)。
 >

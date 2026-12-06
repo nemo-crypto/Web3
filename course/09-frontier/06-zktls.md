@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解 TLS 会话、来源证明、选择性披露与业务真实性的区别，判断链下数据如何进入链上决策。
+> **学完能做到**　用 TLS 来源证明与选择性披露解释 zkTLS，检查待验证业务声明的来源与时效。
 >
 > **建议先读**：[零知识证明](../04-scaling/06-zero-knowledge.md)、[GraphQL](../03-development/05-graphql-indexing.md)、[隐私计算与 FHE](07-fhe-and-privacy.md)。
 >

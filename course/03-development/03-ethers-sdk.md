@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：理解 Provider、Signer、Contract 与单位转换，读懂旧版示例并避免混用 API。
+> **学完能做到**　用 ethers v6 读取合约状态、发起写入并转换金额单位，辨认旧版示例的 API 差异。
 >
 > **来源说明**：本篇承接原 README 的 SDK 对比主题。代码明确使用 ethers **v6** API，不将 v5 示例混入。
 

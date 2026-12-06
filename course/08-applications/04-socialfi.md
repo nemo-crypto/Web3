@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：区分去中心化社交与社交金融，分析身份、内容存储和代币激励各自的作用。
+> **学完能做到**　用用户身份、内容存储和激励三项比较去中心化社交与 SocialFi 产品。
 >
 > **建议先读**：[公链](../01-blockchain/01-public-blockchains.md)、[DeFi](../06-defi/01-defi-overview.md)。
 

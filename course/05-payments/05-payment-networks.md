@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解为什么支付应用需要专门优化的链，区分稳定币转账、Gas 计费和法币结算，并能评估一条支付链的接入成本。
+> **学完能做到**　以 Tempo 与 Arc 为案例，比较稳定币转账、Gas 计费、结算与业务接入条件。
 >
 > **前置知识**：[公链](../01-blockchain/01-public-blockchains.md)、[稳定币支付与 PayFi](04-stablecoin-payments.md)。
 >

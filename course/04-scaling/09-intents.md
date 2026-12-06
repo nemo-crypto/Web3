@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：理解 Intent、Solver 与结算规则，分清“隐藏跨链步骤”和“消除跨链风险”。
+> **学完能做到**　从用户表达交易目标开始，观察 Solver 如何报价、履约并提交结算证据。
 >
 > **建议先读**：[跨链桥](04-bridges.md)、[滑点](../06-defi/03-slippage.md)、[账户抽象](../02-wallets/07-account-abstraction.md)。
 >

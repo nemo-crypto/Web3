@@ -138,7 +138,7 @@ kbd { font: inherit; border: 1px solid var(--line); background: var(--paper); bo
 .stage-lessons { margin-top: 26px; }
 .stage-first-read { margin-top: 16px; padding: 13px 16px; border: 1px solid var(--line); border-radius: 11px; background: #eef3e9; }
 .stage-first-read h2 { font-size: 15px; margin-bottom: 5px; }
-.stage-first-read ol { margin: 0; padding-left: 22px; color: var(--accent); font-size: 13px; }
+.stage-first-read ol, .stage-first-read ul { margin: 0; padding-left: 22px; color: var(--accent); font-size: 13px; }
 .stage-first-read li { margin-block: 5px; }
 .stage-first-read a { text-underline-offset: 3px; }
 .stage-lessons h2 { margin-bottom: 12px; font-size: 22px; }

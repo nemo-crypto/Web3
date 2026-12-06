@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分包装 BTC、借贷、Bitcoin 扩展网络和 BTC 质押，追踪资产实际由谁控制。
+> **学完能做到**　对照包装 BTC、借贷、扩展网络和质押，确认资金路径与资产控制方。
 >
 > **建议先读**：[BTC、ETH、SOL 生态对比](../01-blockchain/06-btc-eth-sol.md)、[跨链桥](../04-scaling/04-bridges.md)、[DeFi](01-defi-overview.md)。
 >

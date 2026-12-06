@@ -4,7 +4,7 @@
 
 [课程首页](../../README.md) · [本阶段](README.md)
 
-> **学习目标**：理解 RPC、索引器和 GraphQL 的分工，避免把“最新返回”当成“链上最终状态”。
+> **学完能做到**　追踪数据从 RPC 到索引器和 GraphQL 的路径，为业务查询标注数据延迟和确认状态。
 >
 > **建议先读**：[公链](../01-blockchain/01-public-blockchains.md)、[流动性池](../06-defi/02-liquidity-pools.md)。
 

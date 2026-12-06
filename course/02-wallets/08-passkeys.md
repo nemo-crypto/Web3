@@ -4,7 +4,7 @@
 
 [← 学习总目录](../../README.md) · [近期热点导航](../../reference/frontier-reading-notes.md)
 
-> **学习目标**：区分登录认证、链上签名与账户恢复，理解 Passkey 的工作方式，并能评估嵌入式钱包的控制权。
+> **学完能做到**　沿登录、签名和账户恢复三步核对 Passkey 钱包的控制权和设备更换路径。
 >
 > **前置知识**：[连接钱包](04-connect-wallet.md)、[账户抽象与 EIP-7702](07-account-abstraction.md)。
 >
