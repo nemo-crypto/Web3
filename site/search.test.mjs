@@ -148,3 +148,23 @@ test('search recovers after both indexes time out', async t => {
   assert.equal(app.retryButton.hidden, true);
   assert.equal(app.result(), '/Web3/wallet.html');
 });
+
+test('search waits for composition to finish and keeps arrow keys in the input', async t => {
+  const app = page(t, [Response.json(valid)]);
+  assert.equal(await app.open(false), '找到 1 条结果');
+  const input = app.retryButton.closest('dialog').querySelector('#search-input');
+  const { CompositionEvent, InputEvent, KeyboardEvent } = input.ownerDocument.defaultView;
+
+  input.dispatchEvent(new CompositionEvent('compositionstart'));
+  input.value = 'qian';
+  input.dispatchEvent(new InputEvent('input', { isComposing: true }));
+  assert.equal(app.result(), '/Web3/wallet.html');
+  const arrow = new KeyboardEvent('keydown', { key: 'ArrowDown', cancelable: true });
+  input.dispatchEvent(arrow);
+  assert.equal(arrow.defaultPrevented, false);
+
+  input.value = '跨链';
+  input.dispatchEvent(new CompositionEvent('compositionend'));
+  assert.equal(app.result(), undefined);
+  assert.match(app.status(), /没有找到结果/);
+});
