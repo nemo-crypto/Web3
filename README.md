@@ -87,7 +87,7 @@ npm ci
 npm start
 ~~~
 
-打开 [本地课程站](http://localhost:4173)。运行 `npm run build` 生成可部署到静态服务器的 `dist/`，运行 `npm run check` 验证课程结构、链接与页面构建。
+打开 [本地课程站](http://localhost:4173)。运行 `npm run build` 生成可部署到静态服务器的 `dist/`，运行 `npm run check` 验证课程结构、链接与页面构建。 [本地预览的目录链接](reference/local-preview-paths.md)。
 
 ### 发布公开课程站
 
