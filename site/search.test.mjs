@@ -117,3 +117,34 @@ test('a stalled search index is canceled and search falls back to the stable ind
   assert.deepEqual(app.requests, ['/Web3/assets/search-index-v1.json', '/Web3/assets/search-index.json']);
   assert.equal(app.result(), '/Web3/wallet.html');
 });
+
+test('search recovers after both indexes time out', async t => {
+  const timeouts = [];
+  const signals = [];
+  const stalled = ({ signal }) => {
+    signals.push(signal);
+    return new Promise((_resolve, reject) => {
+      signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+    });
+  };
+  const app = page(t, [stalled, stalled, Response.json(valid)], window => {
+    window.setTimeout = callback => timeouts.push(callback);
+  });
+  await app.open(false);
+
+  for (let attempt = 0; attempt < 2; attempt++) {
+    assert.equal(signals[attempt].aborted, false);
+    timeouts[attempt]();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(signals[attempt].aborted, true);
+  }
+
+  assert.match(app.status(), /暂时无法加载/);
+  assert.equal(app.retryButton.hidden, false);
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+
+  assert.equal(app.requests.length, 3);
+  assert.equal(app.retryButton.hidden, true);
+  assert.equal(app.result(), '/Web3/wallet.html');
+});
