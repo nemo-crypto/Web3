@@ -61,6 +61,9 @@ Sign-In with Ethereum 使用约定的消息格式绑定域、地址、链、Nonc
 
 客户端请求 nonce；钱包签署完整声明；后端校验域、URI、时效、链和签名；原子消费 nonce；建立会话；切换账户时重新绑定。
 
+
+[动手练习 · 登录会话验收时，怎样区分钱包连接和登录成功](../../reference/workshop-siwe-session-acceptance.md)
+
 ## 自测
 
 同一登录签名被重复提交两次，后端如何处理？
