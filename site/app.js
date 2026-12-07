@@ -320,8 +320,12 @@ results.addEventListener('click', event => {
     dialog.close();
   }
 });
+function isSearchNavigationKey(event) {
+  return !event.isComposing && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+}
+
 results.addEventListener('keydown', event => {
-  if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (!isSearchNavigationKey(event)) return;
   if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
 
   const link = event.target.closest('a');
@@ -336,7 +340,7 @@ results.addEventListener('keydown', event => {
   }
 });
 input.addEventListener('keydown', event => {
-  if (event.key === 'ArrowDown' && !composing && !event.isComposing) {
+  if (event.key === 'ArrowDown' && !composing && isSearchNavigationKey(event)) {
     const first = results.querySelector('a');
     if (first) {
       event.preventDefault();
