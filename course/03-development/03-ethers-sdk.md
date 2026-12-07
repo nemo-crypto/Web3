@@ -135,6 +135,9 @@ Web3.js 本身也存在大版本变化，不能把旧版 callback 示例与其�
 
 <a id="section-7"></a>
 
+
+[动手练习 · 同一笔交易里两次转账，怎样识别目标事件](../../reference/workshop-receipt-log-order.md)
+
 ## 7. 自测与参考答案
 
 **问题**：`Promise.all` 读了两个余额，是否保证来自同一个区块？
