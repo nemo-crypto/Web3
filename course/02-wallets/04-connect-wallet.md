@@ -130,6 +130,9 @@ stateDiagram-v2
 
 <a id="section-7"></a>
 
+
+[动手练习 · 切链请求被拒绝后，页面怎样恢复](../../reference/workshop-wallet-switch-approval.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户切换账户后，界面仍显示旧账户余额，可以只改地址文案吗？
