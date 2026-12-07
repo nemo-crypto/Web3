@@ -18,9 +18,11 @@ function bindLab(form, render) {
     try {
       if (!form.checkValidity()) throw new RangeError('请补齐输入，并核对金额与百分比范围。');
       render(new ownerDocument.defaultView.FormData(form), panel);
+      panel.hidden = false;
       error.hidden = true;
     } catch (failure) {
       if (!(failure instanceof RangeError)) throw failure;
+      panel.hidden = true;
       error.textContent = failure.message;
       error.hidden = false;
     }
