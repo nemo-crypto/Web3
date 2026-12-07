@@ -315,6 +315,21 @@ results.addEventListener('click', event => {
     dialog.close();
   }
 });
+results.addEventListener('keydown', event => {
+  if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+
+  const link = event.target.closest('a');
+  if (!link) return;
+  const row = link.parentElement;
+  const next = event.key === 'ArrowDown'
+    ? row.nextElementSibling?.querySelector('a')
+    : row.previousElementSibling?.querySelector('a') ?? input;
+  if (next) {
+    event.preventDefault();
+    next.focus();
+  }
+});
 input.addEventListener('keydown', event => {
   if (event.key === 'ArrowDown' && !composing && !event.isComposing) {
     const first = results.querySelector('a');
