@@ -71,11 +71,11 @@ function isLessonPath(value) {
   return typeof value === 'string' && lessonPath.test(value);
 }
 
-function readStorage(key, fallback) {
+function readStorage(key, fallback, onError = fallback) {
   try {
     return JSON.parse(localStorage.getItem(key)) ?? fallback;
   } catch {
-    return fallback;
+    return onError;
   }
 }
 
@@ -88,8 +88,9 @@ function saveStorage(key, value) {
   }
 }
 
-function readProgress() {
-  const stored = readStorage(progressKey, []);
+function readProgress(fallback = new Set()) {
+  const stored = readStorage(progressKey, [], null);
+  if (stored === null) return new Set(fallback);
   return new Set(Array.isArray(stored) ? stored.filter(isLessonPath) : []);
 }
 
@@ -177,7 +178,10 @@ const completionMessage = completion?.closest('.completion').querySelector('p');
 const completionHint = completionMessage?.textContent;
 completion?.addEventListener('click', () => {
   const id = lesson.dataset.lesson;
-  if (!progress.delete(id)) progress.add(id);
+  const markComplete = !progress.has(id);
+  progress = readProgress(progress);
+  if (markComplete) progress.add(id);
+  else progress.delete(id);
   const saved = saveStorage(progressKey, [...progress]);
   if (saved) {
     completionMessage.textContent = completionHint;
