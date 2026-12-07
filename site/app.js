@@ -415,8 +415,10 @@ if (caseList) {
   function openLinkedCase() {
     const entry = entries.find(entry => `#${entry.id}` === location.hash);
     if (!entry) return;
-    if (entry.hidden) filterCases(entry.dataset.topic);
+    const wasHidden = entry.hidden;
+    if (wasHidden) filterCases(entry.dataset.topic);
     entry.open = true;
+    if (wasHidden) entry.scrollIntoView();
   }
   openLinkedCase();
   window.addEventListener('hashchange', openLinkedCase);
