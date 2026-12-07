@@ -65,6 +65,11 @@ if (visitStats.length) {
 }
 const progressKey = 'web3-course:progress:v1';
 const lastKey = 'web3-course:last-lesson:v1';
+const lessonPath = /^course\/[a-z0-9-]+\/[a-z0-9-]+\.md$/;
+
+function isLessonPath(value) {
+  return typeof value === 'string' && lessonPath.test(value);
+}
 
 function readStorage(key, fallback) {
   try {
@@ -85,7 +90,7 @@ function saveStorage(key, value) {
 
 function readProgress() {
   const stored = readStorage(progressKey, []);
-  return new Set(Array.isArray(stored) ? stored : []);
+  return new Set(Array.isArray(stored) ? stored.filter(isLessonPath) : []);
 }
 
 let progress = readProgress();
@@ -132,7 +137,7 @@ if (catalogFilters) {
 function refreshResume() {
   if (!resume) return;
   const last = readStorage(lastKey, '');
-  if (typeof last === 'string' && /^course\/[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(last)) {
+  if (isLessonPath(last)) {
     resume.href = `${base}/${last.replace(/\.md$/, '.html')}`;
     resume.firstChild.textContent = '继续上次阅读 ';
   } else {
