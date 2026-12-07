@@ -176,9 +176,7 @@ function updateProgress() {
 
 const completionMessage = completion?.closest('.completion').querySelector('p');
 const completionHint = completionMessage?.textContent;
-completion?.addEventListener('click', () => {
-  const id = lesson.dataset.lesson;
-  const markComplete = !progress.has(id);
+function updateCompletion(id, markComplete) {
   progress = readProgress(progress);
   if (markComplete) progress.add(id);
   else progress.delete(id);
@@ -191,7 +189,31 @@ completion?.addEventListener('click', () => {
     completionMessage.setAttribute('role', 'status');
   }
   updateProgress();
+}
+
+completion?.addEventListener('click', async () => {
+  const id = lesson.dataset.lesson;
+  const markComplete = !progress.has(id);
+  if (!navigator.locks) {
+    updateCompletion(id, markComplete);
+    return;
+  }
+
+  completion.disabled = true;
+  let lockAcquired = false;
+  try {
+    await navigator.locks.request(progressKey, () => {
+      lockAcquired = true;
+      updateCompletion(id, markComplete);
+    });
+  } catch (error) {
+    if (lockAcquired) throw error;
+    updateCompletion(id, markComplete);
+  } finally {
+    completion.disabled = false;
+  }
 });
+
 function refreshPage() {
   if (lesson) saveStorage(lastKey, lesson.dataset.lesson);
   refreshResume();
