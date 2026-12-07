@@ -168,14 +168,18 @@ function updateProgress() {
   updateCatalog();
 }
 
+const completionMessage = completion?.closest('.completion').querySelector('p');
+const completionHint = completionMessage?.textContent;
 completion?.addEventListener('click', () => {
   const id = lesson.dataset.lesson;
   if (!progress.delete(id)) progress.add(id);
   const saved = saveStorage(progressKey, [...progress]);
-  if (!saved) {
-    const message = completion.closest('.completion').querySelector('p');
-    message.textContent = '当前浏览器无法保存进度，本次标记会在离开页面后清除。';
-    message.setAttribute('role', 'status');
+  if (saved) {
+    completionMessage.textContent = completionHint;
+    completionMessage.removeAttribute('role');
+  } else {
+    completionMessage.textContent = '当前浏览器无法保存进度，本次标记会在离开页面后清除。';
+    completionMessage.setAttribute('role', 'status');
   }
   updateProgress();
 });
