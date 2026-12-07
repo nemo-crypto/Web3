@@ -168,3 +168,28 @@ test('search waits for composition to finish and keeps arrow keys in the input',
   assert.equal(app.result(), undefined);
   assert.match(app.status(), /没有找到结果/);
 });
+
+
+test('arrow keys move between search results and back to the search field', async t => {
+  const app = page(t, [Response.json([
+    ...valid,
+    { path: 'keys.html', title: '钱包密钥', stage: '基础', content: '钱包密钥' },
+  ])]);
+  assert.equal(await app.open(false), '找到 2 条结果');
+  const dialog = app.retryButton.closest('dialog');
+  const input = dialog.querySelector('#search-input');
+  const [first, second] = dialog.querySelectorAll('#search-results a');
+  const doc = dialog.ownerDocument;
+  const press = (target, key) => target.dispatchEvent(
+    new doc.defaultView.KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }),
+  );
+  assert.equal(doc.activeElement, input);
+  press(input, 'ArrowDown');
+  assert.equal(doc.activeElement, first);
+  press(first, 'ArrowDown');
+  assert.equal(doc.activeElement, second);
+  press(second, 'ArrowUp');
+  assert.equal(doc.activeElement, first);
+  press(first, 'ArrowUp');
+  assert.equal(doc.activeElement, input);
+});
