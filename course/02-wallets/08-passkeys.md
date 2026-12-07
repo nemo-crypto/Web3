@@ -131,6 +131,9 @@ Passkey 认证成功也不等于用户理解了交易内容。界面仍应解释
 
 <a id="section-7"></a>
 
+
+[动手练习 · 更换设备后怎样验收 Passkey 恢复流程](../../reference/workshop-passkey-device-recovery.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：使用指纹登录成功，是否意味着指纹成为链上私钥？
