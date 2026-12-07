@@ -121,6 +121,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 现货订单部分成交时怎样复算平均成交价](../../reference/workshop-cex-spot-partial-fills.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
