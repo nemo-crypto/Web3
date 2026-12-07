@@ -9,7 +9,7 @@ const valid = [{ path: 'wallet.html', title: '钱包', stage: '基础', content:
 function page(t, responses) {
   const dom = new JSDOM(`<body data-base="/Web3"><button data-open-search>搜索</button>
     <dialog id="search-dialog" data-index="/Web3/assets/search-index-v1.json">
-    <input id="search-input" value="钱包"><ul id="search-results"></ul><p id="search-status"></p></dialog>`,
+    <input id="search-input" value="钱包"><ul id="search-results"></ul><p id="search-status"></p><button id="search-retry" hidden>重试搜索</button></dialog>`,
     { url: 'https://example.invalid/Web3/', runScripts: 'outside-only' });
   t.after(() => dom.window.close());
   const { window } = dom;
@@ -23,10 +23,12 @@ function page(t, responses) {
   window.eval(source);
   return {
     requests,
-    async open() {
+    retryButton: window.document.getElementById('search-retry'),
+    status: () => window.document.getElementById('search-status').textContent,
+    async open(close = true) {
       window.document.querySelector('button').click();
       await new Promise(resolve => setImmediate(resolve));
-      dialog.open = false;
+      if (close) dialog.open = false;
       return window.document.querySelector('#search-status').textContent;
     },
     result() {
@@ -46,5 +48,43 @@ test('opening search again retries after both indexes fail', async t => {
   const app = page(t, [Response.json([null]), new Response('', { status: 503 }), Response.json(valid)]);
   assert.match(await app.open(), /暂时无法加载/);
   assert.equal(await app.open(), '找到 1 条结果');
+  assert.equal(app.result(), '/Web3/wallet.html');
+});
+
+
+test('retry recovers search without closing the dialog or losing the query', async t => {
+  const app = page(t, [Response.json([null]), new Response('', { status: 503 }), Response.json(valid)]);
+  assert.match(await app.open(false), /暂时无法加载/);
+  assert.equal(app.retryButton.hidden, false);
+
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+
+  assert.equal(app.retryButton.closest('dialog').open, true);
+  assert.equal(app.retryButton.hidden, true);
+  assert.equal(app.status(), '找到 1 条结果');
+  assert.equal(app.result(), '/Web3/wallet.html');
+});
+
+test('a second failed attempt keeps retry available and a rapid click shares the request', async t => {
+  const unavailable = () => new Response('', { status: 503 });
+  const app = page(t, [
+    unavailable(), unavailable(),
+    unavailable(), unavailable(),
+    Response.json(valid),
+  ]);
+  await app.open(false);
+
+  app.retryButton.click();
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(app.requests.length, 4);
+  assert.equal(app.retryButton.hidden, false);
+  assert.match(app.status(), /暂时无法加载/);
+
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(app.requests.length, 5);
+  assert.equal(app.retryButton.hidden, true);
   assert.equal(app.result(), '/Web3/wallet.html');
 });
