@@ -7,11 +7,13 @@ export function quoteSwap({ inputReserve, outputReserve, amount, feeBps, toleran
     throw new RangeError('手续费与滑点容忍度超出允许范围。');
   }
 
-  const effective = amount * (1 - feeBps / 10_000);
-  const expected = outputReserve * (effective / (inputReserve + effective));
+  const feeRate = feeBps / 10_000;
+  const effective = amount * (1 - feeRate);
+  const totalInputReserve = inputReserve + effective;
+  const expected = outputReserve * (effective / totalInputReserve);
   const minimum = expected * (1 - toleranceBps / 10_000);
   const spotQuote = amount * (outputReserve / inputReserve);
-  const deviation = (1 - expected / spotQuote) * 100;
+  const deviation = (effective / totalInputReserve + feeRate * (inputReserve / totalInputReserve)) * 100;
   return { expected, minimum, spotQuote, deviation };
 }
 
