@@ -62,6 +62,9 @@
 
 先搜索原文关键字，再通读对应课程的案例和自测。
 
+
+[动手练习 · 如何把已广播、已打包和最终确认写成不同的 UI 提示](../../reference/workshop-glossary-status-crosscheck.md)
+
 ## 自测
 
 Receipt 和 Event 怎样区分？
