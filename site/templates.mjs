@@ -137,7 +137,7 @@ export function homePage(ctx) {
         <h1>从一笔交易，<br>读懂 <em>Web3</em></h1>
         <p class="hero-description">从钱包授权、合约执行，到商户入账。用案例拆解业务、用实验验证结果，再把原理写进自己的项目。</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="${href(ctx, first.path)}" data-resume>开始第一课 <span aria-hidden="true">→</span></a>
+          <a class="button button-primary" href="${href(ctx, first.path)}" data-resume data-resume-lessons="${text(ctx.lessonEntries.map(lesson => lesson.path).join(' '))}">开始第一课 <span aria-hidden="true">→</span></a>
           <a class="button button-secondary" href="${href(ctx, practice)}">打开实验室 <span aria-hidden="true">↗</span></a>
           <a class="text-link hero-case-link" href="${href(ctx, businessPagePath)}">看业务案例 <span aria-hidden="true">→</span></a>
         </div>
