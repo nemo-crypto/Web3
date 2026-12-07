@@ -65,3 +65,26 @@ test('retry recovers search without closing the dialog or losing the query', asy
   assert.equal(app.status(), '找到 1 条结果');
   assert.equal(app.result(), '/Web3/wallet.html');
 });
+
+test('a second failed attempt keeps retry available and a rapid click shares the request', async t => {
+  const unavailable = () => new Response('', { status: 503 });
+  const app = page(t, [
+    unavailable(), unavailable(),
+    unavailable(), unavailable(),
+    Response.json(valid),
+  ]);
+  await app.open(false);
+
+  app.retryButton.click();
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(app.requests.length, 4);
+  assert.equal(app.retryButton.hidden, false);
+  assert.match(app.status(), /暂时无法加载/);
+
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(app.requests.length, 5);
+  assert.equal(app.retryButton.hidden, true);
+  assert.equal(app.result(), '/Web3/wallet.html');
+});
