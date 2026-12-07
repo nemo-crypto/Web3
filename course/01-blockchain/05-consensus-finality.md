@@ -32,6 +32,9 @@
 
 设计 observed、confirmed、finalized 状态。保存区块哈希与高度，处理重组时先撤回暂定记录再重放已有事件。
 
+
+[动手练习 · 区块确认数到了，订单为什么还在等待](../../reference/workshop-confirmation-lag.md)
+
 ## 自测
 
 区块高度相同，可以认为记录是同一个区块吗？
