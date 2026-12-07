@@ -6,7 +6,7 @@ import { JSDOM } from 'jsdom';
 const source = readFileSync(new URL('./app.js', import.meta.url), 'utf8');
 const valid = [{ path: 'wallet.html', title: '钱包', stage: '基础', content: '钱包基础' }];
 
-function page(t, responses) {
+function page(t, responses, configure = () => {}) {
   const dom = new JSDOM(`<body data-base="/Web3"><button data-open-search>搜索</button>
     <dialog id="search-dialog" data-index="/Web3/assets/search-index-v1.json">
     <input id="search-input" value="钱包"><ul id="search-results"></ul><p id="search-status"></p><button id="search-retry" hidden>重试搜索</button></dialog>`,
@@ -16,10 +16,12 @@ function page(t, responses) {
   const dialog = window.document.querySelector('dialog');
   const requests = [];
   dialog.showModal = () => { dialog.open = true; };
-  window.fetch = async url => {
+  window.fetch = async (url, options) => {
     requests.push(url);
-    return responses.shift();
+    const response = responses.shift();
+    return typeof response === 'function' ? response(options) : response;
   };
+  configure(window);
   window.eval(source);
   return {
     requests,
@@ -85,6 +87,64 @@ test('a second failed attempt keeps retry available and a rapid click shares the
   app.retryButton.click();
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(app.requests.length, 5);
+  assert.equal(app.retryButton.hidden, true);
+  assert.equal(app.result(), '/Web3/wallet.html');
+});
+
+
+test('a stalled search index is canceled and search falls back to the stable index', async t => {
+  let expire;
+  let signal;
+  const stalled = options => {
+    signal = options.signal;
+    return new Promise((_resolve, reject) => {
+      signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+    });
+  };
+  const app = page(t, [stalled, Response.json(valid)], window => {
+    window.setTimeout = callback => {
+      expire = callback;
+      return 1;
+    };
+  });
+  assert.equal(await app.open(false), '正在载入搜索索引…');
+  assert.equal(signal.aborted, false);
+
+  expire();
+  await new Promise(resolve => setImmediate(resolve));
+
+  assert.equal(signal.aborted, true);
+  assert.deepEqual(app.requests, ['/Web3/assets/search-index-v1.json', '/Web3/assets/search-index.json']);
+  assert.equal(app.result(), '/Web3/wallet.html');
+});
+
+test('search recovers after both indexes time out', async t => {
+  const timeouts = [];
+  const signals = [];
+  const stalled = ({ signal }) => {
+    signals.push(signal);
+    return new Promise((_resolve, reject) => {
+      signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+    });
+  };
+  const app = page(t, [stalled, stalled, Response.json(valid)], window => {
+    window.setTimeout = callback => timeouts.push(callback);
+  });
+  await app.open(false);
+
+  for (let attempt = 0; attempt < 2; attempt++) {
+    assert.equal(signals[attempt].aborted, false);
+    timeouts[attempt]();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(signals[attempt].aborted, true);
+  }
+
+  assert.match(app.status(), /暂时无法加载/);
+  assert.equal(app.retryButton.hidden, false);
+  app.retryButton.click();
+  await new Promise(resolve => setImmediate(resolve));
+
+  assert.equal(app.requests.length, 3);
   assert.equal(app.retryButton.hidden, true);
   assert.equal(app.result(), '/Web3/wallet.html');
 });

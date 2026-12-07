@@ -239,20 +239,26 @@ function search() {
 }
 
 async function loadSearchIndex(url, options) {
-  const response = await fetch(url, options);
-  if (!response.ok) throw new Error('Search index unavailable');
-  const entries = await response.json();
-  if (!Array.isArray(entries) || entries.some(entry => !entry ||
-      typeof entry.path !== 'string' || typeof entry.title !== 'string' ||
-      typeof entry.content !== 'string')) {
-    throw new Error('Invalid search index');
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 8000);
+  try {
+    const response = await fetch(url, { ...options, signal: controller.signal });
+    if (!response.ok) throw new Error('Search index unavailable');
+    const entries = await response.json();
+    if (!Array.isArray(entries) || entries.some(entry => !entry ||
+        typeof entry.path !== 'string' || typeof entry.title !== 'string' ||
+        typeof entry.content !== 'string')) {
+      throw new Error('Invalid search index');
+    }
+    return entries.map(entry => ({
+      entry,
+      title: normalize(entry.title),
+      body: normalize([entry.summary, entry.stage, entry.terms, entry.path].join(' ')),
+      content: normalize(entry.content),
+    }));
+  } finally {
+    clearTimeout(timeout);
   }
-  return entries.map(entry => ({
-    entry,
-    title: normalize(entry.title),
-    body: normalize([entry.summary, entry.stage, entry.terms, entry.path].join(' ')),
-    content: normalize(entry.content),
-  }));
 }
 
 async function openSearch(element) {
