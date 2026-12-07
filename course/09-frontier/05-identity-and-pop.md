@@ -105,6 +105,9 @@ World ID 官方仓库将其描述为匿名真人证明协议，并提供智能�
 
 <a id="section-7"></a>
 
+
+[动手练习 · 只验证会员资格时，需要收集哪些凭证字段](../../reference/workshop-credential-disclosure-budget.md)
+
 ## 7. 自测与参考答案
 
 **问题**：匿名证明通过后，网站可以说“我们已验证你的真实姓名和年龄”吗？
