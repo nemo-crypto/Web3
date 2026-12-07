@@ -202,8 +202,10 @@ const retrySearch = document.getElementById('search-retry');
 let index;
 let request;
 let opener;
+let composing = false;
 
 function search() {
+  if (composing) return;
   results.replaceChildren();
   if (!index) return;
   const query = normalize(input.value).trim();
@@ -300,14 +302,21 @@ retrySearch?.addEventListener('click', () => {
   input.focus();
   void prepareSearch();
 });
-input.addEventListener('input', search);
+input.addEventListener('compositionstart', () => { composing = true; });
+input.addEventListener('compositionend', () => {
+  composing = false;
+  search();
+});
+input.addEventListener('input', event => {
+  if (!event.isComposing) search();
+});
 results.addEventListener('click', event => {
   if (event.target.closest('a') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
     dialog.close();
   }
 });
 input.addEventListener('keydown', event => {
-  if (event.key === 'ArrowDown' && !event.isComposing) {
+  if (event.key === 'ArrowDown' && !composing && !event.isComposing) {
     const first = results.querySelector('a');
     if (first) {
       event.preventDefault();
@@ -322,7 +331,10 @@ document.addEventListener('keydown', event => {
     openSearch(document.activeElement);
   }
 });
-dialog.addEventListener('close', () => opener?.focus());
+dialog.addEventListener('close', () => {
+  composing = false;
+  opener?.focus();
+});
 
 const caseList = document.querySelector('[data-case-list]');
 if (caseList) {
