@@ -31,7 +31,7 @@ test('course progress reads and writes storage while holding the browser lock', 
   window.eval(source);
   const button = window.document.querySelector('[data-complete]');
   button.click();
-  assert.equal(button.disabled, true);
+  assert.equal(button.getAttribute('aria-disabled'), 'true');
   assert.equal(window.localStorage.getItem(key), null);
 
   window.localStorage.setItem(key, JSON.stringify([otherLesson]));
@@ -40,7 +40,7 @@ test('course progress reads and writes storage while holding the browser lock', 
 
   assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), [otherLesson, lesson]);
   assert.equal(button.getAttribute('aria-pressed'), 'true');
-  assert.equal(button.disabled, false);
+  assert.equal(button.hasAttribute('aria-disabled'), false);
 
   window.navigator.locks.request = async () => {
     throw new window.DOMException('Locks are unavailable', 'SecurityError');
@@ -48,5 +48,5 @@ test('course progress reads and writes storage while holding the browser lock', 
   button.click();
   await new Promise(resolve => setImmediate(resolve));
   assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), [otherLesson]);
-  assert.equal(button.disabled, false);
+  assert.equal(button.hasAttribute('aria-disabled'), false);
 });

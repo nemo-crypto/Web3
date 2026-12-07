@@ -192,6 +192,8 @@ function updateCompletion(id, markComplete) {
 }
 
 completion?.addEventListener('click', async () => {
+  if (completion.getAttribute('aria-disabled') === 'true') return;
+
   const id = lesson.dataset.lesson;
   const markComplete = !progress.has(id);
   if (!navigator.locks) {
@@ -199,7 +201,7 @@ completion?.addEventListener('click', async () => {
     return;
   }
 
-  completion.disabled = true;
+  completion.setAttribute('aria-disabled', 'true');
   let lockAcquired = false;
   try {
     await navigator.locks.request(progressKey, () => {
@@ -210,7 +212,7 @@ completion?.addEventListener('click', async () => {
     if (lockAcquired) throw error;
     updateCompletion(id, markComplete);
   } finally {
-    completion.disabled = false;
+    completion.removeAttribute('aria-disabled');
   }
 });
 
