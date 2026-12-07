@@ -103,6 +103,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 意图报价过期后还能展示成交吗](../../reference/workshop-intent-quote-expiration.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
