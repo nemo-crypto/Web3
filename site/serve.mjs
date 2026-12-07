@@ -50,10 +50,21 @@ createServer(async (request, response) => {
 
   let file;
   try {
-    const path = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
+    const url = new URL(request.url, 'http://localhost');
+    const path = decodeURIComponent(url.pathname);
     file = resolve(dist, `.${path.endsWith('/') ? `${path}index.html` : path}`);
     const parent = resolve(dist);
-    if (!file.startsWith(parent + sep) || !(await stat(file)).isFile()) {
+    if (!file.startsWith(parent + sep)) {
+      response.writeHead(404).end('页面不存在');
+      return;
+    }
+    const target = await stat(file);
+    if (target.isDirectory() && !path.endsWith('/') && (await stat(resolve(file, 'index.html'))).isFile()) {
+      const location = '/' + url.pathname.replace(/^\/+/, '') + '/' + url.search;
+      response.writeHead(308, { Location: location }).end();
+      return;
+    }
+    if (!target.isFile()) {
       response.writeHead(404).end('页面不存在');
       return;
     }
