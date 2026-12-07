@@ -192,6 +192,7 @@ kbd { font: inherit; border: 1px solid var(--line); background: var(--paper); bo
 .completion h2 { font-size: 15px; }
 .completion p { font-size: 12px; color: var(--muted); margin-top: 4px; }
 .completion button[aria-pressed="true"] { background: #ecf2e7; border-color: #b2c6a4; }
+.completion button[aria-disabled="true"] { opacity: .65; cursor: progress; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; min-height: 83px; padding-block: 14px; gap: 12px; }
