@@ -98,7 +98,7 @@ const lesson = document.querySelector('[data-lesson]');
 const completion = document.querySelector('[data-complete]');
 const resume = document.querySelector('[data-resume]');
 const resumeLessonPaths = resume?.dataset.resumeLessons;
-const resumableLessons = resumeLessonPaths ? new Set(resumeLessonPaths.split(' ')) : null;
+const currentLessons = resumeLessonPaths ? new Set(resumeLessonPaths.split(' ')) : null;
 const resumeDefault = resume && { href: resume.getAttribute('href'), label: resume.firstChild.textContent };
 const catalog = document.querySelector('[data-catalog]');
 const stageProgress = document.querySelector('[data-stage-progress]');
@@ -139,7 +139,7 @@ if (catalogFilters) {
 function refreshResume() {
   if (!resume) return;
   const last = readStorage(lastKey, '');
-  if (isLessonPath(last) && (!resumableLessons || resumableLessons.has(last))) {
+  if (isLessonPath(last) && (!currentLessons || currentLessons.has(last))) {
     resume.href = `${base}/${last.replace(/\.md$/, '.html')}`;
     resume.firstChild.textContent = '继续上次阅读 ';
   } else {
@@ -159,7 +159,10 @@ function updateProgress() {
   }
   const overall = document.querySelector('[data-overall-progress]');
   if (overall) {
-    overall.textContent = progress.size ? `已学 ${progress.size} / ${document.body.dataset.courseSize} 课` : '';
+    const completed = currentLessons
+      ? [...progress].filter(path => currentLessons.has(path)).length
+      : progress.size;
+    overall.textContent = completed ? `已学 ${completed} / ${document.body.dataset.courseSize} 课` : '';
   }
   if (stageProgress) {
     const total = stageProgress.querySelector('progress');
