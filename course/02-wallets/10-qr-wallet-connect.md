@@ -37,6 +37,9 @@
 
 给桌面扫码、iPhone Safari 唤起、Android 切回浏览器各写一个用例，记录请求 ID、当前账号、网络和会话状态。加入「连续点击两次连接」的用例。
 
+
+[动手练习 · 扫码连接过期后怎样恢复桌面状态](../../reference/workshop-qr-request-lifecycle.md)
+
 ## 自测
 
 用户回到浏览器能看到钱包地址，是否可以沿用上一位用户的订单 Session？
