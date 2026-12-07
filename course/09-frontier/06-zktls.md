@@ -102,6 +102,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 已有证明可以用于不同日期的业务核验吗](../../reference/workshop-zktls-freshness-check.md)
+
 ## 7. 自测与参考答案
 
 **问题**：证明网站返回“已完成课程”，是否自动意味着现实中的同一个人参加了所有学习活动？
