@@ -33,6 +33,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 在纸上画出花费前后的输出。再对比 EVM 的发送方扣除金额与手续费、接收方增加金额以及 nonce 更新。
 
+
+[动手练习 · 用两笔 UTXO 算清付款、手续费和找零](../../reference/workshop-utxo-change-and-fee.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
