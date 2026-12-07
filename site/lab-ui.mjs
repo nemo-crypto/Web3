@@ -10,21 +10,23 @@ function formatMinorUnits(amount) {
   return `${amount < 0n ? '−' : ''}${whole}${decimals ? '.' + decimals : ''}`;
 }
 
-function bindLab(form, render) {
+function bindLab(form, render, validate = () => form.checkValidity()) {
   const { ownerDocument } = form;
   const panel = ownerDocument.querySelector(`[data-results="${form.dataset.lab}"]`);
   const error = form.querySelector('[data-lab-error]');
   function update() {
     try {
-      if (!form.checkValidity()) throw new RangeError('请补齐输入，并核对金额与百分比范围。');
+      if (!validate()) throw new RangeError('请补齐输入，并核对金额与百分比范围。');
       render(new ownerDocument.defaultView.FormData(form), panel);
       panel.hidden = false;
       error.hidden = true;
+      return true;
     } catch (failure) {
       if (!(failure instanceof RangeError)) throw failure;
       panel.hidden = true;
       error.textContent = failure.message;
       error.hidden = false;
+      return false;
     }
   }
   form.addEventListener('submit', event => event.preventDefault());
@@ -73,6 +75,7 @@ function initLending(lendingForm) {
 function initPayments(paymentForm) {
   const document = paymentForm.ownerDocument;
   const eventList = document.querySelector('[data-events]');
+  const { due: dueInput, amount: paymentInput } = paymentForm.elements;
   let sequence = 0;
   let events = [];
   let latest;
@@ -99,7 +102,7 @@ function initPayments(paymentForm) {
     paymentForm.querySelector('[data-event="repeat"]').disabled = !latest;
     paymentForm.querySelector('[data-event="reorg"]').disabled = !active.length;
     paymentForm.querySelector('[data-event="reset"]').disabled = !events.length;
-  });
+  }, () => dueInput.checkValidity());
   paymentForm.addEventListener('click', event => {
     const action = event.target.closest('[data-event]')?.dataset.event;
     if (!action) return;
@@ -111,16 +114,22 @@ function initPayments(paymentForm) {
     } else if (action === 'reorg' && active.length) {
       events.push({ ...active.at(-1), type: 'removed' });
     } else if (action === 'deposit' || action === 'wrong') {
-      const input = paymentForm.elements.amount;
-      if (!paymentForm.checkValidity() || !/^\d{1,9}(?:\.\d{1,6})?$/.test(input.value)) {
-        updatePayments();
-        const error = paymentForm.querySelector('[data-lab-error]');
-        error.textContent = '请输入有效金额，最多 6 位小数。';
-        error.hidden = false;
-        input.focus();
+      if (!updatePayments()) {
+        dueInput.focus();
         return;
       }
-      const amount = amountInMinorUnits(input.value);
+      let amount;
+      try {
+        if (!paymentInput.checkValidity()) throw new RangeError('请输入有效的入账金额。');
+        amount = amountInMinorUnits(paymentInput.value);
+      } catch (failure) {
+        if (!(failure instanceof RangeError)) throw failure;
+        const error = paymentForm.querySelector('[data-lab-error]');
+        error.textContent = failure.message;
+        error.hidden = false;
+        paymentInput.focus();
+        return;
+      }
       sequence++;
       latest = {
         type: 'deposit',
