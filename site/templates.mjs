@@ -106,6 +106,7 @@ export function pageShell(ctx, content) {
     <label for="search-input" class="sr-only">搜索标题、章节或术语</label>
     <input id="search-input" placeholder="例如 Papertrade、稳定币、跨链" type="search" autocomplete="off">
     <p class="search-status" id="search-status" role="status"></p>
+    <button class="button button-secondary" id="search-retry" type="button" hidden>重试搜索</button>
     <ul class="search-results" id="search-results" aria-label="搜索结果"></ul>
   </dialog>
 </body>

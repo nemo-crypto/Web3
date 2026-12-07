@@ -198,6 +198,7 @@ const dialog = document.getElementById('search-dialog');
 const input = document.getElementById('search-input');
 const results = document.getElementById('search-results');
 const status = document.getElementById('search-status');
+const retrySearch = document.getElementById('search-retry');
 let index;
 let request;
 let opener;
@@ -259,11 +260,16 @@ async function openSearch(element) {
   opener = element;
   dialog.showModal();
   input.focus();
+  await prepareSearch();
+}
+
+async function prepareSearch() {
   if (index) {
     search();
     return;
   }
 
+  if (retrySearch) retrySearch.hidden = true;
   status.textContent = '正在载入搜索索引…';
   try {
     const stableIndex = `${base}/assets/search-index.json`;
@@ -277,12 +283,17 @@ async function openSearch(element) {
   } catch {
     request = undefined;
     status.textContent = '暂时无法加载搜索，仍可在课程目录手动查找。';
+    if (retrySearch) retrySearch.hidden = false;
   }
 }
 
 for (const button of document.querySelectorAll('[data-open-search]')) {
   button.addEventListener('click', () => openSearch(button));
 }
+retrySearch?.addEventListener('click', () => {
+  input.focus();
+  void prepareSearch();
+});
 input.addEventListener('input', search);
 results.addEventListener('click', event => {
   if (event.target.closest('a') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
