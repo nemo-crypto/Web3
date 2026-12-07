@@ -46,6 +46,7 @@ export function reconcilePayment(due, events) {
   if (due <= 0n) throw new RangeError('应收金额必须大于零。');
   const posted = new Map();
   const removed = new Set();
+  const observed = new Set();
   const records = events.map(event => {
     const id = `${event.chain}/${event.tx}/${event.log}`;
     const inclusion = `${id}/${event.block}`;
@@ -59,9 +60,11 @@ export function reconcilePayment(due, events) {
       return '已冲销';
     }
     if (removed.has(inclusion)) return '旧区块已撤销';
-    if (posted.has(id)) return '已去重';
+    if (observed.has(inclusion)) return '已去重';
+    observed.add(inclusion);
+    const replacesInclusion = posted.has(id);
     posted.set(id, event);
-    return '已入账';
+    return replacesInclusion ? '已更新区块' : '已入账';
   });
 
   const active = [...posted.values()];
