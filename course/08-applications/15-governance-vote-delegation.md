@@ -37,6 +37,9 @@
 
 [动手练习 · 治理看板怎样核对被委托权重与自持权重](../../reference/workshop-governance-vote-snapshot-units.md)
 
+
+[动手练习 · 委托者和代表的权重如何避免重复计入](../../reference/workshop-governance-no-double-weight.md)
+
 ## 自测
 
 用户把票权委托给另一地址，代币也自动转走了吗？
