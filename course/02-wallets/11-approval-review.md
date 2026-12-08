@@ -64,6 +64,9 @@
 
 [动手练习 · 在付款前检查授权签名的截止时间](../../reference/workshop-approval-expired-permit-review.md)
 
+
+[动手练习 · 用已确认状态核对撤销授权的结果](../../reference/workshop-wallet-approval-revocation-after-submit.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
