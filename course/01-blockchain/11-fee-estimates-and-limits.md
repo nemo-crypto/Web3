@@ -37,6 +37,9 @@
 
 [动手练习 · 提高 gas 上限后实际费用怎么核对](../../reference/workshop-fee-unused-gas.md)
 
+
+[动手练习 · gas 用量一样时为何两笔扣费不同](../../reference/workshop-fee-receipt-different-prices.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
