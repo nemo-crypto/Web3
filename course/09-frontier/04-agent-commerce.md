@@ -129,6 +129,9 @@ flowchart LR
 
 [动手练习 · 数量变化但总价没超限时怎样检查原授权](../../reference/workshop-agent-authorization-scope-quantity.md)
 
+
+[动手练习 · 代购付款超时后怎样避免重复预留](../../reference/workshop-agent-order-retry-budget.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
