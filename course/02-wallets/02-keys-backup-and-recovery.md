@@ -42,6 +42,9 @@
 
 [动手练习 · 通过只读钱包确认恢复后找到的是同一组地址](../../reference/workshop-wallet-watchonly-recovery-audit.md)
 
+
+[动手练习 · 按发现窗口恢复历史收款地址](../../reference/workshop-wallet-recovery-descriptor-gap.md)
+
 ## 自测
 
 同一组词恢复后余额为空，有哪些可先检查的原因？
