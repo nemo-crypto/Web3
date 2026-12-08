@@ -36,6 +36,9 @@
 
 [动手练习 · 银行卡已扣款、链上资产未到账时怎么查](../../reference/workshop-ramp-provider-reconciliation.md)
 
+
+[动手练习 · 法币入金额与实际获得资产如何对照](../../reference/workshop-ramp-fee-currency.md)
+
 ## 自测
 
 平台显示提币完成，收款平台显示处理中，冲突在哪里？
