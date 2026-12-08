@@ -44,6 +44,9 @@
 
 [动手练习 · 订单等待时间怎样区分两个阶段](../../reference/workshop-confirmation-report-time.md)
 
+
+[动手练习 · 同一批订单为什么在不同时间放行](../../reference/workshop-confirmations-mixed-batch-depth.md)
+
 ## 自测
 
 区块高度相同，可以认为记录是同一个区块吗？
