@@ -118,6 +118,9 @@ TVL 高不等于当前价格附近深度大。对于集中流动性池，应该�
 
 [动手练习 · 池子报价方向互换后如何核对展示](../../reference/workshop-pool-input-output-direction.md)
 
+
+[动手练习 · 按比例增加池子储备时如何复核报价](../../reference/workshop-pool-liquidity-ratio.md)
+
 ## 7. 自测与参考答案
 
 **问题**：把 1,000 USDC 拆成十笔，在同一个池子连续执行，能自动消除价格影响吗？
