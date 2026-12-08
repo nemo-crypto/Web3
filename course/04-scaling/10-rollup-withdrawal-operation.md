@@ -52,6 +52,9 @@
 
 [动手练习 · 提现已证明后，怎样显示仍需等待的时间](../../reference/workshop-withdrawal-proof-timing.md)
 
+
+[动手练习 · 提现到账预览怎样列清源链和领取费用](../../reference/workshop-rollup-claim-fee.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
