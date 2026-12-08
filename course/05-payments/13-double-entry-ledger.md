@@ -63,6 +63,9 @@
 
 [动手练习 · 退款交易失败时怎样保持已确认净额](../../reference/workshop-ledger-failed-refund.md)
 
+
+[动手练习 · 调整一笔已入账错误时怎样保留对账证据](../../reference/workshop-ledger-settlement-correction.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
