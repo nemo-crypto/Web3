@@ -80,6 +80,9 @@
 
 [动手练习 · 从两种小数精度换算抵押品估值](../../reference/workshop-oracle-round-consistent-units.md)
 
+
+[动手练习 · 按明确的分母计算双价格源偏离](../../reference/workshop-oracle-double-source-deviation.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
