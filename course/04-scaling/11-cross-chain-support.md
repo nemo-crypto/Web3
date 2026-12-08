@@ -38,6 +38,9 @@
 
 [动手练习 · 桥接客服如何复查一次状态回退](../../reference/workshop-bridge-status-rescan.md)
 
+
+[动手练习 · 跨链客服怎样核对目标地址](../../reference/workshop-bridge-address-evidence.md)
+
 ## 自测
 
 用户能提供有效源哈希，是否足以发放人工补偿？
