@@ -117,6 +117,9 @@ Validium 使用有效性证明，但把所需数据放在 L1 之外；因此除�
 
 [动手练习 · L2 测试报告怎样拆分执行费和数据费](../../reference/workshop-l2-cost-breakdown.md)
 
+
+[动手练习 · L1 已扣款时如何解释 L2 余额未增加](../../reference/workshop-l2-deposit-ready-state.md)
+
 ## 7. 自测与参考答案
 
 **问题**：钱包显示 L2 交易成功，但 L1 还没有对应批次，矛盾吗？
