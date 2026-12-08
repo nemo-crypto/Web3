@@ -38,6 +38,9 @@
 
 [动手练习 · 节点切换后如何处理落后的确认读数](../../reference/workshop-finality-height-reset.md)
 
+
+[动手练习 · 订单何时达到六次确认](../../reference/workshop-finality-required-depth.md)
+
 ## 自测
 
 区块高度相同，可以认为记录是同一个区块吗？
