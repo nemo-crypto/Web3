@@ -103,6 +103,9 @@ THORChain 是另一套跨链流动性协议体系，RUNE 在其流动性与网�
 
 <a id="section-8"></a>
 
+
+[动手练习 · 怎样汇总钱包多个 UTXO 上的 Runes 余额](../../reference/workshop-rune-balance-utxo.md)
+
 ## 8. 自测与参考答案
 
 **问题**：一个 UTXO 的 BTC 很少，是否说明里面的符文数量也少？
