@@ -145,6 +145,9 @@ TVL 高不等于当前价格附近深度大。对于集中流动性池，应该�
 
 [动手练习 · 先换入再按原池换回时怎样验证恒定乘积](../../reference/workshop-amm-reverse-trade-fee-free.md)
 
+
+[动手练习 · 忽略精度时怎样复算带费的教学池报价](../../reference/workshop-amm-swap-fee-effective-quote.md)
+
 ## 7. 自测与参考答案
 
 **问题**：把 1,000 USDC 拆成十笔，在同一个池子连续执行，能自动消除价格影响吗？
