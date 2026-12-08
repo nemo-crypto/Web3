@@ -72,6 +72,9 @@ redeem(ticketId):
 
 [动手练习 · 允许零额操作时如何测试回执](../../reference/workshop-solidity-zero-transfer-case.md)
 
+
+[动手练习 · 用三组金额测试手续费舍入边界](../../reference/workshop-testnet-equivalent-receipt-fixtures.md)
+
 ## 自测
 
 哪条检查适合做不变量？
