@@ -119,6 +119,9 @@ flowchart LR
 
 [动手练习 · 跨链桥记录如何匹配源端扣款和目标端到账](../../reference/workshop-bridge-receipt-pair.md)
 
+
+[动手练习 · 桥接退款处理中怎样解释两侧余额](../../reference/workshop-bridge-refund-state.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
