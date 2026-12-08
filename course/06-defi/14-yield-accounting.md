@@ -44,6 +44,9 @@
 
 [动手练习 · 期中提款后如何复算投资净收益](../../reference/workshop-yield-withdrawal-cashflow.md)
 
+
+[动手练习 · 两个期间的收益为什么不能直接相加](../../reference/workshop-yield-return-from-multiple-periods.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
