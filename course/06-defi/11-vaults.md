@@ -165,6 +165,9 @@ ERC-4626 的初始份额、取整与资产直接转入等行为还可能引出�
 
 [动手练习 · 金库份额预估与回执不同怎样核对](../../reference/workshop-vault-preview-vs-confirmed-shares.md)
 
+
+[动手练习 · 按向下取整规则核对金库赎回报价](../../reference/workshop-vault-redemption-rounding-bound.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：金库资产从 1,000 增至 2,000，是否代表赚了 100%？
