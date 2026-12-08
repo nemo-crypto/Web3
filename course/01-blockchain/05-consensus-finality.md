@@ -41,6 +41,9 @@
 
 [动手练习 · 订单何时达到六次确认](../../reference/workshop-finality-required-depth.md)
 
+
+[动手练习 · 订单等待时间怎样区分两个阶段](../../reference/workshop-confirmation-report-time.md)
+
 ## 自测
 
 区块高度相同，可以认为记录是同一个区块吗？
