@@ -58,6 +58,9 @@
 
 [动手练习 · 一个应用有两条兑换路径时怎样核对授权](../../reference/workshop-approval-spender-readiness.md)
 
+
+[动手练习 · 切换路由器后怎样核对两项授权的风险范围](../../reference/workshop-allowance-second-spender.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
