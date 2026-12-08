@@ -66,6 +66,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 [动手练习 · 从未花费输出推导两次付款后的余额](../../reference/workshop-utxo-change-second-spend.md)
 
+
+[动手练习 · 按区块高度计算矿工奖励的可花费条件](../../reference/workshop-utxo-maturity-at-height.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
