@@ -59,6 +59,9 @@ flowchart LR
 
 [动手练习 · 跨链消息到期后怎样核对待处理余额](../../reference/workshop-message-expired-delivery.md)
 
+
+[动手练习 · 客服怎样区分同一消息的两次执行](../../reference/workshop-bridge-message-retry-version.md)
+
 ## 自测
 
 中继服务暂时离线，源链确认是否意味着目标状态已经发生？
