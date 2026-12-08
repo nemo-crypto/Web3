@@ -39,6 +39,9 @@
 
 [动手练习 · 钱包读数与索引器不一致时，怎样让页面可核对](../../reference/workshop-wallet-reader-source-disagreement.md)
 
+
+[动手练习 · 怎样验收钱包读取器的只读演示](../../reference/workshop-project-readonly-demo-validation.md)
+
 ## 自测
 
 用户切到新地址但旧请求后返回，怎样防止余额串户？
