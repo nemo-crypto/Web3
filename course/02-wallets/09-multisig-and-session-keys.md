@@ -38,6 +38,9 @@
 
 [动手练习 · 签名达到门槛之前怎样展示多签状态](../../reference/workshop-multisig-approval-count.md)
 
+
+[动手练习 · 多签提案达到门槛以后怎样核对执行结果](../../reference/workshop-multisig-execution-history.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
