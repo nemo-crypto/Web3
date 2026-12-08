@@ -80,6 +80,9 @@
 
 [动手练习 · 部分收款后如何使用贷项调整余额](../../reference/workshop-invoice-credit-partial-reconciled.md)
 
+
+[动手练习 · 确定月底订阅的账单周期](../../reference/workshop-subscription-invoice-anchor-february.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
