@@ -57,6 +57,9 @@
 
 [动手练习 · 批量付款如何核对单笔金额与整批费用](../../reference/workshop-batch-fee-reporting.md)
 
+
+[动手练习 · 批量出款有一条未确认时怎样汇总](../../reference/workshop-payout-mixed-confirmation.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
