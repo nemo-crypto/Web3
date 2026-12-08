@@ -57,6 +57,9 @@
 
 [动手练习 · 发票折算后的付款资产数量何时重算](../../reference/workshop-invoice-fx-expiry.md)
 
+
+[动手练习 · 往返换汇后怎样量化实际支出](../../reference/workshop-fx-settlement-round-trip.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
