@@ -124,6 +124,9 @@ flowchart LR
 
 [动手练习 · 过期后如何核对先前已经成交的意图](../../reference/workshop-intents-expiry-after-fill.md)
 
+
+[动手练习 · 对照用户签署的最小到账金额核对执行回执](../../reference/workshop-intent-output-minimum-check.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
