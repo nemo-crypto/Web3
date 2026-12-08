@@ -50,6 +50,9 @@ EIP-4844 定义携带 Blob 的以太坊交易。EVM 可使用标准定义的引�
 
 [动手练习 · 同一归档用两版解码器得到不同结果怎样处理](../../reference/workshop-blob-proof-version-label.md)
 
+
+[动手练习 · 临时 blob 数据如何准备事后审计](../../reference/workshop-blob-archive-late-read.md)
+
 ## 自测
 
 已知承诺能够校验内容，意味着承诺自身包含可恢复数据吗？
