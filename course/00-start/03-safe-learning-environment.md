@@ -40,6 +40,9 @@
 
 [动手练习 · 如何验证练习离开测试环境也不会接触真实资产](../../reference/workshop-sandbox-read-only.md)
 
+
+[动手练习 · 用固定样本区分测试网和本地模拟](../../reference/workshop-sandbox-fixture-review.md)
+
 ## 自测
 
 同一个 0x 地址在两条链上怎样区分？
