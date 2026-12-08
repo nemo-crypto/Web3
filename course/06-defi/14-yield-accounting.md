@@ -59,6 +59,9 @@
 
 [动手练习 · 退出到账如何区分本金返还和收益](../../reference/workshop-yield-pnl-capital-return.md)
 
+
+[动手练习 · 两期一涨一跌时怎样核对累计亏盈](../../reference/workshop-yield-period-negative-return.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
