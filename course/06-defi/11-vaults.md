@@ -141,6 +141,9 @@ ERC-4626 的初始份额、取整与资产直接转入等行为还可能引出�
 
 [动手练习 · 为什么两笔同份额赎回会得到不同净额](../../reference/workshop-vault-assets-with-fee.md)
 
+
+[动手练习 · 按基点收费的赎回怎样算净到账](../../reference/workshop-vault-fee-bps-settlement.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：金库资产从 1,000 增至 2,000，是否代表赚了 100%？
