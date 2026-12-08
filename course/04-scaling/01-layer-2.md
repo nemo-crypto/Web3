@@ -126,6 +126,9 @@ Validium 使用有效性证明，但把所需数据放在 L1 之外；因此除�
 
 [动手练习 · L2 费用折算成 USD 时怎样保留计算口径](../../reference/workshop-l2-fee-conversion-review.md)
 
+
+[动手练习 · 两种区块标识怎样放进同一张结算单](../../reference/workshop-l2-confirmation-source.md)
+
 ## 7. 自测与参考答案
 
 **问题**：钱包显示 L2 交易成功，但 L1 还没有对应批次，矛盾吗？
