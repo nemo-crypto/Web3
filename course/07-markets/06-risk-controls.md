@@ -176,6 +176,9 @@ flowchart LR
 
 [动手练习 · 怎样同时报告净敞口和总敞口](../../reference/workshop-risk-net-gross-exposure.md)
 
+
+[动手练习 · 达到日损失阈值的那一刻应怎样验收](../../reference/workshop-markets-risk-limit-threshold.md)
+
 ## 8. 自测与参考答案
 
 **问题**：风控检查通过之后，实际下单仍可能超限吗？
