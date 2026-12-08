@@ -52,6 +52,9 @@ Lightning 参与方可以用链上资金建立支付通道。付款时更新的�
 
 [动手练习 · 付款上限如何同时覆盖发票和路由费](../../reference/workshop-lightning-amount-limit.md)
 
+
+[动手练习 · 路由费估算误差怎样记入预算](../../reference/workshop-lightning-fee-budget-breakdown.md)
+
 ## 自测
 
 付款方余额为 40，为什么向乙付款 35 仍会失败？
