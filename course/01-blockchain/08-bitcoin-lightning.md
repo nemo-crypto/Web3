@@ -70,6 +70,9 @@ Lightning 参与方可以用链上资金建立支付通道。付款时更新的�
 
 [动手练习 · 闪电发票过期前如何处理待定付款](../../reference/workshop-lightning-expiring-invoice.md)
 
+
+[动手练习 · 从方向余额判断闪电通道能否发送](../../reference/workshop-lightning-capacity-vs-direction.md)
+
 ## 自测
 
 付款方余额为 40，为什么向乙付款 35 仍会失败？
