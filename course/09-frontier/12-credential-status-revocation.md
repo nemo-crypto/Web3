@@ -39,6 +39,9 @@
 
 [动手练习 · 撤销状态服务不可用时怎么展示证书](../../reference/workshop-credential-cache.md)
 
+
+[动手练习 · 资格核验缓存超过规定时间时怎么办](../../reference/workshop-credential-status-cache-window.md)
+
 ## 自测
 
 签发者主动撤销凭证以后，旧签名还可能通过密码学校验吗？
