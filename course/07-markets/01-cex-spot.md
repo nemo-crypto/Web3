@@ -148,6 +148,9 @@ flowchart LR
 
 [动手练习 · 交易历史如何按成交时间核对两次部分成交](../../reference/workshop-market-fills-time-series.md)
 
+
+[动手练习 · 订单剩余被取消后均价怎样更新](../../reference/workshop-spot-order-average-with-cancel.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
