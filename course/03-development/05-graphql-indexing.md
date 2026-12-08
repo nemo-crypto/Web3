@@ -152,6 +152,9 @@ GraphQL 可能在 HTTP 200 下返回 `errors`，也可能同时包含部分 `dat
 
 [动手练习 · 活动列表同块多条记录如何安全翻页](../../reference/workshop-graphql-snapshot-page-tie.md)
 
+
+[动手练习 · 合并两个索引源时选取共同的报表高度](../../reference/workshop-graphql-safe-block-watermarks.md)
+
 ## 7. 自测与参考答案
 
 **问题**：只轮询 `first: 1` 的最新池子，能保证不漏池吗？
