@@ -28,6 +28,9 @@
 
 [动手练习 · 交易费用预估增加后怎样对照用户授权](../../reference/workshop-fee-estimate-headroom.md)
 
+
+[动手练习 · 用回执区分费用上限和实际扣费](../../reference/workshop-fee-cap-vs-receipt.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
