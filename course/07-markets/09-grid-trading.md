@@ -116,6 +116,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 网格部分成交后怎样确定剩余挂单量](../../reference/workshop-grid-fill-state.md)
+
 ## 7. 自测与参考答案
 
 **问题**：界面显示网格利润 +100，账户总权益却少了 200，可能吗？
