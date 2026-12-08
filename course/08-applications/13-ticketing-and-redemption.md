@@ -48,6 +48,9 @@
 
 [动手练习 · 断网入口恢复连接后怎样核对重复核销](../../reference/workshop-ticket-counter-offline-recovery.md)
 
+
+[动手练习 · 处理双扫描设备的离线核销冲突](../../reference/workshop-ticket-scanner-offline-conflict.md)
+
 ## 自测
 
 只要提供 ERC-721 的持有人查询，就完成票务系统了吗？
