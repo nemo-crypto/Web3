@@ -37,6 +37,9 @@
 
 [动手练习 · 收款项目如何复核同地址的两张订单](../../reference/workshop-payments-project-cross-check.md)
 
+
+[动手练习 · 对账项目怎样验收同交易多日志与通知重发](../../reference/workshop-project-payment-duplicate-index.md)
+
 ## 自测
 
 相同交易哈希可能包含多个转账事件，应该怎样去重？
