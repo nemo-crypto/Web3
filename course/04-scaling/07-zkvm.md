@@ -112,6 +112,9 @@ SP1 官方资料介绍用 Rust 或支持的 LLVM 编译语言编写程序的方�
 
 [动手练习 · zkVM 输出正确时，还需要对照哪个程序版本](../../reference/workshop-zkvm-program-identity.md)
 
+
+[动手练习 · 证明验签成功但输出和订单对不上时怎么办](../../reference/workshop-zk-proof-output-mismatch.md)
+
 ## 7. 自测与参考答案
 
 **问题**：AI 模型推理有执行证明，是否能保证回答事实正确？
