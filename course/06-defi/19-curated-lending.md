@@ -35,6 +35,9 @@
 
 [动手练习 · 三个借贷市场的仓位占比怎样复核](../../reference/workshop-curated-allocation-snapshot.md)
 
+
+[动手练习 · 用资金规模加权计算借贷利用率](../../reference/workshop-curated-lending-weighted-utilization.md)
+
 ## 自测
 
 金库净值不变时，赎回上限也一定不变吗？
