@@ -38,6 +38,9 @@
 
 [动手练习 · 兑换项目怎样验收刷新后的待确认状态](../../reference/workshop-swap-project-refresh.md)
 
+
+[动手练习 · 兑换项目怎样区分回执成功和实收匹配](../../reference/workshop-project-swap-receipt-asset.md)
+
 ## 自测
 
 最低输出符合设定，但兑换失败，下一步查什么？
