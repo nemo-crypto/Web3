@@ -65,6 +65,9 @@
 
 [动手练习 · 多链账本如何区分同一个交易哈希](../../reference/workshop-indexed-composite-transaction-identity.md)
 
+
+[动手练习 · 审计数据中保留代币精度来源](../../reference/workshop-indexed-decimal-metadata-version.md)
+
 ## 自测
 
 所有链的交易哈希格式类似，能否作为全局主键？
