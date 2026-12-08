@@ -57,6 +57,9 @@
 
 [动手练习 · 如何区分待确认到账与账面可用额](../../reference/workshop-ledger-pending-vs-posted.md)
 
+
+[动手练习 · 分两次退款怎样核对原订单的账面余额](../../reference/workshop-ledger-refund-two-entries.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
