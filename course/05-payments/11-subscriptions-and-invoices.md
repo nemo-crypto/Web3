@@ -50,6 +50,9 @@
 
 [动手练习 · 暂停后恢复订阅时怎样处理跳过的账期](../../reference/workshop-subscription-pause-resume.md)
 
+
+[动手练习 · 续费时间刚到且上一期正在支付时怎么办](../../reference/workshop-subscription-end-boundary.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
