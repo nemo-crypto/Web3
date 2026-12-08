@@ -29,6 +29,9 @@
 
 [动手练习 · 日报如何处理确认窗口内的交易](../../reference/workshop-analytics-headroom-delay.md)
 
+
+[动手练习 · 两笔代币付款怎样按各自交易日估值](../../reference/workshop-analytics-currency-snapshots.md)
+
 ## 自测
 
 两个仪表盘都写成交额，其中一个是另一方的两倍，先核对什么？
