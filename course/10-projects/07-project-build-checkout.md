@@ -78,6 +78,9 @@
 
 [动手练习 · 钱包关闭后怎样继续核对付款](../../reference/workshop-checkout-confirmation-status-no-browser.md)
 
+
+[动手练习 · 退款确认通知重发时怎样验收订单状态](../../reference/workshop-checkout-balance-refund-replay.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
