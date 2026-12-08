@@ -26,6 +26,9 @@ ERC-2981 可为给定成交价格提供版税接收者与金额信息，市场�
 
 [动手练习 · 二级交易到账后，怎样核算卖家、平台和创作者分账](../../reference/workshop-royalty-fee-breakdown.md)
 
+
+[动手练习 · 报价显示版税建议时怎样核对实际分账](../../reference/workshop-royalty-optional-sale-record.md)
+
 ## 自测
 
 NFT 支持 royaltyInfo，是否能推断每次转让都会支付版税？
