@@ -156,6 +156,9 @@ Web3.js 本身也存在大版本变化，不能把旧版 callback 示例与其�
 
 [动手练习 · 读到一个最小单位时怎样显示余额](../../reference/workshop-contract-token-units-rounding.md)
 
+
+[动手练习 · 在前端保留高位代币余额精度](../../reference/workshop-ethers-bigint-aggregate-ui.md)
+
 ## 7. 自测与参考答案
 
 **问题**：`Promise.all` 读了两个余额，是否保证来自同一个区块？
