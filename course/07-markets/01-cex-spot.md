@@ -133,6 +133,9 @@ flowchart LR
 
 [动手练习 · 补仓后怎样重算持仓的加权成本](../../reference/workshop-positions-average-price.md)
 
+
+[动手练习 · 限价买入实际成交更便宜时费用如何核算](../../reference/workshop-market-fill-price-improvement.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
