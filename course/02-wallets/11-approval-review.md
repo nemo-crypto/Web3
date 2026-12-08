@@ -40,6 +40,9 @@
 
 [动手练习 · 复核已用过的代币授权](../../reference/workshop-approval-snapshot.md)
 
+
+[动手练习 · 交易完成后怎样核对剩余额度](../../reference/workshop-allowance-spend-reading.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
