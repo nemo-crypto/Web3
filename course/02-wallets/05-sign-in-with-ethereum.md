@@ -67,6 +67,9 @@ Sign-In with Ethereum 使用约定的消息格式绑定域、地址、链、Nonc
 
 [动手练习 · 钱包仍已连接时怎样处理会话过期](../../reference/workshop-siwe-session-expiry-display.md)
 
+
+[动手练习 · 登录签名拒绝后怎样保持会话状态准确](../../reference/workshop-siwe-new-session-check.md)
+
 ## 自测
 
 同一登录签名被重复提交两次，后端如何处理？
