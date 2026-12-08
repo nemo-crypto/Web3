@@ -47,6 +47,9 @@
 
 [动手练习 · 资产总览如何标明包装版本占比](../../reference/workshop-wrapped-exposure-snapshot.md)
 
+
+[动手练习 · 赎回包装代币怎样列出数量差额](../../reference/workshop-wrapped-redeem-delta.md)
+
 ## 自测
 
 收到的桥接资产市场价格接近原生版，平台可以直接按原资产入账吗？
