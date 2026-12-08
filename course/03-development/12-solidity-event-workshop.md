@@ -37,6 +37,9 @@
 
 [动手练习 · 从原始事件值生成可核对的报表](../../reference/workshop-event-log-decimal-rendering.md)
 
+
+[动手练习 · 用成功和回滚回执验证事件索引](../../reference/workshop-solidity-event-failed-call-fixture.md)
+
 ## 自测
 
 事件被索引成功，为什么仍要按业务需要读取合约当前状态？
