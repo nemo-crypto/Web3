@@ -112,6 +112,9 @@ flowchart LR
 
 [动手练习 · 两份等价报价的到账网络不一致时怎样选](../../reference/workshop-intent-destination-chain.md)
 
+
+[动手练习 · 一笔意图交付晚于截止时间怎样核对](../../reference/workshop-intent-late-delivery.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
