@@ -126,6 +126,9 @@ Based 排序希望更直接复用 L1 的活性和参与者体系，但也受到 
 
 <a id="section-7"></a>
 
+
+[动手练习 · 交易拿到预确认后如何追踪最终结果](../../reference/workshop-preconfirmation-recovery.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：交易在 100 毫秒收到承诺，是否代表 L1 在 100 毫秒完成最终结算？
