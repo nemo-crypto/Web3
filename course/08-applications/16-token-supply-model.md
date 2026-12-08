@@ -47,6 +47,9 @@
 
 [动手练习 · 团队代币解锁但未转出时，怎样统计流通量](../../reference/workshop-treasury-unlock-classification.md)
 
+
+[动手练习 · 区分计划解锁、流通供应和总供应](../../reference/workshop-token-supply-calendar-unlock.md)
+
 ## 自测
 
 投资人解锁但没有领取时，流通量怎么统计？
