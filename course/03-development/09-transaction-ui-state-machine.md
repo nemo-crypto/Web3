@@ -41,6 +41,9 @@
 
 [动手练习 · 钱包换账号后，如何保留正在确认的交易](../../reference/workshop-transaction-account-change.md)
 
+
+[动手练习 · 收到替代回执后如何更新前端交易状态](../../reference/workshop-tx-ui-replacement-receipt.md)
+
 ## 自测
 
 多个窗口同时点击确认，防止重复广播仅靠禁用按钮是否足够？
