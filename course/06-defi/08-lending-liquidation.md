@@ -76,6 +76,9 @@ LTV 用来判断可借额度；清算阈值用于风险判断；债务会随利�
 
 [动手练习 · 抵押下跌同时还款时怎样复算仓位](../../reference/workshop-lending-reprice-collateral.md)
 
+
+[动手练习 · 仓位在两次快照间跨过预警线怎样标注](../../reference/workshop-lending-health-alert-crossing.md)
+
 ## 自测
 
 抵押品价格未变化，健康因子会下降吗？
