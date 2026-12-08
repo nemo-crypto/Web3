@@ -42,6 +42,9 @@
 
 [动手练习 · 资格核验缓存超过规定时间时怎么办](../../reference/workshop-credential-status-cache-window.md)
 
+
+[动手练习 · 同一份凭证为何在两个应用中得到不同结果](../../reference/workshop-credential-audience-check.md)
+
 ## 自测
 
 签发者主动撤销凭证以后，旧签名还可能通过密码学校验吗？
