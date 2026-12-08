@@ -42,6 +42,9 @@
 
 [动手练习 · 部署成功后如何核对浏览器实际使用的版本](../../reference/workshop-release-cache-validation.md)
 
+
+[动手练习 · 回退页面后怎样验证脚本版本也匹配](../../reference/workshop-release-rollback-static-assets.md)
+
 ## 自测
 
 RPC 超时后用户看不到交易哈希，能直接提示再下单吗？
