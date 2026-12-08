@@ -131,6 +131,9 @@ assert basis_pnl(50000, 51000, 45000, 45000, 1, 200) == D(800)
 
 [动手练习 · 基差缩窄时怎样核对一组对冲账单](../../reference/workshop-basis-roll-report.md)
 
+
+[动手练习 · 资金费报表怎样核对多空方向](../../reference/workshop-funding-cashflow-sign.md)
+
 ## 7. 自测与参考答案
 
 **问题**：开仓价差 2%，是否意味着现在已经赚到 2%？
