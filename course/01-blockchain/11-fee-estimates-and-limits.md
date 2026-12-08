@@ -52,6 +52,9 @@
 
 [动手练习 · 回执单价用 wei 时怎样换算成 ETH](../../reference/workshop-receipt-fee-unit-conversion.md)
 
+
+[动手练习 · 区分 EIP-1559 手续费上限与实际扣费](../../reference/workshop-fee-1559-max-reserve.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
