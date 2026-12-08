@@ -50,6 +50,9 @@
 
 [动手练习 · 净报价已包含池费时怎样核对确认金额](../../reference/workshop-swap-fee-double-count.md)
 
+
+[动手练习 · 两个同价报价怎样比较不同网络费](../../reference/workshop-swap-fee-return-unit.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
