@@ -28,6 +28,9 @@
 
 [动手练习 · 治理提案的委托快照怎么核对](../../reference/workshop-delegation-snapshot.md)
 
+
+[动手练习 · 投票期内余额变化怎样对照投票权](../../reference/workshop-dao-vote-history-recheck.md)
+
 ## 自测
 
 用户把票权委托给另一地址，代币也自动转走了吗？
