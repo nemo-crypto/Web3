@@ -38,6 +38,9 @@
 
 [动手练习 · 协议评审时怎样核对一个看板的 TVL 变化](../../reference/workshop-protocol-review-metric-evidence.md)
 
+
+[动手练习 · 协议收入看板怎样解释费用增加](../../reference/workshop-protocol-review-cashflow.md)
+
 ## 自测
 
 宣传页只给出收益率，能评估退出能力吗？
