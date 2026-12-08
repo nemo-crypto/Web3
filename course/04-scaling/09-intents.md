@@ -115,6 +115,9 @@ flowchart LR
 
 [动手练习 · 一笔意图交付晚于截止时间怎样核对](../../reference/workshop-intent-late-delivery.md)
 
+
+[动手练习 · 开放报价怎样比较两条路由的总成本](../../reference/workshop-intent-route-fee-budget.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
