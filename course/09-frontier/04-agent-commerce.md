@@ -120,6 +120,9 @@ flowchart LR
 
 [动手练习 · 代购页面刷新后如何恢复确认请求](../../reference/workshop-agent-request-identifier.md)
 
+
+[动手练习 · 授权过期后收到旧确认结果怎么办](../../reference/workshop-agent-expired-payment-approval.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
