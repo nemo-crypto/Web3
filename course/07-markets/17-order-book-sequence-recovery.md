@@ -53,6 +53,9 @@
 
 [动手练习 · 行情序列缺口期间怎样处理旧盘口](../../reference/workshop-order-book-gap.md)
 
+
+[动手练习 · 盘口恢复后怎样核对买卖价差](../../reference/workshop-order-book-spread-units.md)
+
 ## 自测
 
 重新连接后立刻收到一条更新，能否从旧盘口继续算？
