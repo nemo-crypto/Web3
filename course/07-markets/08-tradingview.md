@@ -124,6 +124,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 盘中触发和收盘确认怎样对比](../../reference/workshop-tradingview-bar-close.md)
+
 ## 7. 自测与参考答案
 
 **问题**：回测盈利但模拟盘亏损，先检查什么？
