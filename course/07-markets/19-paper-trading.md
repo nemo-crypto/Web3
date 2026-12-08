@@ -51,6 +51,9 @@
 
 [动手练习 · 模拟平仓赚了价差，为什么账单还要扣两次费用](../../reference/workshop-papertrade-fee-pnl.md)
 
+
+[动手练习 · 模拟交易收益率应该以哪个成本为基准](../../reference/workshop-paper-position-return-rate.md)
+
 ## 自测
 
 盘口曾出现限价，为什么模拟买单仍有可能零成交？
