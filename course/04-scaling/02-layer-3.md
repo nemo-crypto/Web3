@@ -102,6 +102,9 @@ flowchart TB
 
 [动手练习 · 应用层已确认时如何展示结算层进度](../../reference/workshop-l3-settlement-timeline.md)
 
+
+[动手练习 · 应用到账状态怎样分两次更新](../../reference/workshop-safe-and-final-settlement.md)
+
 ## 7. 自测与参考答案
 
 **问题**：一个预测市场支持多链钱包，是否就属于 L3？
