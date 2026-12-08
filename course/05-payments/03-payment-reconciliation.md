@@ -82,6 +82,9 @@
 
 [动手练习 · 一笔付款先分给两张账单后还剩多少](../../reference/workshop-partial-credit-balance-review.md)
 
+
+[动手练习 · 同面额的两个代币事件能否同时分配](../../reference/workshop-invoice-currency-and-unit-check.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
