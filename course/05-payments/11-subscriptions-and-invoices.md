@@ -53,6 +53,9 @@
 
 [动手练习 · 续费时间刚到且上一期正在支付时怎么办](../../reference/workshop-subscription-end-boundary.md)
 
+
+[动手练习 · 账单未付款时怎样计算宽限期](../../reference/workshop-invoice-grace-period.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
