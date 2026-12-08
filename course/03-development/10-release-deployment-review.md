@@ -26,6 +26,9 @@
 
 [动手练习 · 测试链和生产链有同地址时怎样做发布核对](../../reference/workshop-release-correct-chain-contract.md)
 
+
+[动手练习 · 发布前核对 ABI 与已确认部署产物](../../reference/workshop-release-abi-quality-gate.md)
+
 ## 自测
 
 发布失败后切回旧前端，合约实现自然恢复吗？
