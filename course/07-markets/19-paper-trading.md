@@ -45,6 +45,9 @@
 
 [动手练习 · 在模拟成交中复核成本来源](../../reference/workshop-paper-fill-cost.md)
 
+
+[动手练习 · 模拟交易部分平仓时怎样拆分已实现收益](../../reference/workshop-papertrade-partial-close.md)
+
 ## 自测
 
 盘口曾出现限价，为什么模拟买单仍有可能零成交？
