@@ -62,6 +62,9 @@
 
 [动手练习 · 重试等待跨过业务截止时间时如何记录](../../reference/workshop-webhook-attempt-window.md)
 
+
+[动手练习 · 消费者重启后如何避免重复入账](../../reference/workshop-webhook-consumer-commit-order.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
