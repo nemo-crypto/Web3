@@ -35,6 +35,9 @@ tokenId 标识合约内的资产；URI 指向描述；CID 按内容寻址；许�
 
 [动手练习 · NFT 图片打不开时，怎样区分元数据错误和网关问题](../../reference/workshop-metadata-gateway-fallback.md)
 
+
+[动手练习 · NFT 更换元数据后怎样核对缓存](../../reference/workshop-nft-metadata-update-version.md)
+
 ## 自测
 
 拥有 NFT 就一定拥有图片版权吗？
