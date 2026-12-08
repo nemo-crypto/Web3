@@ -44,6 +44,9 @@
 
 [动手练习 · 怎样判断两条通知是否属于同一业务事件](../../reference/workshop-webhook-delivery-correlation.md)
 
+
+[动手练习 · 已收到成功响应的事件还会被再次投递吗](../../reference/workshop-webhook-success-after-timeout.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
