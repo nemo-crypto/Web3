@@ -134,6 +134,9 @@ GraphQL 可能在 HTTP 200 下返回 `errors`，也可能同时包含部分 `dat
 
 [动手练习 · 索引列表时间戳相同怎样稳定翻页](../../reference/workshop-graphql-cursor-ties.md)
 
+
+[动手练习 · 两笔事件发生在相同时间时怎样继续分页](../../reference/workshop-graphql-cursor-duplicate-timestamp.md)
+
 ## 7. 自测与参考答案
 
 **问题**：只轮询 `first: 1` 的最新池子，能保证不漏池吗？
