@@ -56,6 +56,9 @@
 
 [动手练习 · 两个 RPC 返回的链头不同怎样核对索引数据](../../reference/workshop-rpc-compare-confirmation-views.md)
 
+
+[动手练习 · 相同高度但不同节点见到的日志不一致时如何处理](../../reference/workshop-rpc-reconciliation-same-height.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
