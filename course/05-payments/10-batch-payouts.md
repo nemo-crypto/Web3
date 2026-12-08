@@ -84,6 +84,9 @@
 
 [动手练习 · 同一地址领取两笔出款时怎样防止错配](../../reference/workshop-payout-total-and-row-identity.md)
 
+
+[动手练习 · 待确认出款部分成功后如何重算额度](../../reference/workshop-payout-released-reservation.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
