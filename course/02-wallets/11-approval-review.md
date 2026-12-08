@@ -55,6 +55,9 @@
 
 [动手练习 · 旧授权仍待确认时如何展示生效额度](../../reference/workshop-approval-amount-change-while-pending.md)
 
+
+[动手练习 · 一个应用有两条兑换路径时怎样核对授权](../../reference/workshop-approval-spender-readiness.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
