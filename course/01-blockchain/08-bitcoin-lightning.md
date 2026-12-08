@@ -64,6 +64,9 @@ Lightning 参与方可以用链上资金建立支付通道。付款时更新的�
 
 [动手练习 · 收款方怎样核对支付端回报的成功状态](../../reference/workshop-lightning-invoice-payment-state.md)
 
+
+[动手练习 · 金额低于通道最小转发值时如何解读失败](../../reference/workshop-lightning-minimum-route.md)
+
 ## 自测
 
 付款方余额为 40，为什么向乙付款 35 仍会失败？
