@@ -63,6 +63,9 @@
 
 [动手练习 · 多次部分退款之后怎样显示最终状态](../../reference/workshop-checkout-partial-refund-status.md)
 
+
+[动手练习 · 收银台打开时订单已过期应怎样恢复](../../reference/workshop-checkout-view-expiry.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
