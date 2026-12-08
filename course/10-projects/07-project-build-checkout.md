@@ -66,6 +66,9 @@
 
 [动手练习 · 收银台打开时订单已过期应怎样恢复](../../reference/workshop-checkout-view-expiry.md)
 
+
+[动手练习 · 收银台重新打开订单时怎样区分已付和已发货](../../reference/workshop-checkout-historical-order-resume.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
