@@ -94,6 +94,9 @@
 
 [动手练习 · 同地址同金额的两张账单怎样避免误认](../../reference/workshop-invoice-two-orders-same-amount.md)
 
+
+[动手练习 · 跨日链上确认如何进入对账批次](../../reference/workshop-payment-reconciliation-cutoff-utc.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
