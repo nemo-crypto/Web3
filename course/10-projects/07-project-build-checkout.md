@@ -60,6 +60,9 @@
 
 [动手练习 · 地址与金额相同但资产不符时怎么处理](../../reference/workshop-checkout-asset-mismatch.md)
 
+
+[动手练习 · 多次部分退款之后怎样显示最终状态](../../reference/workshop-checkout-partial-refund-status.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
