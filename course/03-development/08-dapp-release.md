@@ -48,6 +48,9 @@
 
 [动手练习 · 为发布后的交易轮询估算 RPC 容量](../../reference/workshop-release-confirmation-poll-budget.md)
 
+
+[动手练习 · 在写入服务异常时切换为只读模式](../../reference/workshop-release-dapp-readonly-during-incident.md)
+
 ## 自测
 
 RPC 超时后用户看不到交易哈希，能直接提示再下单吗？
