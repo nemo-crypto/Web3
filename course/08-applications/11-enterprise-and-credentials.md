@@ -23,6 +23,9 @@
 
 [动手练习 · 合同更新后怎样复核旧版存证](../../reference/workshop-enterprise-document-version.md)
 
+
+[动手练习 · 旧凭证到期后怎样核对续期证明](../../reference/workshop-credential-renewal-timeline.md)
+
 ## 自测
 
 能用文件哈希证明单据中的数值真实么？
