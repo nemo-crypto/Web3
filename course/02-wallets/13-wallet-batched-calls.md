@@ -49,6 +49,9 @@
 
 [动手练习 · 钱包连接换账号后如何复查批量能力](../../reference/workshop-wallet-capability-refresh.md)
 
+
+[动手练习 · 用子调用结果恢复非原子钱包批次](../../reference/workshop-wallet-batch-partial-receipts.md)
+
 ## 自测
 
 支持把多个调用发送给钱包，是否能推断所有调用必然一起成功或一起失败？
