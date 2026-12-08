@@ -59,6 +59,9 @@
 
 [动手练习 · 通知已超过重试次数时如何复核业务影响](../../reference/workshop-webhook-retry-terminal-result.md)
 
+
+[动手练习 · 重试等待跨过业务截止时间时如何记录](../../reference/workshop-webhook-attempt-window.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
