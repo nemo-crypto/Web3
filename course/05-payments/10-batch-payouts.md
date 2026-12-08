@@ -69,6 +69,9 @@
 
 [动手练习 · 发送超时后怎样判断出款可以重试](../../reference/workshop-payout-dispatch-timeout.md)
 
+
+[动手练习 · 日终报表怎样处理跨过截止时点的出款](../../reference/workshop-payout-cutoff-metrics.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
