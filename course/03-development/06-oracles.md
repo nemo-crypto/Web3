@@ -50,6 +50,9 @@
 
 [动手练习 · 两个报价都没过期时还能直接合并吗](../../reference/workshop-oracle-snapshot-skew.md)
 
+
+[动手练习 · 用两个报价换算第三个币对时如何验算](../../reference/workshop-oracle-cross-rate-units.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
