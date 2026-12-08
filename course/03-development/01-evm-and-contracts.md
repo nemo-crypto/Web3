@@ -39,6 +39,9 @@ ABI 用于交互；源码说明实现意图；已部署字节码是实际执行�
 
 [动手练习 · 合约前端怎样核对地址、网络和 ABI](../../reference/workshop-abi-snapshot-binding.md)
 
+
+[动手练习 · 合约读取成功可以证明写入权限吗](../../reference/workshop-abi-read-write-separation.md)
+
 ## 自测
 
 索引记录显示一次转让，可以直接把它当成当前持有人吗？
