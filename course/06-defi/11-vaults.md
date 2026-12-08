@@ -135,6 +135,9 @@ ERC-4626 的初始份额、取整与资产直接转入等行为还可能引出�
 
 [动手练习 · 资产增长后每份金库凭证值多少](../../reference/workshop-vault-share-unit-price.md)
 
+
+[动手练习 · 显示金库份额比例时怎样选择分母](../../reference/workshop-vault-share-fraction.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：金库资产从 1,000 增至 2,000，是否代表赚了 100%？
