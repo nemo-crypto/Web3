@@ -38,6 +38,9 @@
 
 [动手练习 · 收件方超时后如何对照两次通知](../../reference/workshop-webhook-attempt-history.md)
 
+
+[动手练习 · 通知被限流后如何安排下一次投递](../../reference/workshop-webhook-rate-retry.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
