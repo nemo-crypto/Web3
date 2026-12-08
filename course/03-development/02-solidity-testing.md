@@ -48,6 +48,9 @@ redeem(ticketId):
 
 列出空地址、重复核销、权限不足、正常转让、部署配置五组测试。记录预期回退原因与最终状态。
 
+
+[动手练习 · 合约拒绝提现时，测试还应该检查什么](../../reference/workshop-unit-test-revert-state.md)
+
 ## 自测
 
 哪条检查适合做不变量？
