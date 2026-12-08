@@ -59,6 +59,9 @@
 
 [动手练习 · 分页中途修正历史记录时怎样保持审计一致](../../reference/workshop-indexed-pagination-correction.md)
 
+
+[动手练习 · 补扫区间重叠时怎样验证日志去重](../../reference/workshop-index-duplicate-log-window.md)
+
 ## 自测
 
 所有链的交易哈希格式类似，能否作为全局主键？
