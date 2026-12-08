@@ -57,6 +57,9 @@ redeem(ticketId):
 
 [动手练习 · 为什么两种顺序运行转账测试应得到同样结果](../../reference/workshop-solidity-test-state-isolation.md)
 
+
+[动手练习 · 余额恰好等于提现额时怎样验收](../../reference/workshop-solidity-boundary-transfer.md)
+
 ## 自测
 
 哪条检查适合做不变量？
