@@ -45,6 +45,9 @@
 
 [动手练习 · 回退页面后怎样验证脚本版本也匹配](../../reference/workshop-release-rollback-static-assets.md)
 
+
+[动手练习 · 为发布后的交易轮询估算 RPC 容量](../../reference/workshop-release-confirmation-poll-budget.md)
+
 ## 自测
 
 RPC 超时后用户看不到交易哈希，能直接提示再下单吗？
