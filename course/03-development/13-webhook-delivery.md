@@ -65,6 +65,9 @@
 
 [动手练习 · 消费者重启后如何避免重复入账](../../reference/workshop-webhook-consumer-commit-order.md)
 
+
+[动手练习 · 按订单版本处理乱序状态回调](../../reference/workshop-webhook-delta-out-of-order.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
