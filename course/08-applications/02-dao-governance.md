@@ -68,6 +68,9 @@ DAO 将部分协调流程设为公开规则。典型生命周期包含提案、�
 
 [动手练习 · 给同名提案投票时怎样核对网络](../../reference/workshop-governance-incorrect-chain-preview.md)
 
+
+[动手练习 · 治理看板的投票结果怎样按截止块定稿](../../reference/workshop-governance-result-version.md)
+
 ## 自测
 
 通过投票后，金库为何还看不到转账？
