@@ -53,6 +53,9 @@ tokenId 标识合约内的资产；URI 指向描述；CID 按内容寻址；许�
 
 [动手练习 · 元数据返回成功但不是期望格式时怎样验收](../../reference/workshop-nft-metadata-initial-response.md)
 
+
+[动手练习 · 为 NFT 元数据验证可取回性](../../reference/workshop-nft-ipfs-pin-two-provider-check.md)
+
 ## 自测
 
 拥有 NFT 就一定拥有图片版权吗？
