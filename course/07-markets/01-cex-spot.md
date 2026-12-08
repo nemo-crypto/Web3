@@ -142,6 +142,9 @@ flowchart LR
 
 [动手练习 · 三次成交的均价怎样与订单限价对账](../../reference/workshop-market-limit-price-slippage.md)
 
+
+[动手练习 · 交易费用和返还怎样核对最终成本](../../reference/workshop-market-fee-rebate-ledger.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
