@@ -68,6 +68,9 @@
 
 [动手练习 · 在份额数量不变时分摊金库亏损](../../reference/workshop-vault-share-nav-after-loss.md)
 
+
+[动手练习 · 把已领取收益与待领取奖励放进同一报表](../../reference/workshop-yield-rewards-realized-vs-unclaimed.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
