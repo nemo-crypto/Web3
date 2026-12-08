@@ -146,6 +146,9 @@ GraphQL 可能在 HTTP 200 下返回 `errors`，也可能同时包含部分 `dat
 
 [动手练习 · 降序分页时如何处理同一时间的多条记录](../../reference/workshop-graphql-sort-desc-tie.md)
 
+
+[动手练习 · 一个分页令牌如何绑定过滤范围](../../reference/workshop-graphql-rescan-page-token.md)
+
 ## 7. 自测与参考答案
 
 **问题**：只轮询 `first: 1` 的最新池子，能保证不漏池吗？
