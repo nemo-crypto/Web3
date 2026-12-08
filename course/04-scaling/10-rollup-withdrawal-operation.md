@@ -67,6 +67,9 @@
 
 [动手练习 · 提现估算的金额和领取费怎样单独核对](../../reference/workshop-l2-withdrawal-fee-quote.md)
 
+
+[动手练习 · 领取交易的发起者和收款人不同怎样核对](../../reference/workshop-rollup-claim-address-review.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
