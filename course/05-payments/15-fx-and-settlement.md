@@ -69,6 +69,9 @@
 
 [动手练习 · 汇率变化与渠道费一起发生时如何拆解差异](../../reference/workshop-fx-quoted-net-receipt.md)
 
+
+[动手练习 · 汇率相差 25 bps 时怎样估算报价差额](../../reference/workshop-fx-basis-points-impact.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
