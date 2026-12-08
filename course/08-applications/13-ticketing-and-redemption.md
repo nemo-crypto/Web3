@@ -36,6 +36,9 @@
 
 [动手练习 · 票务核销遇到扫码重复提交](../../reference/workshop-ticket-retry.md)
 
+
+[动手练习 · 活动开始前最后一次转让怎样确认可入场人](../../reference/workshop-ticket-transfer-cutoff.md)
+
 ## 自测
 
 只要提供 ERC-721 的持有人查询，就完成票务系统了吗？
