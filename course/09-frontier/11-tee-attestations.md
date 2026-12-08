@@ -26,6 +26,9 @@
 
 [动手练习 · 升级部署时，远程证明怎样区分新旧版本](../../reference/workshop-tee-attestation-version-rollout.md)
 
+
+[动手练习 · 在应用升级时更新可信度量清单](../../reference/workshop-tee-attestation-policy-update.md)
+
 ## 自测
 
 证明来源可信，是否就能证明模型答案或者外部输入一定正确？
