@@ -39,6 +39,9 @@
 
 [动手练习 · 看跌期权到期如何核对盈亏平衡点](../../reference/workshop-options-break-even-check.md)
 
+
+[动手练习 · 区分期权结算价值和持仓盈亏](../../reference/workshop-options-expiry-breakeven-price.md)
+
 ## 自测
 
 示例中到期价 114，买方到期赚钱了吗？
