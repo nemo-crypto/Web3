@@ -42,6 +42,9 @@
 
 [动手练习 · 做市库存偏多时怎样判断报价调整是否奏效](../../reference/workshop-maker-inventory-skew.md)
 
+
+[动手练习 · 库存价值下降怎样拆分数量与价格原因](../../reference/workshop-market-inventory-mark.md)
+
 ## 自测
 
 已实现收益为正，系统整体可能亏损吗？
