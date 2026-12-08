@@ -34,6 +34,9 @@
 
 [动手练习 · 同一交易内两条相同金额的日志应怎样记录](../../reference/workshop-event-key-repeated-value.md)
 
+
+[动手练习 · 从原始事件值生成可核对的报表](../../reference/workshop-event-log-decimal-rendering.md)
+
 ## 自测
 
 事件被索引成功，为什么仍要按业务需要读取合约当前状态？
