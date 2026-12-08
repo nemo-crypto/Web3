@@ -41,6 +41,9 @@ tokenId 标识合约内的资产；URI 指向描述；CID 按内容寻址；许�
 
 [动手练习 · 同一元数据里的两种媒体地址如何验收](../../reference/workshop-metadata-media-integrity.md)
 
+
+[动手练习 · 怎样核对 NFT 标题和图片来自同一版本](../../reference/workshop-metadata-content-versions.md)
+
 ## 自测
 
 拥有 NFT 就一定拥有图片版权吗？
