@@ -45,6 +45,9 @@ Web3 在课程中指使用公开可验证的账本、密钥和可编程资产构
 
 [动手练习 · 第一次读链上交易，怎样写一张核验卡](../../reference/workshop-learning-first-evidence.md)
 
+
+[动手练习 · 购票成功后验票台要核对什么](../../reference/workshop-ticket-evidence-matrix.md)
+
 ## 自测
 
 二手转让成功后，旧买家还能入场吗？
