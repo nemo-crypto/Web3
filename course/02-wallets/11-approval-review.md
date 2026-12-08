@@ -43,6 +43,9 @@
 
 [动手练习 · 交易完成后怎样核对剩余额度](../../reference/workshop-allowance-spend-reading.md)
 
+
+[动手练习 · 取消一种资产的授权后怎样检查其他额度](../../reference/workshop-approval-scope-review.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
