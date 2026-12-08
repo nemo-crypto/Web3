@@ -101,6 +101,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 代币成交后，怎样核对产品约定的经济权益](../../reference/workshop-tokenized-stock-entitlement.md)
+
 ## 7. 自测与参考答案
 
 **问题**：链上代币有足额资产支持，是否意味着没有发行方或托管风险？
