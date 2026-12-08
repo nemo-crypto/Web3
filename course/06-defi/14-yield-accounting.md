@@ -47,6 +47,9 @@
 
 [动手练习 · 两个期间的收益为什么不能直接相加](../../reference/workshop-yield-return-from-multiple-periods.md)
 
+
+[动手练习 · 分两天领取奖励时怎样核对折算收益](../../reference/workshop-yield-reward-cashflow-date.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
