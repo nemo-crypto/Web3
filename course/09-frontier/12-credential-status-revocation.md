@@ -48,6 +48,9 @@
 
 [动手练习 · 发行方换签名密钥后怎样检查旧凭证](../../reference/workshop-credential-issuer-rotation.md)
 
+
+[动手练习 · 用两个时间戳区分凭证过期和状态过旧](../../reference/workshop-credential-expiry-verdict-timestamps.md)
+
 ## 自测
 
 签发者主动撤销凭证以后，旧签名还可能通过密码学校验吗？
