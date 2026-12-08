@@ -60,6 +60,9 @@ redeem(ticketId):
 
 [动手练习 · 余额恰好等于提现额时怎样验收](../../reference/workshop-solidity-boundary-transfer.md)
 
+
+[动手练习 · 整数分摊的余数应如何写断言](../../reference/workshop-solidity-rounding-test.md)
+
 ## 自测
 
 哪条检查适合做不变量？
