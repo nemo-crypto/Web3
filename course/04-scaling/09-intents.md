@@ -109,6 +109,9 @@ flowchart LR
 
 [动手练习 · 跨链意图成交前怎样核对最低接收量](../../reference/workshop-intent-minimum-receipt.md)
 
+
+[动手练习 · 两份等价报价的到账网络不一致时怎样选](../../reference/workshop-intent-destination-chain.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
