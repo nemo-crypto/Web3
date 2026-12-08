@@ -49,6 +49,9 @@
 
 [动手练习 · 批量测试怎样用两条回执复算网络费](../../reference/workshop-fee-total-from-receipts.md)
 
+
+[动手练习 · 回执单价用 wei 时怎样换算成 ETH](../../reference/workshop-receipt-fee-unit-conversion.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
