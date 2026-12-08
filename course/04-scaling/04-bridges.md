@@ -146,6 +146,9 @@ flowchart LR
 
 [动手练习 · 核对跨链报价的净到账与单独支付的费用](../../reference/workshop-bridge-receive-quote-units.md)
 
+
+[动手练习 · 区分桥接超时与协议可退款状态](../../reference/workshop-bridge-source-refund-vs-destination-late.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
