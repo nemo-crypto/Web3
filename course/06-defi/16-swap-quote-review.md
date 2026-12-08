@@ -56,6 +56,9 @@
 
 [动手练习 · 滑点下限落在两个最小单位中间时如何处理](../../reference/workshop-swap-floor-rounding.md)
 
+
+[动手练习 · 实际收到正好等于兑换下限时怎样验收](../../reference/workshop-swap-unit-boundary-match.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
