@@ -41,6 +41,9 @@
 
 [动手练习 · 订阅取消发生在扣款运行前，下一期应如何处理](../../reference/workshop-subscription-cycle-boundary.md)
 
+
+[动手练习 · 续费任务重复运行怎样验收账单唯一性](../../reference/workshop-invoice-renewal-billing-key.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
