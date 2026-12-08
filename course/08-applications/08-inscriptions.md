@@ -100,6 +100,9 @@ Commit/reveal 体现先承诺、后展示内容的交易组织方式。实际工
 
 <a id="section-7"></a>
 
+
+[动手练习 · 铭文转移之后应该核对哪个输出](../../reference/workshop-inscription-output-trace.md)
+
 ## 7. 自测与参考答案
 
 **问题**：钱包余额仍有 BTC，但铭文不见了，是否一定是界面故障？
