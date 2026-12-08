@@ -53,6 +53,9 @@
 
 [动手练习 · 交易替换以后怎样恢复付款页面](../../reference/workshop-replacement-sequence.md)
 
+
+[动手练习 · 交易重入新区块后怎样重算确认数](../../reference/workshop-reorg-confirmation-count.md)
+
 ## 自测
 
 一笔合约调用状态为失败，但钱包里的原生资产减少，如何解释？
