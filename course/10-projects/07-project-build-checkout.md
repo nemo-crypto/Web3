@@ -75,6 +75,9 @@
 
 [动手练习 · 两笔部分付款确认进度不同怎么展示](../../reference/workshop-checkout-order-confirmation-budget.md)
 
+
+[动手练习 · 钱包关闭后怎样继续核对付款](../../reference/workshop-checkout-confirmation-status-no-browser.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
