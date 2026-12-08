@@ -44,6 +44,9 @@ EIP-4844 定义携带 Blob 的以太坊交易。EVM 可使用标准定义的引�
 
 [动手练习 · 怎样检查一段批次归档是否缺页](../../reference/workshop-blob-archive-coverage.md)
 
+
+[动手练习 · 归档记录为什么同时保留长度和链上承诺](../../reference/workshop-blob-archive-byte-length.md)
+
 ## 自测
 
 已知承诺能够校验内容，意味着承诺自身包含可恢复数据吗？
