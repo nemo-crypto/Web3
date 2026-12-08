@@ -44,6 +44,9 @@
 
 [动手练习 · 多签门槛调整后如何复查待执行提案](../../reference/workshop-multisig-threshold-change.md)
 
+
+[动手练习 · 两个金额相同的多签提案可否合并签名记录](../../reference/workshop-multisig-proposal-isolation.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
