@@ -56,6 +56,9 @@
 
 [动手练习 · 增加签名人和改变门槛应分别核对哪些读数](../../reference/workshop-multisig-add-signer-matrix.md)
 
+
+[动手练习 · 多签提案已通过但尚在等待时如何标注](../../reference/workshop-multisig-execution-delay.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
