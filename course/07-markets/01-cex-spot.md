@@ -139,6 +139,9 @@ flowchart LR
 
 [动手练习 · 部分成交后撤单请求尚未确认时如何汇总](../../reference/workshop-market-executed-vs-open-volume.md)
 
+
+[动手练习 · 三次成交的均价怎样与订单限价对账](../../reference/workshop-market-limit-price-slippage.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
