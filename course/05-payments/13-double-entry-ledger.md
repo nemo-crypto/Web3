@@ -84,6 +84,9 @@
 
 [动手练习 · 一笔出款部分成功后怎样结转剩余预留](../../reference/workshop-ledger-reserve-cancel-partial.md)
 
+
+[动手练习 · 预留金额包含预估费时怎样退回差额](../../reference/workshop-ledger-payout-fee-at-settlement.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
