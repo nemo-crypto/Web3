@@ -97,6 +97,9 @@ Solana 的 PoH 帮助建立可验证的时间顺序；它需要与 PoS 和投票
 
 <a id="section-6"></a>
 
+
+[动手练习 · 同一地址在两条链上为什么会有不同余额](../../reference/workshop-l1-asset-identity.md)
+
 ## 6. 自测与参考答案
 
 **问题**：某链 1 秒出块，能否说 1 秒后交易绝不回滚？
