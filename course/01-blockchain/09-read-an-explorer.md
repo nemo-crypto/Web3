@@ -54,6 +54,9 @@
 
 [动手练习 · 区块浏览器与订单时间不一样时怎样对照](../../reference/workshop-explorer-log-confirmation.md)
 
+
+[动手练习 · 回执成功但预期业务日志缺失时怎样验收](../../reference/workshop-explorer-no-event-result.md)
+
 ## 自测
 
 发现回执成功，但匹配的 Transfer 来自同名代币的另一个合约，应怎么处理？
