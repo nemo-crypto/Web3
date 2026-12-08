@@ -137,6 +137,9 @@ flowchart LR
 
 [动手练习 · 桥接预计和实收都有效时怎样解释差值](../../reference/workshop-bridge-short-receipt.md)
 
+
+[动手练习 · 桥报价过期后怎样解释新的到账差额](../../reference/workshop-bridge-expired-quote-compare.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
