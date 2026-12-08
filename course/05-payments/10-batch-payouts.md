@@ -66,6 +66,9 @@
 
 [动手练习 · 确认中和未发送的出款怎样占用额度](../../reference/workshop-payout-liquidity-hold.md)
 
+
+[动手练习 · 发送超时后怎样判断出款可以重试](../../reference/workshop-payout-dispatch-timeout.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
