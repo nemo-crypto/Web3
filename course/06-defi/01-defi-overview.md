@@ -112,6 +112,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 存入资产后，怎样追踪凭证和可提取本金](../../reference/workshop-defi-receipt-vs-principal.md)
+
 ## 7. 自测与参考答案
 
 **问题**：一个存款池显示 20% APY，是否代表一年后一定多 20%？
