@@ -26,6 +26,9 @@
 
 [动手练习 · 旧凭证到期后怎样核对续期证明](../../reference/workshop-credential-renewal-timeline.md)
 
+
+[动手练习 · 证书展示页怎样处理验签通过但状态未知](../../reference/workshop-rwa-credential-status.md)
+
 ## 自测
 
 能用文件哈希证明单据中的数值真实么？
