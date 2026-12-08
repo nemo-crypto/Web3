@@ -38,6 +38,9 @@
 
 [动手练习 · 追加本金后怎样复算策略收益](../../reference/workshop-yield-external-cashflow.md)
 
+
+[动手练习 · 同一周期收益来自两种代币时怎样汇总](../../reference/workshop-fee-funded-liquidity-yield.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
