@@ -90,6 +90,9 @@
 
 [动手练习 · 用中间科目核对净额结算和手续费](../../reference/workshop-ledger-fee-net-settlement.md)
 
+
+[动手练习 · 用退款分录保留原始收款记录](../../reference/workshop-ledger-stablecoin-return-asset.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
