@@ -185,6 +185,9 @@ flowchart LR
 
 [动手练习 · 两条在途挂单怎样压缩可开仓空间](../../reference/workshop-market-risk-limit-availability.md)
 
+
+[动手练习 · 减仓单未成交时如何核对当前仓位上限](../../reference/workshop-risk-protective-order-reservation.md)
+
 ## 8. 自测与参考答案
 
 **问题**：风控检查通过之后，实际下单仍可能超限吗？
