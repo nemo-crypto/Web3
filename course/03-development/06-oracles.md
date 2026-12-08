@@ -59,6 +59,9 @@
 
 [动手练习 · 两项资产怎样使用同一快照计算估值](../../reference/workshop-oracle-valuation-weight.md)
 
+
+[动手练习 · 价格源返回零时怎样处理组合估值](../../reference/workshop-oracle-zero-price-state.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
