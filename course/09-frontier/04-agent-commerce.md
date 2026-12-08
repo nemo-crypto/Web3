@@ -138,6 +138,9 @@ flowchart LR
 
 [动手练习 · 并发请求时为 Agent 支出预留额度](../../reference/workshop-agent-commerce-daily-meter-reserve.md)
 
+
+[动手练习 · 为过期 Agent 订单释放预算预留](../../reference/workshop-agent-commerce-request-expiry-ledger.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
