@@ -173,6 +173,9 @@ flowchart LR
 
 [动手练习 · 净值从当日高点下跌时怎样计算回撤](../../reference/workshop-risk-drawdown-baseline.md)
 
+
+[动手练习 · 怎样同时报告净敞口和总敞口](../../reference/workshop-risk-net-gross-exposure.md)
+
 ## 8. 自测与参考答案
 
 **问题**：风控检查通过之后，实际下单仍可能超限吗？
