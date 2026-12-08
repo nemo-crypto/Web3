@@ -106,6 +106,9 @@ flowchart LR
 
 [动手练习 · 意图报价过期后还能展示成交吗](../../reference/workshop-intent-quote-expiration.md)
 
+
+[动手练习 · 跨链意图成交前怎样核对最低接收量](../../reference/workshop-intent-minimum-receipt.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
