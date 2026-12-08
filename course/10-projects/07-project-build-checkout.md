@@ -57,6 +57,9 @@
 
 [动手练习 · 收银台项目怎样验收退款回执晚于通知](../../reference/workshop-checkout-refund-test-case.md)
 
+
+[动手练习 · 地址与金额相同但资产不符时怎么处理](../../reference/workshop-checkout-asset-mismatch.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
