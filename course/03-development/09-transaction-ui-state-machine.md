@@ -44,6 +44,9 @@
 
 [动手练习 · 收到替代回执后如何更新前端交易状态](../../reference/workshop-tx-ui-replacement-receipt.md)
 
+
+[动手练习 · 重复点击付款时复用同一业务请求](../../reference/workshop-tx-ui-duplicate-click-request-id.md)
+
 ## 自测
 
 多个窗口同时点击确认，防止重复广播仅靠禁用按钮是否足够？
