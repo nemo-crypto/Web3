@@ -134,6 +134,9 @@ assert basis_pnl(50000, 51000, 45000, 45000, 1, 200) == D(800)
 
 [动手练习 · 资金费报表怎样核对多空方向](../../reference/workshop-funding-cashflow-sign.md)
 
+
+[动手练习 · 计算提前平仓时的对冲收益](../../reference/workshop-basis-hedge-exit-before-expiry.md)
+
 ## 7. 自测与参考答案
 
 **问题**：开仓价差 2%，是否意味着现在已经赚到 2%？
