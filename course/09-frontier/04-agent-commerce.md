@@ -108,6 +108,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 代购价格变化后怎样核对原授权](../../reference/workshop-agent-purchase-receipt.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
