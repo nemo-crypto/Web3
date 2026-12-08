@@ -45,6 +45,9 @@
 
 [动手练习 · 质押奖励再投入后怎样比较两期收益](../../reference/workshop-staking-reward-reinvest.md)
 
+
+[动手练习 · 按奖励金额计算质押服务费](../../reference/workshop-staking-net-reward-fee-base.md)
+
 ## 自测
 
 拿着 LST 是否一定能立即按净值换回原生资产？
