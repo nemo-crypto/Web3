@@ -50,6 +50,9 @@
 
 [动手练习 · 最终确认高度已到时怎样处理缺失的回执](../../reference/workshop-finality-receipt-missing.md)
 
+
+[动手练习 · 批次提交交易已入块时怎样评估确认条件](../../reference/workshop-confirmation-actual-batch.md)
+
 ## 自测
 
 区块高度相同，可以认为记录是同一个区块吗？
