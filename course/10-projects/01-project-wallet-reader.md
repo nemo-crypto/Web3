@@ -45,6 +45,9 @@
 
 [动手练习 · 读取零余额和读取失败怎样分别展示](../../reference/workshop-wallet-reader-zero-balance.md)
 
+
+[动手练习 · 钱包读取器怎样验收链变更后的活动列表](../../reference/workshop-project-wallet-network-change.md)
+
 ## 自测
 
 用户切到新地址但旧请求后返回，怎样防止余额串户？
