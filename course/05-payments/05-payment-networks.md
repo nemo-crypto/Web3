@@ -130,6 +130,9 @@ flowchart LR
 
 [动手练习 · 付款币余额足够时，怎样核对网络费用](../../reference/workshop-payment-network-funding.md)
 
+
+[动手练习 · 把工作日截止时间写进预计到账日](../../reference/workshop-settlement-network-holiday-cutoff.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：一条链允许用 USDC 付 Gas，是否代表转账免费？
