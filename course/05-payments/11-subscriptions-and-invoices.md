@@ -68,6 +68,9 @@
 
 [动手练习 · 订阅改价时怎样标注旧账单和下一期](../../reference/workshop-subscription-plan-version.md)
 
+
+[动手练习 · 订阅退款是否改变下一期账单](../../reference/workshop-subscription-invoice-refund.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
