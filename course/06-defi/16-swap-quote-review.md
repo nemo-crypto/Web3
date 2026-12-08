@@ -53,6 +53,9 @@
 
 [动手练习 · 两个同价报价怎样比较不同网络费](../../reference/workshop-swap-fee-return-unit.md)
 
+
+[动手练习 · 滑点下限落在两个最小单位中间时如何处理](../../reference/workshop-swap-floor-rounding.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
