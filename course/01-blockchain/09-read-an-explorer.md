@@ -51,6 +51,9 @@
 
 [动手练习 · 一笔交易发出多条 Transfer 时如何核对账单](../../reference/workshop-explorer-token-log-choice.md)
 
+
+[动手练习 · 区块浏览器与订单时间不一样时怎样对照](../../reference/workshop-explorer-log-confirmation.md)
+
 ## 自测
 
 发现回执成功，但匹配的 Transfer 来自同名代币的另一个合约，应怎么处理？
