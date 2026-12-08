@@ -57,6 +57,9 @@
 
 [动手练习 · 回执成功但预期业务日志缺失时怎样验收](../../reference/workshop-explorer-no-event-result.md)
 
+
+[动手练习 · 为什么外层交易金额为零仍可能收到代币](../../reference/workshop-explorer-event-vs-outer-value.md)
+
 ## 自测
 
 发现回执成功，但匹配的 Transfer 来自同名代币的另一个合约，应怎么处理？
