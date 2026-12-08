@@ -43,6 +43,9 @@
 
 [动手练习 · 改委托后如何确定本轮提案的投票权](../../reference/workshop-governance-delegation-snapshot-block.md)
 
+
+[动手练习 · 核对转账后的委托票权变化](../../reference/workshop-dao-delegation-split-balance.md)
+
 ## 自测
 
 用户把票权委托给另一地址，代币也自动转走了吗？
