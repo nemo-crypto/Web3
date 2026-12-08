@@ -54,6 +54,9 @@ redeem(ticketId):
 
 [动手练习 · 测试成功转账时如何同时检查余额和日志](../../reference/workshop-solidity-event-assertion.md)
 
+
+[动手练习 · 为什么两种顺序运行转账测试应得到同样结果](../../reference/workshop-solidity-test-state-isolation.md)
+
 ## 自测
 
 哪条检查适合做不变量？
