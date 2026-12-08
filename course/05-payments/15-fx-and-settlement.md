@@ -75,6 +75,9 @@
 
 [动手练习 · 换汇输出保留两位小数时怎样核对分录](../../reference/workshop-fx-decimal-rounding-review.md)
 
+
+[动手练习 · 以目标币显示的费用怎样与原账单核对](../../reference/workshop-fx-same-currency-source-fee.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
