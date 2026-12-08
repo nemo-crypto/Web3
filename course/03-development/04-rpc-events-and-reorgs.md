@@ -59,6 +59,9 @@
 
 [动手练习 · 相同高度但不同节点见到的日志不一致时如何处理](../../reference/workshop-rpc-reconciliation-same-height.md)
 
+
+[动手练习 · 按区块顺序回滚索引中的余额变化](../../reference/workshop-rpc-reorg-negative-delta.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
