@@ -66,6 +66,9 @@ redeem(ticketId):
 
 [动手练习 · 怎样对三条转账记录验收总量守恒](../../reference/workshop-solidity-event-multiple-balances.md)
 
+
+[动手练习 · 失败的复合操作后如何验收两个字段](../../reference/workshop-solidity-read-after-revert.md)
+
 ## 自测
 
 哪条检查适合做不变量？
