@@ -35,6 +35,9 @@
 
 [动手练习 · 收到成功回执前的 Webhook 重试](../../reference/workshop-webhook-timeout.md)
 
+
+[动手练习 · 收件方超时后如何对照两次通知](../../reference/workshop-webhook-attempt-history.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
