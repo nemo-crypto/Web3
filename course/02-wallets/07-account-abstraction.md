@@ -127,6 +127,9 @@ Session Key 是设计模式，具体权限不是靠名字保证。可调用合�
 
 [动手练习 · 批次交易成功时怎样复核单个 UserOperation](../../reference/workshop-aa-userop-result-isolation.md)
 
+
+[动手练习 · 赞助窗口过期时如何恢复账户抽象交易](../../reference/workshop-aa-paymaster-expiry-ui.md)
+
 ## 7. 自测与参考答案
 
 **问题**：Paymaster 代付 Gas 后，交易失败是否就没有任何成本？
