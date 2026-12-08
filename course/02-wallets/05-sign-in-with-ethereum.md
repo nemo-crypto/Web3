@@ -79,6 +79,9 @@ Sign-In with Ethereum 使用约定的消息格式绑定域、地址、链、Nonc
 
 [动手练习 · 怎样验收登录确认页的站点信息](../../reference/workshop-siwe-domain-display.md)
 
+
+[动手练习 · 两个登录标签页怎样区分不同挑战](../../reference/workshop-siwe-concurrent-challenge.md)
+
 ## 自测
 
 同一登录签名被重复提交两次，后端如何处理？
