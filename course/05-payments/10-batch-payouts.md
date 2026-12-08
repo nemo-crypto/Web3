@@ -78,6 +78,9 @@
 
 [动手练习 · 批次总额相同为什么还要逐行对账](../../reference/workshop-payout-row-amount-check.md)
 
+
+[动手练习 · 收款地址修正后如何验证批次计划](../../reference/workshop-payout-address-row-check.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
