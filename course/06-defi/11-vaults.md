@@ -153,6 +153,9 @@ ERC-4626 的初始份额、取整与资产直接转入等行为还可能引出�
 
 [动手练习 · 钱包有 60 份却只能赎回 25 时如何核对](../../reference/workshop-vault-max-redeem-crosscheck.md)
 
+
+[动手练习 · 按目标份额申购时怎样复核所需资产](../../reference/workshop-vault-mint-preview-units.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：金库资产从 1,000 增至 2,000，是否代表赚了 100%？
