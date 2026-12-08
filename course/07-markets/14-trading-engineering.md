@@ -175,6 +175,9 @@ print(log.events)
 
 [动手练习 · 下单价格怎样检查最小变动单位](../../reference/workshop-markets-tick-size-rounding.md)
 
+
+[动手练习 · 本来就在价格刻度上时还要舍入吗](../../reference/workshop-market-limit-tick-boundary.md)
+
 ## 8. 自测与参考答案
 
 **问题**：每分钟计算同一根 1 小时 K 线，为什么可能重复开仓？
