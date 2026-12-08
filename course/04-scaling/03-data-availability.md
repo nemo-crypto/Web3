@@ -107,6 +107,9 @@ Celestia 官方节点仓库描述了 DA 网络与数据抽样节点。可以将�
 
 [动手练习 · 只拿到状态根时还能验证哪些事情](../../reference/workshop-da-evidence-check.md)
 
+
+[动手练习 · 验证团队能否从留存数据重建批次](../../reference/workshop-da-recovery-readiness-check.md)
+
 ## 7. 自测与参考答案
 
 **问题**：一批交易的证明通过，是否能推断任何用户都能立即获取该批交易的全部数据？
