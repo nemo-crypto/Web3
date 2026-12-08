@@ -108,6 +108,9 @@ flowchart LR
 
 [动手练习 · 验证证明时怎样区分密码学校验和业务授权](../../reference/workshop-proof-public-input.md)
 
+
+[动手练习 · 数据集更新后怎样区分旧证明与新证明](../../reference/workshop-zk-public-commitment-versions.md)
+
 ## 7. 自测与参考答案
 
 **问题**：证明程序忘记检查转账金额非负，数学证明还能保护资金吗？
