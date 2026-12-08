@@ -47,6 +47,9 @@
 
 [动手练习 · 两个金额相同的多签提案可否合并签名记录](../../reference/workshop-multisig-proposal-isolation.md)
 
+
+[动手练习 · 会话权限到期时怎样核对排队任务](../../reference/workshop-session-key-expiry-ops.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
