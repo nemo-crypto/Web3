@@ -127,6 +127,9 @@ TVL 高不等于当前价格附近深度大。对于集中流动性池，应该�
 
 [动手练习 · 按比例取走资金后参考比价怎样变](../../reference/workshop-liquidity-reserve-withdrawal.md)
 
+
+[动手练习 · 按比例加仓后怎样核对供应份额](../../reference/workshop-amm-liquidity-share-mint.md)
+
 ## 7. 自测与参考答案
 
 **问题**：把 1,000 USDC 拆成十笔，在同一个池子连续执行，能自动消除价格影响吗？
