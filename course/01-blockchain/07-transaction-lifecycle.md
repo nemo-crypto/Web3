@@ -65,6 +65,9 @@
 
 [动手练习 · 发现同 nonce 交易时怎样判断订单是否完成](../../reference/workshop-tx-replacement-separate-intent.md)
 
+
+[动手练习 · 从失败回执区分代币转账结果和费用](../../reference/workshop-evm-confirmed-revert-cost.md)
+
 ## 自测
 
 一笔合约调用状态为失败，但钱包里的原生资产减少，如何解释？
