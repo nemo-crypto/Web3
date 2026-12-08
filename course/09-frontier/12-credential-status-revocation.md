@@ -51,6 +51,9 @@
 
 [动手练习 · 用两个时间戳区分凭证过期和状态过旧](../../reference/workshop-credential-expiry-verdict-timestamps.md)
 
+
+[动手练习 · 从权威撤销记录更新验证结果](../../reference/workshop-credential-revocation-event-lag.md)
+
 ## 自测
 
 签发者主动撤销凭证以后，旧签名还可能通过密码学校验吗？
