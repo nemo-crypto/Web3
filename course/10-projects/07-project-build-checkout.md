@@ -51,6 +51,9 @@
 
 [动手练习 · 收银台刷新后怎样恢复一笔尚未确认的付款](../../reference/workshop-checkout-confirmation-retry.md)
 
+
+[动手练习 · 付款已确认但金额不足时怎样恢复收银台](../../reference/workshop-checkout-confirmation-amount.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
