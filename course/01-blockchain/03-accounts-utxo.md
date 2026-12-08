@@ -57,6 +57,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 [动手练习 · 怎样区分已确认余额与本地已占用余额](../../reference/workshop-confirmed-balance-pending-spend.md)
 
+
+[动手练习 · 同一笔找零在两个确认策略下何时可花](../../reference/workshop-utxo-confirmed-change-policy.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
