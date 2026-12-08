@@ -49,6 +49,9 @@
 
 [动手练习 · 用户支付的总费用中，有多少进入协议金库](../../reference/workshop-protocol-revenue-per-period.md)
 
+
+[动手练习 · 拆分总费用、参与者收入与协议留存](../../reference/workshop-protocol-revenue-net-allocations.md)
+
 ## 自测
 
 毛手续费环比上涨，金库可支撑时间一定变长吗？
