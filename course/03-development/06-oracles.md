@@ -68,6 +68,9 @@
 
 [动手练习 · 价格时间比服务端快时怎样处理](../../reference/workshop-oracle-future-timestamp-check.md)
 
+
+[动手练习 · 怎样用整数报价算出一项资产的参考价值](../../reference/workshop-oracle-cross-price-precision.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
