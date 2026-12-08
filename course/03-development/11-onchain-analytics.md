@@ -41,6 +41,9 @@
 
 [动手练习 · 两天的活跃地址为什么不能直接相加](../../reference/workshop-analytics-distinct-account.md)
 
+
+[动手练习 · 按自然日计算链上产品的次日留存](../../reference/workshop-analytics-calendar-denominator.md)
+
 ## 自测
 
 两个仪表盘都写成交额，其中一个是另一方的两倍，先核对什么？
