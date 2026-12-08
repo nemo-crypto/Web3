@@ -91,6 +91,9 @@
 
 [动手练习 · 对账时如何应用最小单位容差](../../reference/workshop-invoice-payment-currency-rounding.md)
 
+
+[动手练习 · 同地址同金额的两张账单怎样避免误认](../../reference/workshop-invoice-two-orders-same-amount.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
