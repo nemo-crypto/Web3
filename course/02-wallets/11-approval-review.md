@@ -61,6 +61,9 @@
 
 [动手练习 · 切换路由器后怎样核对两项授权的风险范围](../../reference/workshop-allowance-second-spender.md)
 
+
+[动手练习 · 在付款前检查授权签名的截止时间](../../reference/workshop-approval-expired-permit-review.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
