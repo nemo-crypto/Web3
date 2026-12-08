@@ -69,6 +69,9 @@
 
 [动手练习 · 退款与手续费怎样按原币种分列](../../reference/workshop-ledger-refund-fee-currency.md)
 
+
+[动手练习 · 出款预留为什么应与实扣分开](../../reference/workshop-ledger-separate-reserve.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
