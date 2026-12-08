@@ -47,6 +47,9 @@
 
 [动手练习 · 更换地区后如何核对订阅续费时间](../../reference/workshop-subscription-timezone-review.md)
 
+
+[动手练习 · 暂停后恢复订阅时怎样处理跳过的账期](../../reference/workshop-subscription-pause-resume.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
