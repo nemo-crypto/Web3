@@ -65,6 +65,9 @@
 
 [动手练习 · 两笔赎回跨期怎样核对净收益](../../reference/workshop-yield-withdrawal-fees-timing.md)
 
+
+[动手练习 · 在份额数量不变时分摊金库亏损](../../reference/workshop-vault-share-nav-after-loss.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
