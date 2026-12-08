@@ -59,6 +59,9 @@
 
 [动手练习 · 前一笔交易还在等待时怎样解释后续交易](../../reference/workshop-tx-nonce-ordering.md)
 
+
+[动手练习 · 两笔不同账户的交易能否使用同一个 nonce](../../reference/workshop-evm-index-overlap.md)
+
 ## 自测
 
 一笔合约调用状态为失败，但钱包里的原生资产减少，如何解释？
