@@ -48,6 +48,9 @@
 
 [动手练习 · 成交回报怎样核对库存上限](../../reference/workshop-market-inventory-fill-direction.md)
 
+
+[动手练习 · 按最坏成交情形评估库存约束](../../reference/workshop-inventory-limit-two-sided-quotes.md)
+
 ## 自测
 
 已实现收益为正，系统整体可能亏损吗？
