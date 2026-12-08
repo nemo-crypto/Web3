@@ -124,6 +124,9 @@ flowchart LR
 
 [动手练习 · 交易执行失败后怎样解释余额减少](../../reference/workshop-public-chain-fee-failure.md)
 
+
+[动手练习 · 同账户的一收一付怎样复核期末余额](../../reference/workshop-block-receipt-balance.md)
+
 ## 6. 自测与参考答案
 
 **问题**：同一个钱包地址在两条 EVM 链上相同，是否意味着余额相同？
