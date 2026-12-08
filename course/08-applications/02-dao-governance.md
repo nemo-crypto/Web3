@@ -53,6 +53,9 @@ DAO 将部分协调流程设为公开规则。典型生命周期包含提案、�
 
 [动手练习 · 有弃权票时如何核对参与率和通过比例](../../reference/workshop-governance-abstention-rule.md)
 
+
+[动手练习 · 计算参与门槛时怎样核对整数取整](../../reference/workshop-dao-quorum-rounding.md)
+
 ## 自测
 
 通过投票后，金库为何还看不到转账？
