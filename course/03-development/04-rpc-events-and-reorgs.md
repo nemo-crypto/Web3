@@ -44,6 +44,9 @@
 
 [动手练习 · 进程重启后如何从已提交的区块继续扫描](../../reference/workshop-index-restart-checkpoint.md)
 
+
+[动手练习 · 同一高度返回两个区块哈希时怎样保存游标](../../reference/workshop-rpc-block-hash-correlation.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
