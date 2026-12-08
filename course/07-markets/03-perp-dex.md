@@ -108,6 +108,9 @@ flowchart LR
 
 [动手练习 · 资金费估算和账单为何使用两份不同的仓位](../../reference/workshop-perp-funding-rate-preview.md)
 
+
+[动手练习 · 用减仓成交更新已实现与未实现盈亏](../../reference/workshop-perp-reduce-only-risk-ledger.md)
+
 ## 7. 自测与参考答案
 
 **问题**：交易完全在链上，是否意味着平台停机或验证者异常不会影响退出？
