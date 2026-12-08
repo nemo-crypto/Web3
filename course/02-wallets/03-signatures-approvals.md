@@ -36,6 +36,9 @@ DApp 请求为某合约授予额度，然后用户取消兑换。已经写入链
 
 [动手练习 · 换收款入口后还需要重新授权吗](../../reference/workshop-allowance-contract-matrix.md)
 
+
+[动手练习 · 授权确认页怎样展示额度的变化](../../reference/workshop-approval-permit-display.md)
+
 ## 自测
 
 钱包说本次签名没有 Gas，表示它不会影响资产吗？
