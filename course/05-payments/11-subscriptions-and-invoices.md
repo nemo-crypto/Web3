@@ -71,6 +71,9 @@
 
 [动手练习 · 订阅退款是否改变下一期账单](../../reference/workshop-subscription-invoice-refund.md)
 
+
+[动手练习 · 续费正在付款时怎样展示一张已锁价账单](../../reference/workshop-subscription-renewal-price-lock.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
