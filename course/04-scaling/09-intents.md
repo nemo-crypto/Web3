@@ -121,6 +121,9 @@ flowchart LR
 
 [动手练习 · 允许分批到账时怎样核对最低接收量](../../reference/workshop-intent-quote-partial-delivery.md)
 
+
+[动手练习 · 过期后如何核对先前已经成交的意图](../../reference/workshop-intents-expiry-after-fill.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
