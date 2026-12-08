@@ -62,6 +62,9 @@
 
 [动手练习 · 按日折算升级费用怎样检验计算](../../reference/workshop-invoice-proration-days.md)
 
+
+[动手练习 · 账户余额抵扣后怎样核对实际扣款](../../reference/workshop-subscription-credit-balance.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
