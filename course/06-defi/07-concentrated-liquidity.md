@@ -67,6 +67,9 @@
 
 [动手练习 · 价格两次跨越区间时怎样写仓位记录](../../reference/workshop-lp-entry-exit-range.md)
 
+
+[动手练习 · 根据价格区间判断仓位是否活跃](../../reference/workshop-clmm-range-side-at-boundary.md)
+
 ## 自测
 
 价格离开指定区间时，头寸仍会像原来一样赚取费用吗？
