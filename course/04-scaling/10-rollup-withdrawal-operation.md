@@ -79,6 +79,9 @@
 
 [动手练习 · 提现等待期延长时怎样更新预计领取时间](../../reference/workshop-rollup-batch-status-change.md)
 
+
+[动手练习 · 证明交易尚未达到产品确认数时怎样展示](../../reference/workshop-rollup-prove-confirmation-age.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
