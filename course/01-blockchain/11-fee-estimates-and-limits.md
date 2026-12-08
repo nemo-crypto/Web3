@@ -34,6 +34,9 @@
 
 [动手练习 · 如何从 EIP-1559 参数复算有效单价](../../reference/workshop-fee-base-priority-cap.md)
 
+
+[动手练习 · 提高 gas 上限后实际费用怎么核对](../../reference/workshop-fee-unused-gas.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
