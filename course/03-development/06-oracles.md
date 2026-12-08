@@ -77,6 +77,9 @@
 
 [动手练习 · 主备价格源切换前如何核对时效](../../reference/workshop-oracle-secondary-feed-age.md)
 
+
+[动手练习 · 从两种小数精度换算抵押品估值](../../reference/workshop-oracle-round-consistent-units.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
