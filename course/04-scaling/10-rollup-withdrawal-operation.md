@@ -73,6 +73,9 @@
 
 [动手练习 · 领款页面刷新后怎样找回等待状态](../../reference/workshop-rollup-claim-progress-restart.md)
 
+
+[动手练习 · 证明重试成功后怎样整理时间线](../../reference/workshop-rollup-prove-retry-state.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
