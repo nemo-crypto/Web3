@@ -53,6 +53,9 @@
 
 [动手练习 · 更换签名人后怎样复查已收集签名](../../reference/workshop-multisig-signer-removal.md)
 
+
+[动手练习 · 增加签名人和改变门槛应分别核对哪些读数](../../reference/workshop-multisig-add-signer-matrix.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
