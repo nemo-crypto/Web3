@@ -59,6 +59,9 @@
 
 [动手练习 · 收到过期盘口时行情页如何标记](../../reference/workshop-market-book-stale.md)
 
+
+[动手练习 · 按盘口两档估算成交均价](../../reference/workshop-market-depth-average-cost.md)
+
 ## 自测
 
 重新连接后立刻收到一条更新，能否从旧盘口继续算？
