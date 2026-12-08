@@ -59,6 +59,9 @@
 
 [动手练习 · 账单折扣调整后如何解释待支付金额](../../reference/workshop-renewal-invoice-adjustment.md)
 
+
+[动手练习 · 按日折算升级费用怎样检验计算](../../reference/workshop-invoice-proration-days.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
