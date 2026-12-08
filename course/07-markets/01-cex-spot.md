@@ -157,6 +157,9 @@ flowchart LR
 
 [动手练习 · 以买入资产扣费时如何核对现货成交](../../reference/workshop-spot-fill-fee-base-asset.md)
 
+
+[动手练习 · 按成交量计算分批买入的平均成本](../../reference/workshop-spot-position-weighted-entry.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
