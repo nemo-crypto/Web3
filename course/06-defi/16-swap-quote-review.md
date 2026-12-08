@@ -47,6 +47,9 @@
 
 [动手练习 · 指定到账数量时确认页应该看哪个上限](../../reference/workshop-swap-exact-output-review.md)
 
+
+[动手练习 · 净报价已包含池费时怎样核对确认金额](../../reference/workshop-swap-fee-double-count.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
