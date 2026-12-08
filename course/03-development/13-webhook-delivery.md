@@ -50,6 +50,9 @@
 
 [动手练习 · 按两次失败结果计算下一次通知时间](../../reference/workshop-webhook-retry-backoff-calc.md)
 
+
+[动手练习 · 手动重放已处理通知时怎样验收](../../reference/workshop-webhook-scheduled-replay.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
