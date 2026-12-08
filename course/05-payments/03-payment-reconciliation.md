@@ -100,6 +100,9 @@
 
 [动手练习 · 共用收款地址出现同额账单时怎样对账](../../reference/workshop-reconciliation-address-shared-invoice-tie.md)
 
+
+[动手练习 · 区分扣费后到账与订单已收款](../../reference/workshop-payment-reconcile-fee-deducted-balance.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
