@@ -44,6 +44,9 @@
 
 [动手练习 · 两条桥都显示同一币名时怎样核对可用路线](../../reference/workshop-wrapped-asset-route-selection.md)
 
+
+[动手练习 · 资产总览如何标明包装版本占比](../../reference/workshop-wrapped-exposure-snapshot.md)
+
 ## 自测
 
 收到的桥接资产市场价格接近原生版，平台可以直接按原资产入账吗？
