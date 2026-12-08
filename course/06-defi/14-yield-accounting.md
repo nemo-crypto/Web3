@@ -56,6 +56,9 @@
 
 [动手练习 · 应计奖励和已领金额如何并排展示](../../reference/workshop-yield-report-accrued-and-paid.md)
 
+
+[动手练习 · 退出到账如何区分本金返还和收益](../../reference/workshop-yield-pnl-capital-return.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
