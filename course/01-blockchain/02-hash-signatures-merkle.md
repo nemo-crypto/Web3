@@ -37,6 +37,9 @@
 
 [动手练习 · Merkle 路径为什么要保留左右顺序](../../reference/workshop-merkle-order-review.md)
 
+
+[动手练习 · 八条记录的 Merkle 证明需要多少个兄弟节点](../../reference/workshop-merkle-proof-width.md)
+
 ## 自测
 
 某条路径能重算根，能证明名单完整吗？
