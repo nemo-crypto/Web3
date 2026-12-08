@@ -72,6 +72,9 @@
 
 [动手练习 · 日终报表怎样处理跨过截止时点的出款](../../reference/workshop-payout-cutoff-metrics.md)
 
+
+[动手练习 · 收款人承担费用时怎样逐行验收](../../reference/workshop-payout-fee-deducted-row.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
