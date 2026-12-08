@@ -56,6 +56,9 @@ flowchart LR
 
 [动手练习 · 源链提交成功后如何显示目标链进度](../../reference/workshop-crosschain-message-state.md)
 
+
+[动手练习 · 跨链消息到期后怎样核对待处理余额](../../reference/workshop-message-expired-delivery.md)
+
 ## 自测
 
 中继服务暂时离线，源链确认是否意味着目标状态已经发生？
