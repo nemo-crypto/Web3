@@ -179,6 +179,9 @@ flowchart LR
 
 [动手练习 · 达到日损失阈值的那一刻应怎样验收](../../reference/workshop-markets-risk-limit-threshold.md)
 
+
+[动手练习 · 净值回升后怎样重新计算当日回撤](../../reference/workshop-market-drawdown-recovery.md)
+
 ## 8. 自测与参考答案
 
 **问题**：风控检查通过之后，实际下单仍可能超限吗？
