@@ -119,6 +119,9 @@ Circle CCTP 的官方资料描述以销毁和铸造等机制实现原生资产�
 
 [动手练习 · 退款处理中收银台应该保留哪些付款证据](../../reference/workshop-stablecoin-refund-review.md)
 
+
+[动手练习 · 怎样把小数账单转换成付款参数](../../reference/workshop-stablecoin-quote-asset-units.md)
+
 ## 7. 自测与参考答案
 
 **问题**：商户链上收到稳定币，为什么当天仍可能无法支付当地工资？
