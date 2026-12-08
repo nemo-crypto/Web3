@@ -77,6 +77,9 @@
 
 [动手练习 · 部分退款与下期资格怎样分别展示](../../reference/workshop-subscription-refund-entitlement.md)
 
+
+[动手练习 · 部分收款后如何使用贷项调整余额](../../reference/workshop-invoice-credit-partial-reconciled.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
