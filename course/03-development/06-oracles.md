@@ -71,6 +71,9 @@
 
 [动手练习 · 怎样用整数报价算出一项资产的参考价值](../../reference/workshop-oracle-cross-price-precision.md)
 
+
+[动手练习 · 三个同期读数怎样计算价格中位数](../../reference/workshop-oracle-aggregation-median.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
