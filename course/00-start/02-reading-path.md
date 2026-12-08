@@ -42,6 +42,9 @@
 
 [动手练习 · 用两次学习记录验收钱包入门](../../reference/workshop-reading-plan-evidence.md)
 
+
+[动手练习 · 用一小时练习从交易哈希查到账](../../reference/workshop-learning-path-timebox.md)
+
 ## 自测
 
 没有编程基础，能做第一份交付物吗？
