@@ -42,6 +42,9 @@
 
 [动手练习 · 追加抵押并借款后怎样核算杠杆](../../reference/workshop-loop-leverage-collateral.md)
 
+
+[动手练习 · 核对一次循环借贷后的资产负债表](../../reference/workshop-leverage-loop-one-cycle-exposure.md)
+
 ## 自测
 
 抵押价值不变，健康因子为什么还会下降？
