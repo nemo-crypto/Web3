@@ -137,6 +137,9 @@ Passkey 认证成功也不等于用户理解了交易内容。界面仍应解释
 
 [动手练习 · Passkey 已登记时如何展示会话状态](../../reference/workshop-passkey-session-distinction.md)
 
+
+[动手练习 · 登记了两把 Passkey 时如何核对删除结果](../../reference/workshop-passkey-multiple-device-status.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：使用指纹登录成功，是否意味着指纹成为链上私钥？
