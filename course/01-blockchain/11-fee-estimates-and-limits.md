@@ -46,6 +46,9 @@
 
 [动手练习 · 授权预算为何同时包含转账额和执行费](../../reference/workshop-fee-declared-and-actual-budget.md)
 
+
+[动手练习 · 批量测试怎样用两条回执复算网络费](../../reference/workshop-fee-total-from-receipts.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
