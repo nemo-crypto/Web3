@@ -52,6 +52,9 @@
 
 [动手练习 · 用子调用结果恢复非原子钱包批次](../../reference/workshop-wallet-batch-partial-receipts.md)
 
+
+[动手练习 · 切链后如何刷新钱包批量调用能力](../../reference/workshop-wallet-batch-switch-capability.md)
+
 ## 自测
 
 支持把多个调用发送给钱包，是否能推断所有调用必然一起成功或一起失败？
