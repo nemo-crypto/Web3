@@ -38,6 +38,9 @@
 
 [动手练习 · 索引器停机后的区块补扫](../../reference/workshop-indexer-backfill.md)
 
+
+[动手练习 · 付款事件进入区块后怎样标注确认等级](../../reference/workshop-event-confirmation-states.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
