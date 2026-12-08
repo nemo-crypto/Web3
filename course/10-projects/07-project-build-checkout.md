@@ -81,6 +81,9 @@
 
 [动手练习 · 退款确认通知重发时怎样验收订单状态](../../reference/workshop-checkout-balance-refund-replay.md)
 
+
+[动手练习 · 一个订单经历两次付款尝试时如何跟踪](../../reference/workshop-checkout-duplicate-ledger-ids.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
