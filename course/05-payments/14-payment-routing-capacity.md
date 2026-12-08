@@ -45,6 +45,9 @@
 
 [动手练习 · 出款失败后怎样恢复通道可用额度](../../reference/workshop-payment-routing-reserve-release.md)
 
+
+[动手练习 · 通道恢复后如何核对可用额度](../../reference/workshop-route-capacity-refresh.md)
+
 ## 自测
 
 原路由超时，能否自动切换并再次发送同样金额？
