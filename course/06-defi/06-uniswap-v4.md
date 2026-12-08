@@ -132,6 +132,9 @@ Hook 可表达新策略，但“可编程”也意味着更大的行为差异。
 
 [动手练习 · 动态费率变化后怎样复核成交](../../reference/workshop-v4-hook-fee-receipt.md)
 
+
+[动手练习 · 兑换时怎样核对两种独立的费用上限](../../reference/workshop-v4-swap-fee-caps.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：两个池都交易 ETH/USDC，是否一定有相同的执行结果？
