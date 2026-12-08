@@ -106,6 +106,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 设备在线却没有奖励时怎样核对记录](../../reference/workshop-device-usage-receipt.md)
+
 ## 7. 自测与参考答案
 
 **问题**：网络节点翻倍，服务收入没变化，是否说明参与者收益也会翻倍？
