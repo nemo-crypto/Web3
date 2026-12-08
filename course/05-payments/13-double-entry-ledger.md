@@ -60,6 +60,9 @@
 
 [动手练习 · 分两次退款怎样核对原订单的账面余额](../../reference/workshop-ledger-refund-two-entries.md)
 
+
+[动手练习 · 退款交易失败时怎样保持已确认净额](../../reference/workshop-ledger-failed-refund.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
