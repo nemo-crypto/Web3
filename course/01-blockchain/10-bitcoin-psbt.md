@@ -54,7 +54,7 @@ PSBT 是部分签名 Bitcoin 交易的标准化交换格式。多个角色可以
 [动手练习 · 签名完成后复算 Bitcoin 费率](../../reference/workshop-psbt-final-vsize-review.md)
 
 
-[动手练习 · 签名前核对两个输入的输出索引](../../reference/workshop-psbt-input-outpoint-review.md)
+[动手练习 · 签名前核对输入引用的前序输出](../../reference/workshop-psbt-input-outpoint-review.md)
 
 ## 自测
 
