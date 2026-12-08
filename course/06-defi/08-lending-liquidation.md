@@ -88,6 +88,9 @@ LTV 用来判断可借额度；清算阈值用于风险判断；债务会随利�
 
 [动手练习 · 计算两个抵押品下跌后的健康因子](../../reference/workshop-lending-health-two-asset-shock.md)
 
+
+[动手练习 · 计算借款利息累积后的健康因子](../../reference/workshop-lending-interest-debt-delta-health.md)
+
 ## 自测
 
 抵押品价格未变化，健康因子会下降吗？
