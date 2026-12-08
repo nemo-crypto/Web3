@@ -106,6 +106,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 跟单份额低于最小下单量时怎样记录](../../reference/workshop-copy-order-rounding.md)
+
 ## 7. 自测与参考答案
 
 **问题**：复制五位带单者是否一定分散风险？
