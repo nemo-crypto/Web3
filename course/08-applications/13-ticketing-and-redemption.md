@@ -45,6 +45,9 @@
 
 [动手练习 · 线上和现场核销记录的时区怎样对齐](../../reference/workshop-ticket-redemption-timezones.md)
 
+
+[动手练习 · 断网入口恢复连接后怎样核对重复核销](../../reference/workshop-ticket-counter-offline-recovery.md)
+
 ## 自测
 
 只要提供 ERC-721 的持有人查询，就完成票务系统了吗？
