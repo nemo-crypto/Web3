@@ -59,6 +59,9 @@
 
 [动手练习 · 多签提案已通过但尚在等待时如何标注](../../reference/workshop-multisig-execution-delay.md)
 
+
+[动手练习 · 多签换人后怎样复查待执行提案](../../reference/workshop-multisig-threshold-after-rotation.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
