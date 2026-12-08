@@ -39,6 +39,9 @@
 
 [动手练习 · 质押中途追加时怎样读一次结算报表](../../reference/workshop-staking-epoch-snapshot.md)
 
+
+[动手练习 · 质押服务费变化时怎样核对两个周期](../../reference/workshop-staking-commission-change.md)
+
 ## 自测
 
 拿着 LST 是否一定能立即按净值换回原生资产？
