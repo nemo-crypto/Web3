@@ -38,6 +38,9 @@
 
 [动手练习 · 价格快照超过时限时，仪表盘应如何展示](../../reference/workshop-oracle-snapshot-freshness.md)
 
+
+[动手练习 · 两个价格源的精度不同怎样对照](../../reference/workshop-oracle-decimal-review.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
