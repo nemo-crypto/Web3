@@ -31,6 +31,9 @@
 
 [动手练习 · 补扫同高度的新块如何验证日志归属](../../reference/workshop-event-checkpoint-hash.md)
 
+
+[动手练习 · 同一交易内两条相同金额的日志应怎样记录](../../reference/workshop-event-key-repeated-value.md)
+
 ## 自测
 
 事件被索引成功，为什么仍要按业务需要读取合约当前状态？
