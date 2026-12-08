@@ -130,6 +130,9 @@ flowchart LR
 
 [动手练习 · 部分成交订单取消后怎样核对成交与释放量](../../reference/workshop-market-partial-cancel.md)
 
+
+[动手练习 · 补仓后怎样重算持仓的加权成本](../../reference/workshop-positions-average-price.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
