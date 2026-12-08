@@ -59,6 +59,9 @@
 
 [动手练习 · 实际收到正好等于兑换下限时怎样验收](../../reference/workshop-swap-unit-boundary-match.md)
 
+
+[动手练习 · 比较两条路由的扣费后到账](../../reference/workshop-swap-quote-two-route-net.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
