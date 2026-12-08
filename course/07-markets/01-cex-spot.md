@@ -160,6 +160,9 @@ flowchart LR
 
 [动手练习 · 按成交量计算分批买入的平均成本](../../reference/workshop-spot-position-weighted-entry.md)
 
+
+[动手练习 · 用部分成交与取消事件还原可用余额](../../reference/workshop-spot-partial-fill-cancel-balance.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
