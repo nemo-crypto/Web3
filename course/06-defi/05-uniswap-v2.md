@@ -151,6 +151,9 @@ V2 的累积价格可用于构建时间加权价格，但不是单次读储备�
 
 [动手练习 · 两条兑换路线费用相同时还应比较什么](../../reference/workshop-amm-fee-reverse-comparison.md)
 
+
+[动手练习 · 用整数精度复核教学兑换的有效输入](../../reference/workshop-swap-effective-input.md)
+
 ## 8. 自测与参考答案
 
 **问题**：给交易设置 `tx.gasprice <= 上限`，为什么不能阻止夹子？
