@@ -36,6 +36,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 [动手练习 · 用两笔 UTXO 算清付款、手续费和找零](../../reference/workshop-utxo-change-and-fee.md)
 
+
+[动手练习 · 怎样比较两个 UTXO 选币方案](../../reference/workshop-utxo-input-selection.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
