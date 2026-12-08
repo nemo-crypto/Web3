@@ -47,6 +47,9 @@
 
 [动手练习 · 价格在什么时点应标记为过期](../../reference/workshop-oracle-heartbeat-window.md)
 
+
+[动手练习 · 两个报价都没过期时还能直接合并吗](../../reference/workshop-oracle-snapshot-skew.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
