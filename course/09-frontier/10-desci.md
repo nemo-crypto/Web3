@@ -103,6 +103,9 @@ BIO 官方资料把 BioAgents 描述为参与科研与开发生命周期的 AI �
 
 <a id="section-7"></a>
 
+
+[动手练习 · 科研项目分期拨款如何核对里程碑](../../reference/workshop-research-budget-tranches.md)
+
 ## 7. 自测与参考答案
 
 **问题**：DAO 大多数人投票认定实验成功，能否替代独立复现？
