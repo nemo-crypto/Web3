@@ -58,6 +58,9 @@
 
 [动手练习 · 关闭页面后才到账的订单怎样继续处理](../../reference/workshop-checkout-late-confirmation.md)
 
+
+[动手练习 · 发货接口超时后怎样处理履约记录](../../reference/workshop-checkout-receipt-compensation.md)
+
 ## 自测
 
 浏览器报告「支付成功」，是否就可以把订单状态设为已支付？
