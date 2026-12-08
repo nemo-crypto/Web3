@@ -53,6 +53,9 @@
 
 [动手练习 · 为列表分页保留一致的数据快照](../../reference/workshop-write-snapshot.md)
 
+
+[动手练习 · 最新列表与余额同时显示时怎样避免混淆](../../reference/workshop-index-snapshot-gap.md)
+
 ## 自测
 
 所有链的交易哈希格式类似，能否作为全局主键？
