@@ -93,6 +93,9 @@
 
 [动手练习 · 两笔付款确认顺序变化时怎么更新批次](../../reference/workshop-payout-confirmation-reorder.md)
 
+
+[动手练习 · 批量付款表改动后怎样保留审批一致性](../../reference/workshop-payout-amount-hash-order.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
