@@ -38,6 +38,9 @@ EIP-4844 定义携带 Blob 的以太坊交易。EVM 可使用标准定义的引�
 
 [动手练习 · Blob 原文过了可用期，如何复核商户报表](../../reference/workshop-blob-audit-evidence.md)
 
+
+[动手练习 · 找到归档 Blob 后怎样确认它属于原批次](../../reference/workshop-blob-content-check.md)
+
 ## 自测
 
 已知承诺能够校验内容，意味着承诺自身包含可恢复数据吗？
