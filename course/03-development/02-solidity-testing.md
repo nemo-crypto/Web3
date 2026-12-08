@@ -63,6 +63,9 @@ redeem(ticketId):
 
 [动手练习 · 整数分摊的余数应如何写断言](../../reference/workshop-solidity-rounding-test.md)
 
+
+[动手练习 · 怎样对三条转账记录验收总量守恒](../../reference/workshop-solidity-event-multiple-balances.md)
+
 ## 自测
 
 哪条检查适合做不变量？
