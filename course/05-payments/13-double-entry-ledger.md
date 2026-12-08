@@ -87,6 +87,9 @@
 
 [动手练习 · 预留金额包含预估费时怎样退回差额](../../reference/workshop-ledger-payout-fee-at-settlement.md)
 
+
+[动手练习 · 用中间科目核对净额结算和手续费](../../reference/workshop-ledger-fee-net-settlement.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
