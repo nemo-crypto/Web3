@@ -26,6 +26,9 @@
 
 [动手练习 · 按天汇总链上交易时怎样核对跨日边界](../../reference/workshop-analytics-window-reconciliation.md)
 
+
+[动手练习 · 日报如何处理确认窗口内的交易](../../reference/workshop-analytics-headroom-delay.md)
+
 ## 自测
 
 两个仪表盘都写成交额，其中一个是另一方的两倍，先核对什么？
