@@ -151,6 +151,9 @@ flowchart LR
 
 [动手练习 · 订单剩余被取消后均价怎样更新](../../reference/workshop-spot-order-average-with-cancel.md)
 
+
+[动手练习 · 撤单期间多成交一笔时如何避免超量重挂](../../reference/workshop-market-order-replace-fills.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
