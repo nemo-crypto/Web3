@@ -55,6 +55,9 @@
 
 [动手练习 · 区分 EIP-1559 手续费上限与实际扣费](../../reference/workshop-fee-1559-max-reserve.md)
 
+
+[动手练习 · 基础费超过上限时判断交易是否可打包](../../reference/workshop-fee-1559-base-above-cap.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
