@@ -88,6 +88,9 @@
 
 [动手练习 · 多资产账单如何避免跨币种累计](../../reference/workshop-payment-order-two-asset.md)
 
+
+[动手练习 · 对账时如何应用最小单位容差](../../reference/workshop-invoice-payment-currency-rounding.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
