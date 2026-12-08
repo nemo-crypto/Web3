@@ -50,6 +50,9 @@
 
 [动手练习 · 回测遇到数据发布时间晚于决策时间怎么处理](../../reference/workshop-backtest-evaluation-window.md)
 
+
+[动手练习 · 怎样评估手续费上调对回测的影响](../../reference/workshop-backtest-fee-sensitivity.md)
+
 ## 自测
 
 发现回测收益过高，先检查什么？
