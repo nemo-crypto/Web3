@@ -42,6 +42,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 [动手练习 · 未确认找零怎样计入可用余额](../../reference/workshop-utxo-payment-balance.md)
 
+
+[动手练习 · 找零确认后怎样更新可用余额](../../reference/workshop-utxo-confirmed-return.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
