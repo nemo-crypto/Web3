@@ -48,6 +48,9 @@
 
 [动手练习 · 通道恢复后如何核对可用额度](../../reference/workshop-route-capacity-refresh.md)
 
+
+[动手练习 · 账面余额够用时为什么还不能安排出款](../../reference/workshop-routing-available-vs-book.md)
+
 ## 自测
 
 原路由超时，能否自动切换并再次发送同样金额？
