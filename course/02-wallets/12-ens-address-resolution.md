@@ -38,6 +38,9 @@
 
 [动手练习 · 名称显示和签名地址怎样放在同一确认页](../../reference/workshop-ens-encoded-display.md)
 
+
+[动手练习 · 解析超时和名称没有地址时怎样分别提示](../../reference/workshop-ens-empty-versus-unavailable.md)
+
 ## 自测
 
 一笔历史订单使用了 ENS 别名。现在解析到了新地址，账务要改成新地址吗？
