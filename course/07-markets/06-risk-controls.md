@@ -170,6 +170,9 @@ flowchart LR
 
 [动手练习 · 两条订单同时到达时，怎样保证没有超过仓位上限](../../reference/workshop-risk-limit-reservation.md)
 
+
+[动手练习 · 净值从当日高点下跌时怎样计算回撤](../../reference/workshop-risk-drawdown-baseline.md)
+
 ## 8. 自测与参考答案
 
 **问题**：风控检查通过之后，实际下单仍可能超限吗？
