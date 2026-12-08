@@ -70,6 +70,9 @@
 
 [动手练习 · 超额付款如何分成订单入账和待处理余额](../../reference/workshop-invoice-partial-allocation.md)
 
+
+[动手练习 · 市场价波动时怎样核对按代币计价的账单](../../reference/workshop-reconciliation-price-independent.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
