@@ -45,6 +45,9 @@
 
 [动手练习 · 同一份凭证为何在两个应用中得到不同结果](../../reference/workshop-credential-audience-check.md)
 
+
+[动手练习 · 发行方换签名密钥后怎样检查旧凭证](../../reference/workshop-credential-issuer-rotation.md)
+
 ## 自测
 
 签发者主动撤销凭证以后，旧签名还可能通过密码学校验吗？
