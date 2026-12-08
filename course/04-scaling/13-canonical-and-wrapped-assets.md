@@ -50,6 +50,9 @@
 
 [动手练习 · 赎回包装代币怎样列出数量差额](../../reference/workshop-wrapped-redeem-delta.md)
 
+
+[动手练习 · 统计原生与包装版时如何避免重复计算](../../reference/workshop-wrapped-asset-circulation-dedupe.md)
+
 ## 自测
 
 收到的桥接资产市场价格接近原生版，平台可以直接按原资产入账吗？
