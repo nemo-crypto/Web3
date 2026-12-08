@@ -48,6 +48,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 [动手练习 · 怎样将钱包显示的 BTC 统一为 sat 对账](../../reference/workshop-utxo-amount-units.md)
 
+
+[动手练习 · 在途付款占用输入后怎么算可花余额](../../reference/workshop-utxo-pending-input-lock.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
