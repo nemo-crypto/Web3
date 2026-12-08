@@ -81,6 +81,9 @@
 
 [动手练习 · 人工审核后怎样重分类一笔到账](../../reference/workshop-ledger-manual-adjustment-amount.md)
 
+
+[动手练习 · 一笔出款部分成功后怎样结转剩余预留](../../reference/workshop-ledger-reserve-cancel-partial.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
