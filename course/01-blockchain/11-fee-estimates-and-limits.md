@@ -43,6 +43,9 @@
 
 [动手练习 · 费用上限低于当前 base fee 时如何解释等待](../../reference/workshop-fee-1559-limit-inclusion.md)
 
+
+[动手练习 · 授权预算为何同时包含转账额和执行费](../../reference/workshop-fee-declared-and-actual-budget.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
