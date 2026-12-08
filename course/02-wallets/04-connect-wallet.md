@@ -166,6 +166,9 @@ stateDiagram-v2
 
 [动手练习 · 签名前复核切换网络后的付款参数](../../reference/workshop-wallet-site-switch-recheck.md)
 
+
+[动手练习 · 用网络维度管理同名收款记录](../../reference/workshop-wallet-address-book-chain-scopes.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户切换账户后，界面仍显示旧账户余额，可以只改地址文案吗？
