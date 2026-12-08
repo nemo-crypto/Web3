@@ -56,6 +56,9 @@
 
 [动手练习 · 报价单位是每百份时怎样换算](../../reference/workshop-quote-oracle-lot-size.md)
 
+
+[动手练习 · 两项资产怎样使用同一快照计算估值](../../reference/workshop-oracle-valuation-weight.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
