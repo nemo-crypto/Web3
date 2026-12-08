@@ -58,6 +58,9 @@
 
 [动手练习 · 证明提交失败会不会启动等待期](../../reference/workshop-rollup-proof-window.md)
 
+
+[动手练习 · 提现已领取但历史界面仍显示可领取怎么办](../../reference/workshop-rollup-proven-claim-repeat.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
