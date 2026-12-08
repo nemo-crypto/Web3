@@ -96,6 +96,9 @@
 
 [动手练习 · 为暂时无法识别归属的收款记分录](../../reference/workshop-ledger-deposit-unidentified-clearing.md)
 
+
+[动手练习 · 结算前退款如何影响渠道应收](../../reference/workshop-ledger-refundable-payment-clearing.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
