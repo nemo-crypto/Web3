@@ -50,6 +50,9 @@
 
 [动手练习 · 短暂停机后怎样解释最后确认高度](../../reference/workshop-rpc-confirmed-block-fallback.md)
 
+
+[动手练习 · 重复扫描同一规范块怎样验收索引](../../reference/workshop-index-canonical-duplicate.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
