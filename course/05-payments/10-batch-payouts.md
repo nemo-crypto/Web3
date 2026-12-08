@@ -75,6 +75,9 @@
 
 [动手练习 · 收款人承担费用时怎样逐行验收](../../reference/workshop-payout-fee-deducted-row.md)
 
+
+[动手练习 · 批次总额相同为什么还要逐行对账](../../reference/workshop-payout-row-amount-check.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
