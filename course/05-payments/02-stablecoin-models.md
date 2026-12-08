@@ -35,6 +35,9 @@
 
 [动手练习 · 订单承诺的交易和赎回时间怎样分开](../../reference/workshop-redemption-calendar.md)
 
+
+[动手练习 · 赎回 250 单位时怎样核算银行净到账](../../reference/workshop-stablecoin-redemption-fee.md)
+
 ## 自测
 
 交易所价格为 0.98，所有用户都能立即以 1 赎回吗？
