@@ -56,6 +56,9 @@
 
 [动手练习 · 收到 202 响应后怎样区分送达和业务处理](../../reference/workshop-webhook-response-202.md)
 
+
+[动手练习 · 通知已超过重试次数时如何复核业务影响](../../reference/workshop-webhook-retry-terminal-result.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
