@@ -104,6 +104,9 @@ EigenLayer 资料描述 Restaker、Operator 与 AVS 等角色。AVS 在不同阶
 
 <a id="section-7"></a>
 
+
+[动手练习 · 再质押收益估算怎样记入等待期和风险敞口](../../reference/workshop-restaking-exposure-review.md)
+
 ## 7. 自测与参考答案
 
 **问题**：持有 LRT 比直接质押多一层收益，为什么可能还少赚？
