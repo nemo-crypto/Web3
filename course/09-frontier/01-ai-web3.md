@@ -102,6 +102,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 智能体付款建议如何进入人工确认](../../reference/workshop-ai-action-approval.md)
+
 ## 7. 自测与参考答案
 
 **问题**：AI 生成的内容铸造成 NFT，是否自动拥有版权？
