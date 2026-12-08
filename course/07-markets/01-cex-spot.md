@@ -145,6 +145,9 @@ flowchart LR
 
 [动手练习 · 交易费用和返还怎样核对最终成本](../../reference/workshop-market-fee-rebate-ledger.md)
 
+
+[动手练习 · 交易历史如何按成交时间核对两次部分成交](../../reference/workshop-market-fills-time-series.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
