@@ -118,6 +118,9 @@ Session Key 是设计模式，具体权限不是靠名字保证。可调用合�
 
 [动手练习 · 收到操作哈希后怎样跟踪账户抽象交易](../../reference/workshop-userop-receipt-evidence.md)
 
+
+[动手练习 · 怎样核对代付操作最终使用了哪种费用来源](../../reference/workshop-account-abstraction-fee-source.md)
+
 ## 7. 自测与参考答案
 
 **问题**：Paymaster 代付 Gas 后，交易失败是否就没有任何成本？
