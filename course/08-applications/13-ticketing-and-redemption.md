@@ -51,6 +51,9 @@
 
 [动手练习 · 处理双扫描设备的离线核销冲突](../../reference/workshop-ticket-scanner-offline-conflict.md)
 
+
+[动手练习 · 在门票转让确认后更新核销资格](../../reference/workshop-ticket-resale-access-transfer.md)
+
 ## 自测
 
 只要提供 ERC-721 的持有人查询，就完成票务系统了吗？
