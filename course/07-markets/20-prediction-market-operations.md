@@ -43,6 +43,9 @@
 
 [动手练习 · 结果已经公布，为什么仓位还不能兑付](../../reference/workshop-market-resolution-timeline.md)
 
+
+[动手练习 · 按明确的作废规则计算预测市场结算](../../reference/workshop-prediction-settlement-void-fixture.md)
+
 ## 自测
 
 市场停止交易后是否可以立即赎回？
