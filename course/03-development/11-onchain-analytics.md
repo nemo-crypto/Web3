@@ -38,6 +38,9 @@
 
 [动手练习 · 多链日报只完成一条链时如何发布](../../reference/workshop-analytics-chain-coverage.md)
 
+
+[动手练习 · 两天的活跃地址为什么不能直接相加](../../reference/workshop-analytics-distinct-account.md)
+
 ## 自测
 
 两个仪表盘都写成交额，其中一个是另一方的两倍，先核对什么？
