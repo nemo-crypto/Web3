@@ -39,6 +39,9 @@
 
 [动手练习 · 权益更新时怎样处理临近到期的兑换](../../reference/workshop-membership-redemption-boundary.md)
 
+
+[动手练习 · 会员奖励达到上限时怎样解释最终积分](../../reference/workshop-reward-campaign-cap.md)
+
 ## 自测
 
 会员 NFT 可自由转让，发行方还想限制每人可兑换一次，怎样处理？
