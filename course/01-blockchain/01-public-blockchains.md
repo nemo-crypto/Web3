@@ -127,6 +127,9 @@ flowchart LR
 
 [动手练习 · 同账户的一收一付怎样复核期末余额](../../reference/workshop-block-receipt-balance.md)
 
+
+[动手练习 · 怎样在转账记录里区分支付和费用的估值](../../reference/workshop-block-fee-native-quote.md)
+
 ## 6. 自测与参考答案
 
 **问题**：同一个钱包地址在两条 EVM 链上相同，是否意味着余额相同？
