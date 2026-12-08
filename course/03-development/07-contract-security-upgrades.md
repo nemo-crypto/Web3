@@ -36,6 +36,9 @@
 
 [动手练习 · 代理合约升级后怎样验收既有账户与权限](../../reference/workshop-upgrade-role-acceptance.md)
 
+
+[动手练习 · 升级验收发现读数不一致时怎样使用回退预案](../../reference/workshop-upgrade-rollback-checklist.md)
+
 ## 自测
 
 预期合约用了多签，能直接把系统评为低风险吗？
