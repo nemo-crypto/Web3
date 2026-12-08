@@ -40,6 +40,9 @@
 
 [动手练习 · gas 用量一样时为何两笔扣费不同](../../reference/workshop-fee-receipt-different-prices.md)
 
+
+[动手练习 · 费用上限低于当前 base fee 时如何解释等待](../../reference/workshop-fee-1559-limit-inclusion.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
