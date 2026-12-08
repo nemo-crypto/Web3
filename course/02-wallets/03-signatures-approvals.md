@@ -45,6 +45,9 @@ DApp 请求为某合约授予额度，然后用户取消兑换。已经写入链
 
 [动手练习 · 授权确认后切换待购买的资产需要复查什么](../../reference/workshop-wallet-permit-dependent-asset.md)
 
+
+[动手练习 · 用代币精度读懂授权额度](../../reference/workshop-signature-display-token-decimals.md)
+
 ## 自测
 
 钱包说本次签名没有 Gas，表示它不会影响资产吗？
