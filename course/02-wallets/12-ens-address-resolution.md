@@ -29,6 +29,9 @@
 
 [动手练习 · 名称记录更新前后怎样复核一笔老订单](../../reference/workshop-ens-record-scope.md)
 
+
+[动手练习 · 名称存在但没设置目标地址时如何提示](../../reference/workshop-ens-empty-resolution.md)
+
 ## 自测
 
 一笔历史订单使用了 ENS 别名。现在解析到了新地址，账务要改成新地址吗？
