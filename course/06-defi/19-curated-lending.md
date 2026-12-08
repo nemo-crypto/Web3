@@ -32,6 +32,9 @@
 
 [动手练习 · 有足额金库份额时为什么不能立即全部退出](../../reference/workshop-curated-withdrawal-quota.md)
 
+
+[动手练习 · 三个借贷市场的仓位占比怎样复核](../../reference/workshop-curated-allocation-snapshot.md)
+
 ## 自测
 
 金库净值不变时，赎回上限也一定不变吗？
