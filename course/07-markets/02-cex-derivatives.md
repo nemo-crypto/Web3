@@ -461,6 +461,9 @@ A 的标记价完全相同，B 的亏损改变了账户的清算判断。实时�
 
 [动手练习 · 保证金缓冲额怎样从账户快照核算](../../reference/workshop-margin-buffer-check.md)
 
+
+[动手练习 · 合约乘数怎样影响仓位名义金额](../../reference/workshop-markets-position-unit-reconciliation.md)
+
 ## 十一、自测与参考答案
 
 1. 三仓共享 100 U，开仓各用 20 U。A 浮亏 50 U、B 浮盈 10 U、C 不变。钱包余额和账户权益各是多少？还能否继续持仓？
