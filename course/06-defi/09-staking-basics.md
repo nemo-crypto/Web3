@@ -48,6 +48,9 @@
 
 [动手练习 · 按奖励金额计算质押服务费](../../reference/workshop-staking-net-reward-fee-base.md)
 
+
+[动手练习 · 按生效时点解释质押奖励缺口](../../reference/workshop-staking-activation-schedule-yield.md)
+
 ## 自测
 
 拿着 LST 是否一定能立即按净值换回原生资产？
