@@ -102,6 +102,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 包装 BTC 赎回为什么分两阶段](../../reference/workshop-btcfi-redemption-timing.md)
+
 ## 7. 自测与参考答案
 
 **问题**：抵押包装 BTC 借出稳定币后，为什么 BTC 价格上涨也未必保证盈利？
