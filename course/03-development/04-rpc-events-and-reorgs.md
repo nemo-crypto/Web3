@@ -62,6 +62,9 @@
 
 [动手练习 · 按区块顺序回滚索引中的余额变化](../../reference/workshop-rpc-reorg-negative-delta.md)
 
+
+[动手练习 · RPC 切换时从已保存区块继续](../../reference/workshop-rpc-provider-lag-safe-switch.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
