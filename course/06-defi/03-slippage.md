@@ -137,6 +137,9 @@ DEX 报价应有时间或区块标记，交易还应设置合理有效期。发�
 
 [动手练习 · 交易超过最低到账后怎样复算偏差](../../reference/workshop-swap-min-receipt-review.md)
 
+
+[动手练习 · 为固定输出计算最大输入](../../reference/workshop-slippage-exact-output-round-up.md)
+
 ## 6. 自测与参考答案
 
 **问题**：报价时已经包含 2% 价格影响，再设置 1% 容忍度，是否表示总偏差最多 1%？
