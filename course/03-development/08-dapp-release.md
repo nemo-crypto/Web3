@@ -36,6 +36,9 @@
 
 [动手练习 · 切换只读 RPC 后，怎样确认结果可比较](../../reference/workshop-release-rpc-fallback.md)
 
+
+[动手练习 · 发布后如何核对前端与后端的版本配对](../../reference/workshop-dapp-release-health.md)
+
 ## 自测
 
 RPC 超时后用户看不到交易哈希，能直接提示再下单吗？
