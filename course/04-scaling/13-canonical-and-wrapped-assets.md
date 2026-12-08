@@ -56,6 +56,9 @@
 
 [动手练习 · 两种包装资产的赎回入口怎样区分](../../reference/workshop-wrapped-different-redemption.md)
 
+
+[动手练习 · 计算封装资产在已确认状态下的覆盖率](../../reference/workshop-wrapped-asset-restored-coverage.md)
+
 ## 自测
 
 收到的桥接资产市场价格接近原生版，平台可以直接按原资产入账吗？
