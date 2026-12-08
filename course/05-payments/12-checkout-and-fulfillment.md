@@ -61,6 +61,9 @@
 
 [动手练习 · 发货接口超时后怎样处理履约记录](../../reference/workshop-checkout-receipt-compensation.md)
 
+
+[动手练习 · 到账已确认时怎样核实发货待办是否创建](../../reference/workshop-checkout-replay-outbox-state.md)
+
 ## 自测
 
 浏览器报告「支付成功」，是否就可以把订单状态设为已支付？
