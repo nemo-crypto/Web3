@@ -47,6 +47,9 @@
 
 [动手练习 · 源链扣款成功但目标调用失败时怎样回应](../../reference/workshop-rollup-failed-destination.md)
 
+
+[动手练习 · 同名主网和测试网的到账工单怎样处理](../../reference/workshop-bridge-explicit-network-id.md)
+
 ## 自测
 
 用户能提供有效源哈希，是否足以发放人工补偿？
