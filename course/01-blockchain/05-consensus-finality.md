@@ -56,6 +56,9 @@
 
 [动手练习 · 跨越最终确认边界时如何划分索引进度](../../reference/workshop-finality-readmodel-checkpoint.md)
 
+
+[动手练习 · 重组后重新计算交易确认次数](../../reference/workshop-consensus-branch-confirmation-reset.md)
+
 ## 自测
 
 区块高度相同，可以认为记录是同一个区块吗？
