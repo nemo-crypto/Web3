@@ -54,6 +54,9 @@
 
 [动手练习 · 换汇报价锁定期间失败后怎样对账](../../reference/workshop-fx-lock-retry.md)
 
+
+[动手练习 · 发票折算后的付款资产数量何时重算](../../reference/workshop-invoice-fx-expiry.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
