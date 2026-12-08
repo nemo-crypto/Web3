@@ -127,6 +127,9 @@ flowchart LR
 
 [动手练习 · 交易手续费使用另一个币种时如何记账](../../reference/workshop-spot-fee-asset-ledger.md)
 
+
+[动手练习 · 部分成交订单取消后怎样核对成交与释放量](../../reference/workshop-market-partial-cancel.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
