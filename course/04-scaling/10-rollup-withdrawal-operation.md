@@ -55,6 +55,9 @@
 
 [动手练习 · 提现到账预览怎样列清源链和领取费用](../../reference/workshop-rollup-claim-fee.md)
 
+
+[动手练习 · 证明提交失败会不会启动等待期](../../reference/workshop-rollup-proof-window.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
