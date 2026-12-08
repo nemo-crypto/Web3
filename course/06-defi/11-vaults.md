@@ -147,6 +147,9 @@ ERC-4626 的初始份额、取整与资产直接转入等行为还可能引出�
 
 [动手练习 · 零碎赎回费用怎样按最小单位核对](../../reference/workshop-vault-redeem-fee-rounding.md)
 
+
+[动手练习 · 转出部分金库份额后怎样重算估值](../../reference/workshop-vault-share-transfer-impact.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：金库资产从 1,000 增至 2,000，是否代表赚了 100%？
