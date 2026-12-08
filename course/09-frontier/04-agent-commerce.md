@@ -126,6 +126,9 @@ flowchart LR
 
 [动手练习 · 怎样核对智能体付款回执与已授权金额](../../reference/workshop-agent-final-receipt-match.md)
 
+
+[动手练习 · 数量变化但总价没超限时怎样检查原授权](../../reference/workshop-agent-authorization-scope-quantity.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
