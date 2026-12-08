@@ -99,6 +99,9 @@
 
 [动手练习 · 计算批量付款的最低可执行钱包余额](../../reference/workshop-payout-execution-wallet-reserve.md)
 
+
+[动手练习 · 同一钱包收到多笔批量付款时如何去重](../../reference/workshop-batch-payout-csv-duplicate-recipient-ids.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
