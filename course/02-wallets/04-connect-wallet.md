@@ -145,6 +145,9 @@ stateDiagram-v2
 
 [动手练习 · 切换账户后旧余额请求才返回怎么办](../../reference/workshop-wallet-account-response-order.md)
 
+
+[动手练习 · 上次连接结果晚于新请求时如何恢复](../../reference/workshop-wallet-switch-stale-result.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户切换账户后，界面仍显示旧账户余额，可以只改地址文案吗？
