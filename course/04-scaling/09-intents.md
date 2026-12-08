@@ -118,6 +118,9 @@ flowchart LR
 
 [动手练习 · 开放报价怎样比较两条路由的总成本](../../reference/workshop-intent-route-fee-budget.md)
 
+
+[动手练习 · 允许分批到账时怎样核对最低接收量](../../reference/workshop-intent-quote-partial-delivery.md)
+
 ## 7. 自测与参考答案
 
 **问题**：使用意图交易是否意味着不再需要关注跨链桥？
