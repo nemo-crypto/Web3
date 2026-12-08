@@ -53,6 +53,9 @@
 
 [动手练习 · 月度收益怎样写成简单年化与复利年化](../../reference/workshop-yield-annualization-basis.md)
 
+
+[动手练习 · 应计奖励和已领金额如何并排展示](../../reference/workshop-yield-report-accrued-and-paid.md)
+
 ## 自测
 
 界面展示 12% APY，能直接得到下一年 120 单位吗？
