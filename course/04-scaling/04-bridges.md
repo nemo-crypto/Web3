@@ -140,6 +140,9 @@ flowchart LR
 
 [动手练习 · 桥报价过期后怎样解释新的到账差额](../../reference/workshop-bridge-expired-quote-compare.md)
 
+
+[动手练习 · 认领回执的付费人与实际收款人怎样区分](../../reference/workshop-bridge-claim-credit-owner.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
