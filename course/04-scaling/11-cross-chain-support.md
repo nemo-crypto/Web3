@@ -35,6 +35,9 @@
 
 [动手练习 · 跨链到账投诉怎么查](../../reference/workshop-bridge-status.md)
 
+
+[动手练习 · 桥接客服如何复查一次状态回退](../../reference/workshop-bridge-status-rescan.md)
+
 ## 自测
 
 用户能提供有效源哈希，是否足以发放人工补偿？
