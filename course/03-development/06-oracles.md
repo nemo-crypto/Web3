@@ -62,6 +62,9 @@
 
 [动手练习 · 价格源返回零时怎样处理组合估值](../../reference/workshop-oracle-zero-price-state.md)
 
+
+[动手练习 · 服务端时间用毫秒、价格时间用秒时如何核对时效](../../reference/workshop-oracle-price-age-units.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
