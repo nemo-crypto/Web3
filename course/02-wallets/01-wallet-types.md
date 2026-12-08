@@ -122,6 +122,9 @@ EVM 链常可复用地址与交易工具，但必须隔离链 ID、nonce、余�
 
 [动手练习 · 团队换钱包之前怎样盘点控制权](../../reference/workshop-wallet-authority-model.md)
 
+
+[动手练习 · 只读钱包可以查看什么和执行什么](../../reference/workshop-wallet-readonly-fallback.md)
+
 ## 8. 自测与参考答案
 
 **问题**：钱包界面有“退出登录”，为什么链上授权还可能存在？
