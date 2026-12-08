@@ -85,6 +85,9 @@
 
 [动手练习 · 同面额的两个代币事件能否同时分配](../../reference/workshop-invoice-currency-and-unit-check.md)
 
+
+[动手练习 · 多资产账单如何避免跨币种累计](../../reference/workshop-payment-order-two-asset.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
