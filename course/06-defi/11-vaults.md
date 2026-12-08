@@ -171,6 +171,9 @@ ERC-4626 的初始份额、取整与资产直接转入等行为还可能引出�
 
 [动手练习 · 按存款前净值计算金库新增份额](../../reference/workshop-vault-share-mint-after-gain.md)
 
+
+[动手练习 · 检查金库存款取整是否达到最小份额](../../reference/workshop-vault-share-deposit-minimum-rounding.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：金库资产从 1,000 增至 2,000，是否代表赚了 100%？
