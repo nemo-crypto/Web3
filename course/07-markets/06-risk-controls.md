@@ -188,6 +188,9 @@ flowchart LR
 
 [动手练习 · 减仓单未成交时如何核对当前仓位上限](../../reference/workshop-risk-protective-order-reservation.md)
 
+
+[动手练习 · 持仓数量未变时为什么也要重算风险敞口](../../reference/workshop-risk-exposure-two-price-snapshots.md)
+
 ## 8. 自测与参考答案
 
 **问题**：风控检查通过之后，实际下单仍可能超限吗？
