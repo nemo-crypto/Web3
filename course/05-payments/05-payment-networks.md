@@ -127,6 +127,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 付款币余额足够时，怎样核对网络费用](../../reference/workshop-payment-network-funding.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：一条链允许用 USDC 付 Gas，是否代表转账免费？
