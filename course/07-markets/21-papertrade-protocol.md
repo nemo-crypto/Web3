@@ -97,6 +97,9 @@ Papertrade 的交易逻辑运行在 HyperEVM，合约读取 Hyperliquid HyperCor
 
 用教学数据复盘一笔亏损平仓、一笔清算和一笔盈利排队。为每笔记录仓位 ID、已实现 USDC 损益、合格亏损基数、PAPER 铸造量、已质押 PAPER、应计 USDC、实际领取额和待兑付利润。用同一事件重复投递两次，验证余额和发行记录只入账一次。
 
+
+[动手练习 · 如何根据结算明细区分两种余额变化](../../reference/workshop-papertrade-payout-trace.md)
+
 ## 自测
 
 质押比例为 1%，前后两轮各分配 600 USDC，第二轮前总质押量翻倍且个人质押量不变。两轮累计能领取多少？
