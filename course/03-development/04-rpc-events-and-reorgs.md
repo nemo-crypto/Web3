@@ -47,6 +47,9 @@
 
 [动手练习 · 同一高度返回两个区块哈希时怎样保存游标](../../reference/workshop-rpc-block-hash-correlation.md)
 
+
+[动手练习 · 短暂停机后怎样解释最后确认高度](../../reference/workshop-rpc-confirmed-block-fallback.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
