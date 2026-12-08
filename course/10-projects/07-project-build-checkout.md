@@ -72,6 +72,9 @@
 
 [动手练习 · 收银台关闭付款窗口后怎样保留已到款](../../reference/workshop-checkout-partial-payment-deadline.md)
 
+
+[动手练习 · 两笔部分付款确认进度不同怎么展示](../../reference/workshop-checkout-order-confirmation-budget.md)
+
 ## 自测
 
 模拟服务重启，前端本地缓存还是「已支付」时，可以直接展示可发货吗？
