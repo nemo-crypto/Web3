@@ -104,6 +104,9 @@ flowchart LR
 
 <a id="section-7"></a>
 
+
+[动手练习 · 游戏发奖时怎样区分达标与领取完成](../../reference/workshop-game-reward-state.md)
+
 ## 7. 自测与参考答案
 
 **问题**：项目发了很多代币，玩家账户资产数增加，是否就是创造了等量经济价值？
