@@ -62,6 +62,9 @@
 
 [动手练习 · 补扫区间重叠时怎样验证日志去重](../../reference/workshop-index-duplicate-log-window.md)
 
+
+[动手练习 · 多链账本如何区分同一个交易哈希](../../reference/workshop-indexed-composite-transaction-identity.md)
+
 ## 自测
 
 所有链的交易哈希格式类似，能否作为全局主键？
