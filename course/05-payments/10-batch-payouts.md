@@ -90,6 +90,9 @@
 
 [动手练习 · 两笔相同付款编号出现在导入表里怎么办](../../reference/workshop-payout-merge-row-report.md)
 
+
+[动手练习 · 两笔付款确认顺序变化时怎么更新批次](../../reference/workshop-payout-confirmation-reorder.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
