@@ -108,6 +108,9 @@ Bonding Curve（绑定曲线）通常根据供给或储备决定价格。迁移�
 
 <a id="section-7"></a>
 
+
+[动手练习 · 代币发行阶段切换时如何核对数据](../../reference/workshop-launch-reserve-reconciliation.md)
+
 ## 7. 自测与参考答案
 
 **问题**：代币市值 100 万，是否意味着所有持有人合计能卖出 100 万？
