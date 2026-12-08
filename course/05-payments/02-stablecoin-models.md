@@ -41,6 +41,9 @@
 
 [动手练习 · 分开记录稳定币面值和二级市场折价](../../reference/workshop-stablecoin-secondary-discount-reconcile.md)
 
+
+[动手练习 · 区分总储备覆盖与短期可用储备](../../reference/workshop-stablecoin-reserve-bucket-maturity.md)
+
 ## 自测
 
 交易所价格为 0.98，所有用户都能立即以 1 赎回吗？
