@@ -148,6 +148,9 @@ stateDiagram-v2
 
 [动手练习 · 上次连接结果晚于新请求时如何恢复](../../reference/workshop-wallet-switch-stale-result.md)
 
+
+[动手练习 · 连接成功后签名拒绝怎样显示](../../reference/workshop-wallet-request-rejection-states.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户切换账户后，界面仍显示旧账户余额，可以只改地址文案吗？
