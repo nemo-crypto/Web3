@@ -129,6 +129,9 @@ flowchart TD
 
 <a id="section-7"></a>
 
+
+[动手练习 · 新开市场时怎样核对市场配置](../../reference/workshop-market-config-version.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：HIP-3 市场的部署者质押是否保证用户不亏损？
