@@ -112,6 +112,9 @@ Polymarket 可作为研究条件份额和交易接口的具体案例；Kalshi �
 
 <a id="section-7"></a>
 
+
+[动手练习 · 结果份额的成本和兑付怎样分开记录](../../reference/workshop-prediction-share-settlement.md)
+
 ## 7. 自测与参考答案
 
 **问题**：YES 和 NO 的页面价格相加大于 1，是否一定存在无风险套利？
