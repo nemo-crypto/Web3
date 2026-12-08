@@ -31,6 +31,9 @@
 
 [动手练习 · 用回执区分费用上限和实际扣费](../../reference/workshop-fee-cap-vs-receipt.md)
 
+
+[动手练习 · 如何从 EIP-1559 参数复算有效单价](../../reference/workshop-fee-base-priority-cap.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
