@@ -46,6 +46,9 @@
 
 [动手练习 · 两个网络报告不同批次能力时如何切换入口](../../reference/workshop-wallet-batch-capability.md)
 
+
+[动手练习 · 钱包连接换账号后如何复查批量能力](../../reference/workshop-wallet-capability-refresh.md)
+
 ## 自测
 
 支持把多个调用发送给钱包，是否能推断所有调用必然一起成功或一起失败？
