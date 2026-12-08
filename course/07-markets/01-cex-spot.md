@@ -136,6 +136,9 @@ flowchart LR
 
 [动手练习 · 限价买入实际成交更便宜时费用如何核算](../../reference/workshop-market-fill-price-improvement.md)
 
+
+[动手练习 · 部分成交后撤单请求尚未确认时如何汇总](../../reference/workshop-market-executed-vs-open-volume.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
