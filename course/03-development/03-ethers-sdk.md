@@ -141,6 +141,9 @@ Web3.js 本身也存在大版本变化，不能把旧版 callback 示例与其�
 
 [动手练习 · 批量读取有一项失败时怎样显示结果](../../reference/workshop-rpc-batch-debug.md)
 
+
+[动手练习 · 调用地址和事件发出地址不同时怎样核对](../../reference/workshop-contract-log-emitter.md)
+
 ## 7. 自测与参考答案
 
 **问题**：`Promise.all` 读了两个余额，是否保证来自同一个区块？
