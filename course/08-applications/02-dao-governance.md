@@ -59,6 +59,9 @@ DAO 将部分协调流程设为公开规则。典型生命周期包含提案、�
 
 [动手练习 · 赞成和反对票相同时提案通过吗](../../reference/workshop-governance-tie-rule.md)
 
+
+[动手练习 · 截止后收到的投票怎样出现在历史记录](../../reference/workshop-governance-quorum-late-vote.md)
+
 ## 自测
 
 通过投票后，金库为何还看不到转账？
