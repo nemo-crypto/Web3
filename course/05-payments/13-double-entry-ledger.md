@@ -78,6 +78,9 @@
 
 [动手练习 · 发票金额开高时怎样保留一笔贷项调整](../../reference/workshop-ledger-invoice-credit-note.md)
 
+
+[动手练习 · 人工审核后怎样重分类一笔到账](../../reference/workshop-ledger-manual-adjustment-amount.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
