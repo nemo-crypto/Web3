@@ -146,6 +146,9 @@ Passkey 认证成功也不等于用户理解了交易内容。界面仍应解释
 
 [动手练习 · 设备选中另一账户的 Passkey 时怎样处理](../../reference/workshop-passkey-account-mismatch.md)
 
+
+[动手练习 · 取消登记后设置页应该显示什么](../../reference/workshop-passkey-registration-cancel.md)
+
 ## 7. 自测与参考答案
 
 **题目一**：使用指纹登录成功，是否意味着指纹成为链上私钥？
