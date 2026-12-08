@@ -26,6 +26,9 @@ PSBT 是部分签名 Bitcoin 交易的标准化交换格式。多个角色可以
 
 [动手练习 · 离线签名前，怎样核对一笔练习 PSBT 的找零](../../reference/workshop-psbt-output-check.md)
 
+
+[动手练习 · PSBT 签署前怎样复算费率](../../reference/workshop-psbt-fee-rate-review.md)
+
 ## 自测
 
 某审批方回传 PSBT，为什么还要再次检查接收方和找零？
