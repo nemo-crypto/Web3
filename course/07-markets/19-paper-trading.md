@@ -57,6 +57,9 @@
 
 [动手练习 · 怎样分开模拟买入的价差成本和手续费](../../reference/workshop-market-slippage-budget.md)
 
+
+[动手练习 · 检验模拟限价单的成交边界](../../reference/workshop-papertrading-limit-price-gate.md)
+
 ## 自测
 
 盘口曾出现限价，为什么模拟买单仍有可能零成交？
