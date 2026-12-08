@@ -76,6 +76,9 @@
 
 [动手练习 · 分摊到两张账单时如何处理最小单位余数](../../reference/workshop-payment-minor-unit-split.md)
 
+
+[动手练习 · 恰好付清的订单应怎样展示差额](../../reference/workshop-payment-balance-zero-difference.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
