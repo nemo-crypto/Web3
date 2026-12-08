@@ -117,6 +117,9 @@ flowchart LR
 
 [动手练习 · 如何用审计记录解释一笔已批准代购](../../reference/workshop-agent-approval-audit.md)
 
+
+[动手练习 · 代购页面刷新后如何恢复确认请求](../../reference/workshop-agent-request-identifier.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
