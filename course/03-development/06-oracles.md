@@ -65,6 +65,9 @@
 
 [动手练习 · 服务端时间用毫秒、价格时间用秒时如何核对时效](../../reference/workshop-oracle-price-age-units.md)
 
+
+[动手练习 · 价格时间比服务端快时怎样处理](../../reference/workshop-oracle-future-timestamp-check.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
