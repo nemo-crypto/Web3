@@ -40,6 +40,9 @@
 
 [动手练习 · 批量钱包调用失败后的恢复](../../reference/workshop-batch-fallback.md)
 
+
+[动手练习 · 非原子钱包批次怎样总结各项结果](../../reference/workshop-batch-call-partial-receipt.md)
+
 ## 自测
 
 支持把多个调用发送给钱包，是否能推断所有调用必然一起成功或一起失败？
