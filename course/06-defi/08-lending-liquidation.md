@@ -61,6 +61,9 @@ LTV 用来判断可借额度；清算阈值用于风险判断；债务会随利�
 
 [动手练习 · 提高抵押品数量后怎样复算健康因子](../../reference/workshop-lending-usd-display.md)
 
+
+[动手练习 · 怎样验收还款后的健康因子达到目标](../../reference/workshop-lending-partial-repay-threshold.md)
+
 ## 自测
 
 抵押品价格未变化，健康因子会下降吗？
