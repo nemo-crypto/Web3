@@ -50,6 +50,9 @@
 
 [动手练习 · 会话权限到期时怎样核对排队任务](../../reference/workshop-session-key-expiry-ops.md)
 
+
+[动手练习 · 更换签名人后怎样复查已收集签名](../../reference/workshop-multisig-signer-removal.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
