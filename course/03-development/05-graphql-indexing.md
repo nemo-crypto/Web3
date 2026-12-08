@@ -128,6 +128,9 @@ GraphQL 可能在 HTTP 200 下返回 `errors`，也可能同时包含部分 `dat
 
 <a id="section-7"></a>
 
+
+[动手练习 · 列表为空时怎样说明索引还没追上](../../reference/workshop-graphql-index-lag.md)
+
 ## 7. 自测与参考答案
 
 **问题**：只轮询 `first: 1` 的最新池子，能保证不漏池吗？
