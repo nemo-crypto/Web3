@@ -43,6 +43,9 @@ Lightning 参与方可以用链上资金建立支付通道。付款时更新的�
 
 [动手练习 · 闪电付款超时后如何核对是否付过](../../reference/workshop-lightning-timeout.md)
 
+
+[动手练习 · 闪电付款账单和路由费用怎样单独列示](../../reference/workshop-lightning-invoice-units.md)
+
 ## 自测
 
 付款方余额为 40，为什么向乙付款 35 仍会失败？
