@@ -51,6 +51,9 @@
 
 [动手练习 · 账面余额够用时为什么还不能安排出款](../../reference/workshop-routing-available-vs-book.md)
 
+
+[动手练习 · 部分付款完成后如何释放路由额度](../../reference/workshop-routing-partial-capacity-release.md)
+
 ## 自测
 
 原路由超时，能否自动切换并再次发送同样金额？
