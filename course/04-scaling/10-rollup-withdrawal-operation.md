@@ -64,6 +64,9 @@
 
 [动手练习 · 提现状态工单怎样还原三次操作](../../reference/workshop-rollup-settlement-ticket.md)
 
+
+[动手练习 · 提现估算的金额和领取费怎样单独核对](../../reference/workshop-l2-withdrawal-fee-quote.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
