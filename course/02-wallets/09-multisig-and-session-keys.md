@@ -62,6 +62,9 @@
 
 [动手练习 · 多签换人后怎样复查待执行提案](../../reference/workshop-multisig-threshold-after-rotation.md)
 
+
+[动手练习 · 在多链部署中区分外观相同的多签提案](../../reference/workshop-multisig-proposal-explicit-networks.md)
+
 ## 自测
 
 2/3 多签就能保证单个插件无法动用金库吗？
