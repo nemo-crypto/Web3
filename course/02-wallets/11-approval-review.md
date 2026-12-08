@@ -46,6 +46,9 @@
 
 [动手练习 · 取消一种资产的授权后怎样检查其他额度](../../reference/workshop-approval-scope-review.md)
 
+
+[动手练习 · 余额和授权额度哪一个先限制交易](../../reference/workshop-wallet-allowance-balance.md)
+
 ## 自测
 
 已将链上 allowance 改为 0，之前留在外部的签名授权一定不能恢复额度吗？
