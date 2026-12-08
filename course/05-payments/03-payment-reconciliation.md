@@ -79,6 +79,9 @@
 
 [动手练习 · 恰好付清的订单应怎样展示差额](../../reference/workshop-payment-balance-zero-difference.md)
 
+
+[动手练习 · 一笔付款先分给两张账单后还剩多少](../../reference/workshop-partial-credit-balance-review.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
