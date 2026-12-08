@@ -133,6 +133,9 @@ TVL 高不等于当前价格附近深度大。对于集中流动性池，应该�
 
 [动手练习 · 储备采用不同小数位时怎样复算池内比价](../../reference/workshop-amm-price-normalization.md)
 
+
+[动手练习 · 同池子用相同金额时手续费差如何反映到报价](../../reference/workshop-amm-reserve-fee-quote.md)
+
 ## 7. 自测与参考答案
 
 **问题**：把 1,000 USDC 拆成十笔，在同一个池子连续执行，能自动消除价格影响吗？
