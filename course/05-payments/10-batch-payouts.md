@@ -87,6 +87,9 @@
 
 [动手练习 · 待确认出款部分成功后如何重算额度](../../reference/workshop-payout-released-reservation.md)
 
+
+[动手练习 · 两笔相同付款编号出现在导入表里怎么办](../../reference/workshop-payout-merge-row-report.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
