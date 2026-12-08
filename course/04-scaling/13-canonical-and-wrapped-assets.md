@@ -38,6 +38,9 @@
 
 [动手练习 · 同名稳定币的余额应该怎样拆开显示](../../reference/workshop-bridge-asset-balance.md)
 
+
+[动手练习 · 同名跨链代币精度不同时怎样对照](../../reference/workshop-wrapped-token-unit-conversion.md)
+
 ## 自测
 
 收到的桥接资产市场价格接近原生版，平台可以直接按原资产入账吗？
