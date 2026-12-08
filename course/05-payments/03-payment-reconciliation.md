@@ -73,6 +73,9 @@
 
 [动手练习 · 市场价波动时怎样核对按代币计价的账单](../../reference/workshop-reconciliation-price-independent.md)
 
+
+[动手练习 · 分摊到两张账单时如何处理最小单位余数](../../reference/workshop-payment-minor-unit-split.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
