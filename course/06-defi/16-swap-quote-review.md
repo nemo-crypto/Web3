@@ -44,6 +44,9 @@
 
 [动手练习 · 低金额报价怎样提示舍入差异](../../reference/workshop-swap-quote-decimals-display.md)
 
+
+[动手练习 · 指定到账数量时确认页应该看哪个上限](../../reference/workshop-swap-exact-output-review.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
