@@ -51,6 +51,9 @@ redeem(ticketId):
 
 [动手练习 · 合约拒绝提现时，测试还应该检查什么](../../reference/workshop-unit-test-revert-state.md)
 
+
+[动手练习 · 测试成功转账时如何同时检查余额和日志](../../reference/workshop-solidity-event-assertion.md)
+
 ## 自测
 
 哪条检查适合做不变量？
