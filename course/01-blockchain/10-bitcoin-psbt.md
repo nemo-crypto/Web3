@@ -50,6 +50,9 @@ PSBT 是部分签名 Bitcoin 交易的标准化交换格式。多个角色可以
 
 [动手练习 · 从 PSBT 输出还原实际付款和找零](../../reference/workshop-psbt-payment-output-sum.md)
 
+
+[动手练习 · 签名完成后复算 Bitcoin 费率](../../reference/workshop-psbt-final-vsize-review.md)
+
 ## 自测
 
 某审批方回传 PSBT，为什么还要再次检查接收方和找零？
