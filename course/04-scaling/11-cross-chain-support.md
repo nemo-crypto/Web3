@@ -41,6 +41,9 @@
 
 [动手练习 · 跨链客服怎样核对目标地址](../../reference/workshop-bridge-address-evidence.md)
 
+
+[动手练习 · 桥报价刷新后怎样对照旧订单的预期金额](../../reference/workshop-bridge-route-quote-timestamp.md)
+
 ## 自测
 
 用户能提供有效源哈希，是否足以发放人工补偿？
