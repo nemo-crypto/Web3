@@ -75,6 +75,9 @@ redeem(ticketId):
 
 [动手练习 · 用三组金额测试手续费舍入边界](../../reference/workshop-testnet-equivalent-receipt-fixtures.md)
 
+
+[动手练习 · 用余额增量检查分账是否守恒](../../reference/workshop-solidity-fee-destination-invariant.md)
+
 ## 自测
 
 哪条检查适合做不变量？
