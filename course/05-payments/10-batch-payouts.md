@@ -96,6 +96,9 @@
 
 [动手练习 · 批量付款表改动后怎样保留审批一致性](../../reference/workshop-payout-amount-hash-order.md)
 
+
+[动手练习 · 计算批量付款的最低可执行钱包余额](../../reference/workshop-payout-execution-wallet-reserve.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
