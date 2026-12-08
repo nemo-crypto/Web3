@@ -75,6 +75,9 @@
 
 [动手练习 · 退款后不可退的通道费怎样列示](../../reference/workshop-ledger-separate-fee-reversal.md)
 
+
+[动手练习 · 发票金额开高时怎样保留一笔贷项调整](../../reference/workshop-ledger-invoice-credit-note.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
