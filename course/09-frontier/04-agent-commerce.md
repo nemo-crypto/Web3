@@ -135,6 +135,9 @@ flowchart LR
 
 [动手练习 · 报价版本变动后怎样核对确认范围](../../reference/workshop-agent-merchant-quote-version.md)
 
+
+[动手练习 · 并发请求时为 Agent 支出预留额度](../../reference/workshop-agent-commerce-daily-meter-reserve.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
