@@ -69,6 +69,9 @@ redeem(ticketId):
 
 [动手练习 · 失败的复合操作后如何验收两个字段](../../reference/workshop-solidity-read-after-revert.md)
 
+
+[动手练习 · 允许零额操作时如何测试回执](../../reference/workshop-solidity-zero-transfer-case.md)
+
 ## 自测
 
 哪条检查适合做不变量？
