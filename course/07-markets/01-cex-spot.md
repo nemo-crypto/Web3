@@ -154,6 +154,9 @@ flowchart LR
 
 [动手练习 · 撤单期间多成交一笔时如何避免超量重挂](../../reference/workshop-market-order-replace-fills.md)
 
+
+[动手练习 · 以买入资产扣费时如何核对现货成交](../../reference/workshop-spot-fill-fee-base-asset.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
