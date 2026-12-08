@@ -81,6 +81,9 @@
 
 [动手练习 · 经中间币种折算金额时怎样保留两段汇率](../../reference/workshop-fx-triangulation-snapshot.md)
 
+
+[动手练习 · 用两笔汇率成交计算应付与剩余金额](../../reference/workshop-fx-settlement-partial-rate-lock.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
