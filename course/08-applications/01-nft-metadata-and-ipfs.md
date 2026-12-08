@@ -50,6 +50,9 @@ tokenId 标识合约内的资产；URI 指向描述；CID 按内容寻址；许�
 
 [动手练习 · 元数据有标题但没有图片时怎样验收](../../reference/workshop-nft-media-empty-uri.md)
 
+
+[动手练习 · 元数据返回成功但不是期望格式时怎样验收](../../reference/workshop-nft-metadata-initial-response.md)
+
 ## 自测
 
 拥有 NFT 就一定拥有图片版权吗？
