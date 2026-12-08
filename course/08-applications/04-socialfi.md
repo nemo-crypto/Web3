@@ -99,6 +99,9 @@ Lens、Farcaster 等可作为研究协议与客户端关系的入口，但具体
 
 <a id="section-7"></a>
 
+
+[动手练习 · 内容奖励重复通知时怎样核对积分](../../reference/workshop-social-reward-dedup.md)
+
 ## 7. 自测与参考答案
 
 **问题**：个人主页是 NFT，是否意味着平台不能删除任何内容？
