@@ -36,6 +36,9 @@
 
 [动手练习 · 同一期质押收益怎样核对毛额与净额](../../reference/workshop-staking-net-payout.md)
 
+
+[动手练习 · 质押中途追加时怎样读一次结算报表](../../reference/workshop-staking-epoch-snapshot.md)
+
 ## 自测
 
 拿着 LST 是否一定能立即按净值换回原生资产？
