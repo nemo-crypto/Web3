@@ -74,6 +74,9 @@
 
 [动手练习 · 续费正在付款时怎样展示一张已锁价账单](../../reference/workshop-subscription-renewal-price-lock.md)
 
+
+[动手练习 · 部分退款与下期资格怎样分别展示](../../reference/workshop-subscription-refund-entitlement.md)
+
 ## 自测
 
 取消订阅后收到一笔迟到付款，系统可以自动恢复订阅吗？
