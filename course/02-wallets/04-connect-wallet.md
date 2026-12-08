@@ -139,6 +139,9 @@ stateDiagram-v2
 
 [动手练习 · 确认中切换网络时如何处理旧签名请求](../../reference/workshop-wallet-signing-network.md)
 
+
+[动手练习 · 钱包移除授权后页面如何恢复](../../reference/workshop-wallet-connector-account-reset.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户切换账户后，界面仍显示旧账户余额，可以只改地址文案吗？
