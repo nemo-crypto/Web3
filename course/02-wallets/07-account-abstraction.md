@@ -124,6 +124,9 @@ Session Key 是设计模式，具体权限不是靠名字保证。可调用合�
 
 [动手练习 · 预留费用和实际结算怎样对照](../../reference/workshop-aa-gas-prefund-vs-cost.md)
 
+
+[动手练习 · 批次交易成功时怎样复核单个 UserOperation](../../reference/workshop-aa-userop-result-isolation.md)
+
 ## 7. 自测与参考答案
 
 **问题**：Paymaster 代付 Gas 后，交易失败是否就没有任何成本？
