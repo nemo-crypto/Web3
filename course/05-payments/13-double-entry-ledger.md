@@ -51,6 +51,9 @@
 
 [动手练习 · 到账净额小于发票金额时怎样对账](../../reference/workshop-ledger-fee-reconciliation.md)
 
+
+[动手练习 · 一次退款后怎样用分录复算商户余额](../../reference/workshop-ledger-balance-audit.md)
+
 ## 自测
 
 链上多一笔交易回执，是否一定意味着平台手续费收入增加？
