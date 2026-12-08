@@ -45,6 +45,9 @@ ABI 用于交互；源码说明实现意图；已部署字节码是实际执行�
 
 [动手练习 · 读取函数返回整数时如何验收展示](../../reference/workshop-contract-call-return.md)
 
+
+[动手练习 · ABI 更新以后如何核对单位显示](../../reference/workshop-abi-display-units.md)
+
 ## 自测
 
 索引记录显示一次转让，可以直接把它当成当前持有人吗？
