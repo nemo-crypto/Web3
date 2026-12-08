@@ -105,6 +105,9 @@ ZK 或 MPC 系统也不是自动免疫：要看使用的曲线、承诺、签名
 
 [动手练习 · 做密码迁移演练时应该先盘点哪些签名位置](../../reference/workshop-pqc-inventory-scope.md)
 
+
+[动手练习 · 为公钥暴露差异制定迁移清单](../../reference/workshop-post-quantum-inventory-action-split.md)
+
 ## 7. 自测与参考答案
 
 **问题**：一个钱包改用更长的密码，是否就解决了链上签名的量子风险？
