@@ -41,6 +41,9 @@
 
 [动手练习 · 钱包打开后报价过期怎么办](../../reference/workshop-swap-expired-quote.md)
 
+
+[动手练习 · 低金额报价怎样提示舍入差异](../../reference/workshop-swap-quote-decimals-display.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
