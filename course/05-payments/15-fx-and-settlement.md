@@ -51,6 +51,9 @@
 
 [动手练习 · 逐笔换汇与批次结算怎样处理余差](../../reference/workshop-settlement-rounding.md)
 
+
+[动手练习 · 换汇报价锁定期间失败后怎样对账](../../reference/workshop-fx-lock-retry.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
