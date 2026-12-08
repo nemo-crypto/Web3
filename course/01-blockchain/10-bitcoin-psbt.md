@@ -35,6 +35,9 @@ PSBT 是部分签名 Bitcoin 交易的标准化交换格式。多个角色可以
 
 [动手练习 · 同一笔 PSBT 含两位收款人时怎样复查](../../reference/workshop-psbt-multiple-recipients.md)
 
+
+[动手练习 · 两版 PSBT 的手续费变化来自哪里](../../reference/workshop-psbt-fee-change-policy.md)
+
 ## 自测
 
 某审批方回传 PSBT，为什么还要再次检查接收方和找零？
