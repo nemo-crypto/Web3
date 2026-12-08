@@ -56,6 +56,9 @@
 
 [动手练习 · 盘口恢复后怎样核对买卖价差](../../reference/workshop-order-book-spread-units.md)
 
+
+[动手练习 · 收到过期盘口时行情页如何标记](../../reference/workshop-market-book-stale.md)
+
 ## 自测
 
 重新连接后立刻收到一条更新，能否从旧盘口继续算？
