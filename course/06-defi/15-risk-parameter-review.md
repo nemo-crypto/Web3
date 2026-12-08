@@ -39,6 +39,9 @@
 
 [动手练习 · 同一仓位遇到两种价格读数](../../reference/workshop-risk-oracle-lag.md)
 
+
+[动手练习 · 清算阈值调整时如何做影响评估](../../reference/workshop-lending-threshold-review.md)
+
 ## 自测
 
 提高抵押阈值会降低清算风险吗？
