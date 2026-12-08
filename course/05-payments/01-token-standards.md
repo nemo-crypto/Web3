@@ -33,6 +33,9 @@
 
 [动手练习 · 相同原始整数在不同精度下对应多少钱](../../reference/workshop-ledger-token-decimals.md)
 
+
+[动手练习 · 读懂同一回执里的两笔 ERC-20 收款](../../reference/workshop-usdc-token-transfer-static-order.md)
+
 ## 自测
 
 两条链上都出现名称为 USD 的代币，可以汇总成同一种资产吗？
