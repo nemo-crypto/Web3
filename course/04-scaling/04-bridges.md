@@ -128,6 +128,9 @@ flowchart LR
 
 [动手练习 · 桥接明细怎样汇总不同币种的费用](../../reference/workshop-bridge-fee-units.md)
 
+
+[动手练习 · 桥服务查询超时后怎样保留已确认事实](../../reference/workshop-bridge-provider-timeout.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
