@@ -61,6 +61,9 @@
 
 [动手练习 · 提现已领取但历史界面仍显示可领取怎么办](../../reference/workshop-rollup-proven-claim-repeat.md)
 
+
+[动手练习 · 提现状态工单怎样还原三次操作](../../reference/workshop-rollup-settlement-ticket.md)
+
 ## 自测
 
 目标链上的领取交易执行失败，源链扣款是否自动撤销？
