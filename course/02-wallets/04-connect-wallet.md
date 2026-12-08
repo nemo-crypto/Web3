@@ -154,6 +154,9 @@ stateDiagram-v2
 
 [动手练习 · 网络切换后报价和余额为何可能暂时不同步](../../reference/workshop-wallet-chain-status-preview.md)
 
+
+[动手练习 · 连接为空时如何处理旧地址的活动记录](../../reference/workshop-wallet-address-history-boundary.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户切换账户后，界面仍显示旧账户余额，可以只改地址文案吗？
