@@ -64,6 +64,9 @@
 
 [动手练习 · 翻转价格方向后怎样解释同一个 LP 区间](../../reference/workshop-lp-range-quote-direction.md)
 
+
+[动手练习 · 价格两次跨越区间时怎样写仓位记录](../../reference/workshop-lp-entry-exit-range.md)
+
 ## 自测
 
 价格离开指定区间时，头寸仍会像原来一样赚取费用吗？
