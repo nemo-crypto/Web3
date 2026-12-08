@@ -25,6 +25,9 @@
 
 [动手练习 · 从手续费上限算到实际支出](../../reference/workshop-fee-budget.md)
 
+
+[动手练习 · 交易费用预估增加后怎样对照用户授权](../../reference/workshop-fee-estimate-headroom.md)
+
 ## 自测
 
 Gas limit 为 80,000，是否一定按 80,000 收费？
