@@ -44,6 +44,9 @@
 
 [动手练习 · 桥报价刷新后怎样对照旧订单的预期金额](../../reference/workshop-bridge-route-quote-timestamp.md)
 
+
+[动手练习 · 源链扣款成功但目标调用失败时怎样回应](../../reference/workshop-rollup-failed-destination.md)
+
 ## 自测
 
 用户能提供有效源哈希，是否足以发放人工补偿？
