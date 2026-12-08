@@ -131,6 +131,9 @@ flowchart LR
 
 [动手练习 · 桥服务查询超时后怎样保留已确认事实](../../reference/workshop-bridge-provider-timeout.md)
 
+
+[动手练习 · 源端和目标端精度不同时怎样核对到账](../../reference/workshop-bridge-amount-decimals-display.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
