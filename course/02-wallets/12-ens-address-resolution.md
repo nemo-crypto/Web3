@@ -26,6 +26,9 @@
 
 [动手练习 · 付款确认前遇到 ENS 记录变更](../../reference/workshop-ens-change.md)
 
+
+[动手练习 · 名称记录更新前后怎样复核一笔老订单](../../reference/workshop-ens-record-scope.md)
+
 ## 自测
 
 一笔历史订单使用了 ENS 别名。现在解析到了新地址，账务要改成新地址吗？
