@@ -111,6 +111,9 @@ flowchart LR
 
 [动手练习 · 数据集更新后怎样区分旧证明与新证明](../../reference/workshop-zk-public-commitment-versions.md)
 
+
+[动手练习 · 分清证明验证结果与金额单位](../../reference/workshop-zk-proof-public-input-decimals.md)
+
 ## 7. 自测与参考答案
 
 **问题**：证明程序忘记检查转账金额非负，数学证明还能保护资金吗？
