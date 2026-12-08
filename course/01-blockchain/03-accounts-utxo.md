@@ -51,6 +51,9 @@ Bitcoin 查哪些输出尚未被消费；EVM 查账户或代币合约中的余�
 
 [动手练习 · 在途付款占用输入后怎么算可花余额](../../reference/workshop-utxo-pending-input-lock.md)
 
+
+[动手练习 · 同一交易中的两个输出为什么要分开保存](../../reference/workshop-utxo-outpoint-identity.md)
+
 ## 自测
 
 使用相同地址，能直接把 Bitcoin UTXO 式余额查询套到所有链吗？
