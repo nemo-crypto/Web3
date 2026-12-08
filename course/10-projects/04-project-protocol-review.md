@@ -41,6 +41,9 @@
 
 [动手练习 · 协议收入看板怎样解释费用增加](../../reference/workshop-protocol-review-cashflow.md)
 
+
+[动手练习 · 协议收入怎样与运营支出对齐](../../reference/workshop-protocol-review-cost-waterfall.md)
+
 ## 自测
 
 宣传页只给出收益率，能评估退出能力吗？
