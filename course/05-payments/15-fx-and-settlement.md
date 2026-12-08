@@ -63,6 +63,9 @@
 
 [动手练习 · 报价和结算不同时间时怎样验收账单](../../reference/workshop-fx-quoted-vs-settled.md)
 
+
+[动手练习 · 怎样区分从本金扣费和从到账扣费](../../reference/workshop-fx-conversion-fee-base.md)
+
 ## 自测
 
 银行到账少于页面「已支付」的本币换算值，先对比哪些数据？
