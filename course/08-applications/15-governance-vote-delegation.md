@@ -40,6 +40,9 @@
 
 [动手练习 · 委托者和代表的权重如何避免重复计入](../../reference/workshop-governance-no-double-weight.md)
 
+
+[动手练习 · 改委托后如何确定本轮提案的投票权](../../reference/workshop-governance-delegation-snapshot-block.md)
+
 ## 自测
 
 用户把票权委托给另一地址，代币也自动转走了吗？
