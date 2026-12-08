@@ -121,6 +121,9 @@ flowchart LR
 
 [动手练习 · 浏览器显示转账成功后怎样复核到账](../../reference/workshop-public-transfer-evidence.md)
 
+
+[动手练习 · 交易执行失败后怎样解释余额减少](../../reference/workshop-public-chain-fee-failure.md)
+
 ## 6. 自测与参考答案
 
 **问题**：同一个钱包地址在两条 EVM 链上相同，是否意味着余额相同？
