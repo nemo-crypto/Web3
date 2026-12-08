@@ -60,6 +60,9 @@
 
 [动手练习 · 批量出款有一条未确认时怎样汇总](../../reference/workshop-payout-mixed-confirmation.md)
 
+
+[动手练习 · 混合状态的三笔付款怎样做总表](../../reference/workshop-payout-confirmation-totals.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
