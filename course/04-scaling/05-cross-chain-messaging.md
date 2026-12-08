@@ -62,6 +62,9 @@ flowchart LR
 
 [动手练习 · 客服怎样区分同一消息的两次执行](../../reference/workshop-bridge-message-retry-version.md)
 
+
+[动手练习 · 用消息标识将源链和目标链交易配对](../../reference/workshop-crosschain-destination-receipt-pair.md)
+
 ## 自测
 
 中继服务暂时离线，源链确认是否意味着目标状态已经发生？
