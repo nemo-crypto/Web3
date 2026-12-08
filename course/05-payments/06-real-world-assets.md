@@ -102,6 +102,9 @@ SPV（特殊目的实体）可能用于隔离某项资产和义务，但设立 S
 
 <a id="section-7"></a>
 
+
+[动手练习 · RWA 持仓中净值和可赎回额怎样列示](../../reference/workshop-rwa-reporting-units.md)
+
 ## 7. 自测与参考答案
 
 **问题**：合约审计通过，是否足以证明 RWA 有足额储备？
