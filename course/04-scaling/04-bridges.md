@@ -122,6 +122,9 @@ flowchart LR
 
 [动手练习 · 桥接退款处理中怎样解释两侧余额](../../reference/workshop-bridge-refund-state.md)
 
+
+[动手练习 · 桥接到账少于源端发送量时怎样逐项核对](../../reference/workshop-bridge-amount-fee-trace.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
