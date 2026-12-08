@@ -53,6 +53,9 @@
 
 [动手练习 · 用两个报价换算第三个币对时如何验算](../../reference/workshop-oracle-cross-rate-units.md)
 
+
+[动手练习 · 报价单位是每百份时怎样换算](../../reference/workshop-quote-oracle-lot-size.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
