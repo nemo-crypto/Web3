@@ -36,6 +36,9 @@
 
 [动手练习 · 用学习钱包验证备份是否可恢复](../../reference/workshop-backup-proof.md)
 
+
+[动手练习 · 恢复学习钱包后地址不同，先核对什么](../../reference/workshop-backup-derivation-account.md)
+
 ## 自测
 
 同一组词恢复后余额为空，有哪些可先检查的原因？
