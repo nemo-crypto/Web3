@@ -40,6 +40,9 @@
 
 [动手练习 · 八条记录的 Merkle 证明需要多少个兄弟节点](../../reference/workshop-merkle-proof-width.md)
 
+
+[动手练习 · 相邻两条记录的证明哪些部分可以复用](../../reference/workshop-merkle-two-leaf-path.md)
+
 ## 自测
 
 某条路径能重算根，能证明名单完整吗？
