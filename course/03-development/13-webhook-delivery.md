@@ -53,6 +53,9 @@
 
 [动手练习 · 手动重放已处理通知时怎样验收](../../reference/workshop-webhook-scheduled-replay.md)
 
+
+[动手练习 · 收到 202 响应后怎样区分送达和业务处理](../../reference/workshop-webhook-response-202.md)
+
 ## 自测
 
 同一事件重复三次，是否要以最后一次投递时间更新订单阶段？
