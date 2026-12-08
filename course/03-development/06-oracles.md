@@ -41,6 +41,9 @@
 
 [动手练习 · 两个价格源的精度不同怎样对照](../../reference/workshop-oracle-decimal-review.md)
 
+
+[动手练习 · 价格源币对反向时如何换算](../../reference/workshop-oracle-pair-inversion.md)
+
 ## 自测
 
 契约能证明价格由预定合约提供，能证明正确的市场意义吗？
