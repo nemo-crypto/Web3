@@ -67,6 +67,9 @@
 
 [动手练习 · 用链与合约识别同名付款资产](../../reference/workshop-checkout-cross-chain-payment-match.md)
 
+
+[动手练习 · 结账页如何展示订单采用的确认门槛](../../reference/workshop-checkout-confirmation-policy-version.md)
+
 ## 自测
 
 浏览器报告「支付成功」，是否就可以把订单状态设为已支付？
