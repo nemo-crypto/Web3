@@ -53,6 +53,9 @@
 
 [动手练习 · 怎样评估手续费上调对回测的影响](../../reference/workshop-backtest-fee-sensitivity.md)
 
+
+[动手练习 · 为收盘信号选取可执行的回测价格](../../reference/workshop-backtest-trade-next-bar-fill.md)
+
 ## 自测
 
 发现回测收益过高，先检查什么？
