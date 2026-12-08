@@ -106,6 +106,9 @@ Mindshare 常表示某主题在选定信息集合中的关注份额。它必须�
 
 <a id="section-7"></a>
 
+
+[动手练习 · 信息奖励榜怎样复核一笔迟到的贡献](../../reference/workshop-infofi-reward-source.md)
+
 ## 7. 自测与参考答案
 
 **问题**：某项目 Mindshare 一周翻倍，为什么不一定意味着真实需求翻倍？
