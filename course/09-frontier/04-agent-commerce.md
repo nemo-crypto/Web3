@@ -123,6 +123,9 @@ flowchart LR
 
 [动手练习 · 授权过期后收到旧确认结果怎么办](../../reference/workshop-agent-expired-payment-approval.md)
 
+
+[动手练习 · 怎样核对智能体付款回执与已授权金额](../../reference/workshop-agent-final-receipt-match.md)
+
 ## 7. 自测与参考答案
 
 **问题**：用户授权最高消费 800，Agent 能否把同一授权拆成两笔各 700 的付款？
