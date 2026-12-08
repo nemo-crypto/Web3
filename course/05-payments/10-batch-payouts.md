@@ -81,6 +81,9 @@
 
 [动手练习 · 收款地址修正后如何验证批次计划](../../reference/workshop-payout-address-row-check.md)
 
+
+[动手练习 · 同一地址领取两笔出款时怎样防止错配](../../reference/workshop-payout-total-and-row-identity.md)
+
 ## 自测
 
 同一交易哈希里发出 3 条相同代币的付款事件，怎样避免漏记？
