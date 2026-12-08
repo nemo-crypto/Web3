@@ -53,6 +53,9 @@
 
 [动手练习 · 重复扫描同一规范块怎样验收索引](../../reference/workshop-index-canonical-duplicate.md)
 
+
+[动手练习 · 两个 RPC 返回的链头不同怎样核对索引数据](../../reference/workshop-rpc-compare-confirmation-views.md)
+
 ## 自测
 
 事件投递为什么可能多次出现？
