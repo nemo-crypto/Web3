@@ -62,6 +62,9 @@
 
 [动手练习 · 比较两条路由的扣费后到账](../../reference/workshop-swap-quote-two-route-net.md)
 
+
+[动手练习 · 用同一计价口径比较报价差和最小到账](../../reference/workshop-swap-exact-in-quote-impact.md)
+
 ## 自测
 
 最高估算产出总能在最终到账里占优吗？
