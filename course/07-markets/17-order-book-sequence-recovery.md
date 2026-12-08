@@ -62,6 +62,9 @@
 
 [动手练习 · 按盘口两档估算成交均价](../../reference/workshop-market-depth-average-cost.md)
 
+
+[动手练习 · 重建订单簿后如何应用覆盖快照的增量](../../reference/workshop-orderbook-resync-buffer-overlap.md)
+
 ## 自测
 
 重新连接后立刻收到一条更新，能否从旧盘口继续算？
