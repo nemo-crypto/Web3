@@ -42,6 +42,9 @@
 
 [动手练习 · 中途增加流动性后怎样分配奖励](../../reference/workshop-reward-epoch-weight.md)
 
+
+[动手练习 · 按时间加权拆分中途加入的流动性奖励](../../reference/workshop-reward-share-midperiod-stake.md)
+
 ## 自测
 
 代币补贴变多，用户净收益会同比例增加吗？
