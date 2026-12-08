@@ -124,6 +124,9 @@ flowchart LR
 
 [动手练习 · 现货订单部分成交时怎样复算平均成交价](../../reference/workshop-cex-spot-partial-fills.md)
 
+
+[动手练习 · 交易手续费使用另一个币种时如何记账](../../reference/workshop-spot-fee-asset-ledger.md)
+
 ## 7. 自测与参考答案
 
 **问题**：撤单成功，是否说明从未成交？
