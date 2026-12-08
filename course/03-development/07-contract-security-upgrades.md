@@ -39,6 +39,9 @@
 
 [动手练习 · 升级验收发现读数不一致时怎样使用回退预案](../../reference/workshop-upgrade-rollback-checklist.md)
 
+
+[动手练习 · 新字段上线后怎样复核旧记录默认值](../../reference/workshop-upgrade-storage-defaults.md)
+
 ## 自测
 
 预期合约用了多签，能直接把系统评为低风险吗？
