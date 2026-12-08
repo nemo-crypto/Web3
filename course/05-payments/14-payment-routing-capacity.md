@@ -42,6 +42,9 @@
 
 [动手练习 · 两笔付款如何共享同一个出款通道容量](../../reference/workshop-routing-liquidity-reservation.md)
 
+
+[动手练习 · 出款失败后怎样恢复通道可用额度](../../reference/workshop-payment-routing-reserve-release.md)
+
 ## 自测
 
 原路由超时，能否自动切换并再次发送同样金额？
