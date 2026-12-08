@@ -120,6 +120,9 @@ print(z)
 
 <a id="section-7"></a>
 
+
+[动手练习 · 样本外表现要怎样验收](../../reference/workshop-stat-arb-holdout.md)
+
 ## 7. 自测与参考答案
 
 **问题**：两种资产一年相关系数 0.95，是否可以直接做均值回归？
