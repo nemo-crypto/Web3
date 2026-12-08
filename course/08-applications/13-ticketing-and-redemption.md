@@ -39,6 +39,9 @@
 
 [动手练习 · 活动开始前最后一次转让怎样确认可入场人](../../reference/workshop-ticket-transfer-cutoff.md)
 
+
+[动手练习 · 补发门票后怎样处理旧票编号](../../reference/workshop-ticket-reissue-status.md)
+
 ## 自测
 
 只要提供 ERC-721 的持有人查询，就完成票务系统了吗？
