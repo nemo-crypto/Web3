@@ -131,6 +131,9 @@ DEX 报价应有时间或区块标记，交易还应设置合理有效期。发�
 
 [动手练习 · 最低接收量触发失败后如何解释回执](../../reference/workshop-slippage-revert-explanation.md)
 
+
+[动手练习 · 避免把 50 bps 当成 50% 的报价验收](../../reference/workshop-swap-bps-units-check.md)
+
 ## 6. 自测与参考答案
 
 **问题**：报价时已经包含 2% 价格影响，再设置 1% 容忍度，是否表示总偏差最多 1%？
