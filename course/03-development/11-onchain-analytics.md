@@ -32,6 +32,9 @@
 
 [动手练习 · 两笔代币付款怎样按各自交易日估值](../../reference/workshop-analytics-currency-snapshots.md)
 
+
+[动手练习 · 日报中怎样区分已确认与未确认交易额](../../reference/workshop-analytics-finality-report.md)
+
 ## 自测
 
 两个仪表盘都写成交额，其中一个是另一方的两倍，先核对什么？
