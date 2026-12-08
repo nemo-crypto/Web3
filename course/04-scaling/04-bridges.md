@@ -134,6 +134,9 @@ flowchart LR
 
 [动手练习 · 源端和目标端精度不同时怎样核对到账](../../reference/workshop-bridge-amount-decimals-display.md)
 
+
+[动手练习 · 桥接预计和实收都有效时怎样解释差值](../../reference/workshop-bridge-short-receipt.md)
+
 ## 7. 自测与参考答案
 
 **问题**：A 链成功后，B 链交易失败，A 链会自动回滚吗？
