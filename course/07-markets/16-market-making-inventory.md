@@ -45,6 +45,9 @@
 
 [动手练习 · 库存价值下降怎样拆分数量与价格原因](../../reference/workshop-market-inventory-mark.md)
 
+
+[动手练习 · 成交回报怎样核对库存上限](../../reference/workshop-market-inventory-fill-direction.md)
+
 ## 自测
 
 已实现收益为正，系统整体可能亏损吗？
