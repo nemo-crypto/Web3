@@ -116,6 +116,9 @@ Circle CCTP 的官方资料描述以销毁和铸造等机制实现原生资产�
 
 [动手练习 · 付款刚过有效期时，收银台怎样提示](../../reference/workshop-payment-checkout-clock.md)
 
+
+[动手练习 · 退款处理中收银台应该保留哪些付款证据](../../reference/workshop-stablecoin-refund-review.md)
+
 ## 7. 自测与参考答案
 
 **问题**：商户链上收到稳定币，为什么当天仍可能无法支付当地工资？
