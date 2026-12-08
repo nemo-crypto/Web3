@@ -105,6 +105,9 @@ Agent 控制者变更、入口变更和任务权限变化，应触发重新评�
 
 [动手练习 · 如何检查智能体注册信息是否仍有效](../../reference/workshop-agent-registry-freshness.md)
 
+
+[动手练习 · 验证 Agent 身份授权覆盖的网络](../../reference/workshop-agent-identity-network-scope.md)
+
 ## 7. 自测与参考答案
 
 **问题**：Agent 有链上身份 NFT，是否意味着它的每次回答都能追责到某个实名主体？
