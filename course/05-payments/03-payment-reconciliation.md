@@ -97,6 +97,9 @@
 
 [动手练习 · 跨日链上确认如何进入对账批次](../../reference/workshop-payment-reconciliation-cutoff-utc.md)
 
+
+[动手练习 · 共用收款地址出现同额账单时怎样对账](../../reference/workshop-reconciliation-address-shared-invoice-tie.md)
+
 ## 自测
 
 订单只收到 24.99，应自动标记成功吗？
